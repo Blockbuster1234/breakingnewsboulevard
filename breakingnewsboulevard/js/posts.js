@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-28-bsw-parteitag-folgt-wagenknechts-kurs-zur-afd",
+    "title": "BSW-Parteitag folgt Wagenknechts Kurs zur AfD",
+    "excerpt": "Beim Parteitag in Dresden scheitert ein Antrag auf klare Abgrenzung zur AfD; Mitglieder kündigen ihren Austritt an.",
+    "date": "2026-11-28",
+    "category": "Politik",
+    "url": "/posts/2026-11-28-bsw-parteitag-folgt-wagenknechts-kurs-zur-afd.html",
+    "image": "/posts/2026-11-28-bsw-parteitag-folgt-wagenknechts-kurs-zur-afd-hero.jpg",
+    "images": [
+      "/posts/2026-11-28-bsw-parteitag-folgt-wagenknechts-kurs-zur-afd-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html"
+  },
+  {
     "slug": "2026-11-28-lebensmittelpreise-koennten-im-neuen-jahr-weiter-steigen",
     "title": "Lebensmittelpreise könnten im neuen Jahr weiter steigen",
     "excerpt": "Unternehmen rechnen häufiger mit Preiserhöhungen, und höhere Erzeugerpreise nähren die Sorge vor teureren Einkäufen.",
