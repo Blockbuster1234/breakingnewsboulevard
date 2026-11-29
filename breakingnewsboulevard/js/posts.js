@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-29-gewaltsame-proteste-in-tirana-elf-verletzte",
+    "title": "Gewaltsame Proteste in Tirana: Elf Verletzte",
+    "excerpt": "Bei regierungskritischen Protesten in Tirana wurden elf Menschen verletzt; acht von ihnen kamen ins Krankenhaus.",
+    "date": "2026-11-29",
+    "category": "Welt",
+    "url": "/posts/2026-11-29-gewaltsame-proteste-in-tirana-elf-verletzte.html",
+    "image": "/posts/2026-11-29-gewaltsame-proteste-in-tirana-elf-verletzte-hero.jpg",
+    "images": [
+      "/posts/2026-11-29-gewaltsame-proteste-in-tirana-elf-verletzte-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html"
+  },
+  {
     "slug": "2026-11-28-bsw-parteitag-folgt-wagenknechts-kurs-zur-afd",
     "title": "BSW-Parteitag folgt Wagenknechts Kurs zur AfD",
     "excerpt": "Beim Parteitag in Dresden scheitert ein Antrag auf klare Abgrenzung zur AfD; Mitglieder kündigen ihren Austritt an.",
