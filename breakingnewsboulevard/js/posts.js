@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-29-guatemala-nimmt-ex-oberst-wegen-mutmasslicher-verbrechen-fest",
+    "title": "Guatemala nimmt Ex-Oberst wegen mutmaßlicher Verbrechen fest",
+    "excerpt": "Otto Noack wurde in Guatemala-Stadt wegen seiner mutmaßlichen Beteiligung an Verbrechen gegen Maya-Ixil-Indigene festgenommen.",
+    "date": "2026-11-29",
+    "category": "Justiz",
+    "url": "/posts/2026-11-29-guatemala-nimmt-ex-oberst-wegen-mutmasslicher-verbrechen-fest.html",
+    "image": "/posts/2026-11-29-guatemala-nimmt-ex-oberst-wegen-mutmasslicher-verbrechen-fest-hero.jpg",
+    "images": [
+      "/posts/2026-11-29-guatemala-nimmt-ex-oberst-wegen-mutmasslicher-verbrechen-fest-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/guatemala-ex-oberst-wegen-ermordung-von-indigenen-festgenommen/a-80089965"
+  },
+  {
     "slug": "2026-11-29-netanjahu-bietet-eisenkot-gemeinsame-regierung-mit-fuehrungswechsel-an",
     "title": "Netanjahu bietet Eisenkot gemeinsame Regierung mit Führungswechsel an",
     "excerpt": "Netanjahu schlägt seinem Rivalen Eisenkot eine gemeinsame Regierung mit wechselnder Führung vor; zugleich stuft Raam-Chef Abbas die Hamas als Terrororganisation ein.",
