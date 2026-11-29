@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-29-netanjahu-bietet-eisenkot-gemeinsame-regierung-mit-fuehrungswechsel-an",
+    "title": "Netanjahu bietet Eisenkot gemeinsame Regierung mit Führungswechsel an",
+    "excerpt": "Netanjahu schlägt seinem Rivalen Eisenkot eine gemeinsame Regierung mit wechselnder Führung vor; zugleich stuft Raam-Chef Abbas die Hamas als Terrororganisation ein.",
+    "date": "2026-11-29",
+    "category": "Politik",
+    "url": "/posts/2026-11-29-netanjahu-bietet-eisenkot-gemeinsame-regierung-mit-fuehrungswechsel-an.html",
+    "image": "/posts/2026-11-29-netanjahu-bietet-eisenkot-gemeinsame-regierung-mit-fuehrungswechsel-an-hero.jpg",
+    "images": [
+      "/posts/2026-11-29-netanjahu-bietet-eisenkot-gemeinsame-regierung-mit-fuehrungswechsel-an-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649"
+  },
+  {
     "slug": "2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp",
     "title": "Medikamente werden in iranischen Apotheken knapp",
     "excerpt": "In Teheran suchen Patienten vergeblich nach Insulin und Chlorpromazin; Apotheker melden zudem Engpässe bei zahlreichen weiteren Arzneimitteln.",
