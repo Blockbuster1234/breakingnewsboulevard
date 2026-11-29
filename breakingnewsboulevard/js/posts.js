@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten",
+    "title": "Russische Angriffe töten Zivilisten in mehreren ukrainischen Städten",
+    "excerpt": "Russische Angriffe auf Saporischschja, Odessa und Krementschuk forderten Todesopfer; in Charkiw wurden Menschen verletzt.",
+    "date": "2026-11-29",
+    "category": "Welt",
+    "url": "/posts/2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten.html",
+    "image": "/posts/2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten-hero.jpg",
+    "images": [
+      "/posts/2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
+  },
+  {
     "slug": "2026-11-29-gewaltsame-proteste-in-tirana-elf-verletzte",
     "title": "Gewaltsame Proteste in Tirana: Elf Verletzte",
     "excerpt": "Bei regierungskritischen Protesten in Tirana wurden elf Menschen verletzt; acht von ihnen kamen ins Krankenhaus.",

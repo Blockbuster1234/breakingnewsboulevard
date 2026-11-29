@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten",
+    "title": "Russische Angriffe töten Zivilisten in mehreren ukrainischen Städten",
+    "excerpt": "Russische Angriffe auf Saporischschja, Odessa und Krementschuk forderten Todesopfer; in Charkiw wurden Menschen verletzt.",
+    "date": "2026-11-29",
+    "category": "Welt",
+    "url": "/posts/2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten.html",
+    "image": "/posts/2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten-hero.jpg",
+    "images": [
+      "/posts/2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sun, 29 Nov 2026 15:22:26 +0100"
+    },
+    "body": "Russische Angriffe töteten in mehreren ukrainischen Städten Zivilisten: In Saporischschja, Odessa und Krementschuk starben Menschen, während Behörden in Charkiw Verletzte meldeten.\n\nDie ukrainische Flugabwehr berichtete von 140 russischen Drohnen im Land, von denen 101 abgewehrt worden seien. Russland meldete seinerseits ukrainische Drohnen in Richtung der Hauptstadtregion Moskau; Bürgermeister Sergej Sobjanin zufolge wurde der Großteil abgeschossen.",
+    "imagePrompt": "Stylized editorial illustration of a damaged Ukrainian residential courtyard at night, scattered debris and broken windows under a muted, somber sky; no people, text, or logos.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Russische Angriffe töten Zivilisten in mehreren ukrainischen Städten",
+    "wordCount": 55,
+    "sourcePublishedAt": "Sun, 29 Nov 2026 15:22:26 +0100",
+    "createdAt": "2026-11-29T14:37:40.238Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-11-29T14:37:41.031Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-11-29-gewaltsame-proteste-in-tirana-elf-verletzte",
     "title": "Gewaltsame Proteste in Tirana: Elf Verletzte",
     "excerpt": "Bei regierungskritischen Protesten in Tirana wurden elf Menschen verletzt; acht von ihnen kamen ins Krankenhaus.",
