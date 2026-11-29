@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp",
+    "title": "Medikamente werden in iranischen Apotheken knapp",
+    "excerpt": "In Teheran suchen Patienten vergeblich nach Insulin und Chlorpromazin; Apotheker melden zudem Engpässe bei zahlreichen weiteren Arzneimitteln.",
+    "date": "2026-11-29",
+    "category": "Gesundheit",
+    "url": "/posts/2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp.html",
+    "image": "/posts/2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp-hero.jpg",
+    "images": [
+      "/posts/2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Im Iran werden Medikamente immer knapper",
+      "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-11-29T13:42:00Z"
+    },
+    "body": "In Teheran finden Patienten wie Ahmad und Mitra nach eigenen Angaben trotz langer Suche wichtige Medikamente wie Chlorpromazin und Insulin nicht in Apotheken.\n\nApotheker berichten von fehlenden Arzneimitteln, darunter Psychopharmaka, Parkinsonmittel und Insulinampullen. Eine Apothekerin aus Mahabad sagt, in spezialisierten Apotheken könnten mehr als 100 Artikel fehlen; schwer erhältliche Medikamente würden teils zum Zehnfachen des offiziellen Preises verkauft.",
+    "imagePrompt": "Illustrated editorial scene inside a Tehran pharmacy at dusk, sparse medicine shelves and an empty insulin storage space, subdued and concerned atmosphere, painterly non-photorealistic style, no people, labels, or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Medikamente werden in iranischen Apotheken knapp",
+    "wordCount": 58,
+    "sourcePublishedAt": "2026-11-29T13:42:00Z",
+    "createdAt": "2026-11-29T19:37:23.704Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-11-29T19:37:24.480Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-11-29-schweizer-stimmen-fuer-erleichterte-waffenexporte-und-feuerwerksverbot",
     "title": "Schweizer stimmen für erleichterte Waffenexporte und Feuerwerksverbot",
     "excerpt": "Hochrechnungen zufolge unterstützen 54 Prozent gelockerte Waffenexportregeln; 61 Prozent stimmten für ein Verbot lauter Feuerwerkskörper.",

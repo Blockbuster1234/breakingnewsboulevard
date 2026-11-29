@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp",
+    "title": "Medikamente werden in iranischen Apotheken knapp",
+    "excerpt": "In Teheran suchen Patienten vergeblich nach Insulin und Chlorpromazin; Apotheker melden zudem Engpässe bei zahlreichen weiteren Arzneimitteln.",
+    "date": "2026-11-29",
+    "category": "Gesundheit",
+    "url": "/posts/2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp.html",
+    "image": "/posts/2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp-hero.jpg",
+    "images": [
+      "/posts/2026-11-29-medikamente-werden-in-iranischen-apotheken-knapp-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781"
+  },
+  {
     "slug": "2026-11-29-schweizer-stimmen-fuer-erleichterte-waffenexporte-und-feuerwerksverbot",
     "title": "Schweizer stimmen für erleichterte Waffenexporte und Feuerwerksverbot",
     "excerpt": "Hochrechnungen zufolge unterstützen 54 Prozent gelockerte Waffenexportregeln; 61 Prozent stimmten für ein Verbot lauter Feuerwerkskörper.",
