@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-29-schweizer-stimmen-fuer-erleichterte-waffenexporte-und-feuerwerksverbot",
+    "title": "Schweizer stimmen für erleichterte Waffenexporte und Feuerwerksverbot",
+    "excerpt": "Hochrechnungen zufolge unterstützen 54 Prozent gelockerte Waffenexportregeln; 61 Prozent stimmten für ein Verbot lauter Feuerwerkskörper.",
+    "date": "2026-11-29",
+    "category": "Welt",
+    "url": "/posts/2026-11-29-schweizer-stimmen-fuer-erleichterte-waffenexporte-und-feuerwerksverbot.html",
+    "image": "/posts/2026-11-29-schweizer-stimmen-fuer-erleichterte-waffenexporte-und-feuerwerksverbot-hero.jpg",
+    "images": [
+      "/posts/2026-11-29-schweizer-stimmen-fuer-erleichterte-waffenexporte-und-feuerwerksverbot-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/schweizer-stimmen-f%C3%BCr-mehr-waffenexporte-und-b%C3%B6llerverbot/a-80090147"
+  },
+  {
     "slug": "2026-11-29-russische-angriffe-toeten-zivilisten-in-mehreren-ukrainischen-staedten",
     "title": "Russische Angriffe töten Zivilisten in mehreren ukrainischen Städten",
     "excerpt": "Russische Angriffe auf Saporischschja, Odessa und Krementschuk forderten Todesopfer; in Charkiw wurden Menschen verletzt.",
