@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke",
+    "title": "Schweizer stimmen für Verbot lauter privater Feuerwerke",
+    "excerpt": "59,8 Prozent der Abstimmenden in der Schweiz befürworteten ein Verbot lauter Feuerwerke für Privatpersonen.",
+    "date": "2026-11-30",
+    "category": "Welt",
+    "url": "/posts/2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke.html",
+    "image": "/posts/2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke-hero.jpg",
+    "images": [
+      "/posts/2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sun, 29 Nov 2026 17:41:03 +0100"
+    },
+    "body": "In der Schweiz haben 59,8 Prozent der Abstimmenden dafür votiert, laute Feuerwerke landesweit für Privatpersonen zu verbieten und das Verbot in der Bundesverfassung zu verankern.\n\nDie Initiative begründet ihren Vorstoß vor allem mit dem Schutz von Haus- und Wildtieren vor Stress und Panik. Das Verbot greift nicht sofort: Der Gesetzgeber muss es binnen zwei Jahren umsetzen und noch festlegen, welche Lärmwerte gelten. Öffentliches Feuerwerk bei Festen und zum Nationalfeiertag bleibt erlaubt.",
+    "imagePrompt": "Illustrated Swiss alpine meadow at dusk with a small, distant burst of noisy fireworks above the hills and a calm countryside atmosphere; editorial illustration, no people, text, buildings, or flags.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Schweizer stimmen für Verbot lauter privater Feuerwerke",
+    "wordCount": 72,
+    "sourcePublishedAt": "Sun, 29 Nov 2026 17:41:03 +0100",
+    "createdAt": "2026-11-30T02:22:26.269Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-11-30T02:22:27.039Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-11-29-guatemala-nimmt-ex-oberst-wegen-mutmasslicher-verbrechen-fest",
     "title": "Guatemala nimmt Ex-Oberst wegen mutmaßlicher Verbrechen fest",
     "excerpt": "Otto Noack wurde in Guatemala-Stadt wegen seiner mutmaßlichen Beteiligung an Verbrechen gegen Maya-Ixil-Indigene festgenommen.",

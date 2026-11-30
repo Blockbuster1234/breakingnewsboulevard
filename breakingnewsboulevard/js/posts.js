@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke",
+    "title": "Schweizer stimmen für Verbot lauter privater Feuerwerke",
+    "excerpt": "59,8 Prozent der Abstimmenden in der Schweiz befürworteten ein Verbot lauter Feuerwerke für Privatpersonen.",
+    "date": "2026-11-30",
+    "category": "Welt",
+    "url": "/posts/2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke.html",
+    "image": "/posts/2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke-hero.jpg",
+    "images": [
+      "/posts/2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html"
+  },
+  {
     "slug": "2026-11-29-guatemala-nimmt-ex-oberst-wegen-mutmasslicher-verbrechen-fest",
     "title": "Guatemala nimmt Ex-Oberst wegen mutmaßlicher Verbrechen fest",
     "excerpt": "Otto Noack wurde in Guatemala-Stadt wegen seiner mutmaßlichen Beteiligung an Verbrechen gegen Maya-Ixil-Indigene festgenommen.",
