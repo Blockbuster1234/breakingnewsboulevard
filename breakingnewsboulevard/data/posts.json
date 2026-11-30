@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden",
+    "title": "Bund muss bei Klagen wegen Corona-Impfungen verklagt werden",
+    "excerpt": "Der Bundesgerichtshof hat entschieden, dass Betroffene bei möglichen Behandlungsfehlern nach Corona-Impfungen den Bund verklagen müssen.",
+    "date": "2026-11-30",
+    "category": "Justiz",
+    "url": "/posts/2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden.html",
+    "image": "/posts/2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden-hero.jpg",
+    "images": [
+      "/posts/2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Warum der Bund für Corona-Impfschäden haftet",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Mon, 30 Nov 2026 18:23:05 +0100"
+    },
+    "body": "Der Bundesgerichtshof hat in einem Verfahren aus Baden-Württemberg entschieden, dass der Bund für mögliche Behandlungsfehler bei Corona-Impfungen während der Pandemie verklagt werden muss.\n\nDas Urteil klärt, gegen wen Betroffene Schadenersatz einklagen müssen, entscheidet aber nicht über den konkreten Anspruch eines Mannes, der nach einer Impfung gesundheitliche Beschwerden geltend macht. Das Oberlandesgericht Stuttgart muss nun prüfen, ob ein Behandlungsfehler und ein Impfschaden vorliegen.",
+    "imagePrompt": "Editorial illustration of a medical syringe beside legal scales on a courtroom table in Stuttgart, soft daylight and a sober atmosphere, stylized and non-photorealistic; no people, text, logos, or flags.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Bund muss bei Klagen wegen Corona-Impfungen verklagt werden",
+    "wordCount": 62,
+    "sourcePublishedAt": "Mon, 30 Nov 2026 18:23:05 +0100",
+    "createdAt": "2026-11-30T17:30:42.167Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-11-30T17:30:43.089Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke",
     "title": "Schweizer stimmen für Verbot lauter privater Feuerwerke",
     "excerpt": "59,8 Prozent der Abstimmenden in der Schweiz befürworteten ein Verbot lauter Feuerwerke für Privatpersonen.",

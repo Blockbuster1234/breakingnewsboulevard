@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden",
+    "title": "Bund muss bei Klagen wegen Corona-Impfungen verklagt werden",
+    "excerpt": "Der Bundesgerichtshof hat entschieden, dass Betroffene bei möglichen Behandlungsfehlern nach Corona-Impfungen den Bund verklagen müssen.",
+    "date": "2026-11-30",
+    "category": "Justiz",
+    "url": "/posts/2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden.html",
+    "image": "/posts/2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden-hero.jpg",
+    "images": [
+      "/posts/2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html"
+  },
+  {
     "slug": "2026-11-30-schweizer-stimmen-fuer-verbot-lauter-privater-feuerwerke",
     "title": "Schweizer stimmen für Verbot lauter privater Feuerwerke",
     "excerpt": "59,8 Prozent der Abstimmenden in der Schweiz befürworteten ein Verbot lauter Feuerwerke für Privatpersonen.",
