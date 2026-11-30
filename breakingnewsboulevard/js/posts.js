@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-11-30-spanische-sozialdemokraten-verlieren-wahl-sanchez-gibt-parteivorsitz-ab",
+    "title": "Spanische Sozialdemokraten verlieren Wahl, Sánchez gibt Parteivorsitz ab",
+    "excerpt": "Die Sozialdemokraten erringen 116 Sitze, die Partido Popular 134; Pedro Sánchez tritt als Parteichef zurück.",
+    "date": "2026-11-30",
+    "category": "Welt",
+    "url": "/posts/2026-11-30-spanische-sozialdemokraten-verlieren-wahl-sanchez-gibt-parteivorsitz-ab.html",
+    "image": "/posts/2026-11-30-spanische-sozialdemokraten-verlieren-wahl-sanchez-gibt-parteivorsitz-ab-hero.jpg",
+    "images": [
+      "/posts/2026-11-30-spanische-sozialdemokraten-verlieren-wahl-sanchez-gibt-parteivorsitz-ab-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html"
+  },
+  {
     "slug": "2026-11-30-bund-muss-bei-klagen-wegen-corona-impfungen-verklagt-werden",
     "title": "Bund muss bei Klagen wegen Corona-Impfungen verklagt werden",
     "excerpt": "Der Bundesgerichtshof hat entschieden, dass Betroffene bei möglichen Behandlungsfehlern nach Corona-Impfungen den Bund verklagen müssen.",
