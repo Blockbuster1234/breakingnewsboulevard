@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer",
+    "title": "BSW und FDP ändern ihren Kurs zur AfD-Brandmauer",
+    "excerpt": "Das BSW schließt eine Zusammenarbeit mit der AfD nicht grundsätzlich aus und will sich bei der Ministerpräsidentenwahl in Sachsen-Anhalt enthalten; die FDP erlaubt freie Abstimmung",
+    "date": "2026-12-01",
+    "category": "Politik",
+    "url": "/posts/2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer.html",
+    "image": "/posts/2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer-hero.jpg",
+    "images": [
+      "/posts/2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "BSW und FDP lassen die AfD-Brandmauer weiter bröckeln - auch die CDU hat sie teilweise schon eingerissen",
+      "url": "https://www.dw.com/de/bsw-und-fdp-lassen-die-afd-brandmauer-weiter-br%C3%B6ckeln-auch-die-cdu-hat-sie-teilweise-schon-eingerissen/a-80098234",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-11-30T15:59:00Z"
+    },
+    "body": "Das BSW beschloss auf seinem Bundesparteitag in Dresden, eine Zusammenarbeit mit der AfD nicht grundsätzlich auszuschließen; zugleich änderte die FDP ihren Kurs zur sogenannten Brandmauer.\n\nDas BSW will sich bei der für den 8. Dezember geplanten Wahl des Ministerpräsidenten in Sachsen-Anhalt enthalten; dadurch könnte AfD-Kandidat Ulrich Siegmund gewählt werden. Die FDP erlaubt ihren Mandatsträgern, unabhängig von anderen Parteien abzustimmen, schließt aber Absprachen, Zusammenarbeit und Koalitionen mit extremen Parteien aus.",
+    "imagePrompt": "Editorial illustration of ballot papers and a voting box in a stylized parliamentary chamber in Saxony-Anhalt, suggesting a consequential ministerial election; subdued winter daylight and a tense, restrained mood. No people, text, logos or flags; non-photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: BSW und FDP ändern ihren Kurs zur AfD-Brandmauer",
+    "wordCount": 69,
+    "sourcePublishedAt": "2026-11-30T15:59:00Z",
+    "createdAt": "2026-12-01T00:23:59.272Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-01T00:23:59.748Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-11-30-spanische-sozialdemokraten-verlieren-wahl-sanchez-gibt-parteivorsitz-ab",
     "title": "Spanische Sozialdemokraten verlieren Wahl, Sánchez gibt Parteivorsitz ab",
     "excerpt": "Die Sozialdemokraten erringen 116 Sitze, die Partido Popular 134; Pedro Sánchez tritt als Parteichef zurück.",

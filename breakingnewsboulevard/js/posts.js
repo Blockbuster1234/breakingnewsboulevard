@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer",
+    "title": "BSW und FDP ändern ihren Kurs zur AfD-Brandmauer",
+    "excerpt": "Das BSW schließt eine Zusammenarbeit mit der AfD nicht grundsätzlich aus und will sich bei der Ministerpräsidentenwahl in Sachsen-Anhalt enthalten; die FDP erlaubt freie Abstimmung",
+    "date": "2026-12-01",
+    "category": "Politik",
+    "url": "/posts/2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer.html",
+    "image": "/posts/2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer-hero.jpg",
+    "images": [
+      "/posts/2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/bsw-und-fdp-lassen-die-afd-brandmauer-weiter-br%C3%B6ckeln-auch-die-cdu-hat-sie-teilweise-schon-eingerissen/a-80098234"
+  },
+  {
     "slug": "2026-11-30-spanische-sozialdemokraten-verlieren-wahl-sanchez-gibt-parteivorsitz-ab",
     "title": "Spanische Sozialdemokraten verlieren Wahl, Sánchez gibt Parteivorsitz ab",
     "excerpt": "Die Sozialdemokraten erringen 116 Sitze, die Partido Popular 134; Pedro Sánchez tritt als Parteichef zurück.",
