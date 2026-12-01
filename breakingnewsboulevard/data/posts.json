@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung",
+    "title": "Keine Einigung über Guterres-Nachfolge nach zehnter Probeabstimmung",
+    "excerpt": "Im UN-Sicherheitsrat gibt es auch nach der zehnten Probeabstimmung keine Entscheidung über die Nachfolge von António Guterres.",
+    "date": "2026-12-01",
+    "category": "Welt",
+    "url": "/posts/2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung.html",
+    "image": "/posts/2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung-hero.jpg",
+    "images": [
+      "/posts/2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
+      "url": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Tue, 01 Dec 2026 05:18:58 +0100"
+    },
+    "body": "Im UN-Sicherheitsrat ist auch nach der zehnten Probeabstimmung keine Entscheidung über die Nachfolge von Generalsekretär António Guterres gefallen.\n\nDer Sicherheitsrat muss zunächst einen Kandidaten mit mindestens neun Ja-Stimmen und ohne Nein einer Vetomacht unterstützen; anschließend wählt die Generalversammlung. Guterres scheidet Ende Dezember aus dem Amt, während eine Einigung weiter aussteht; eine automatische Regelung für den Fall eines Scheiterns sieht die UN-Charta nicht vor.",
+    "imagePrompt": "Editorial illustration of an empty United Nations Security Council chamber in New York, red and white ballot papers on a table, late-evening subdued atmosphere, muted colors, no people, no text, not photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Keine Einigung über Guterres-Nachfolge nach zehnter Probeabstimmung",
+    "wordCount": 63,
+    "sourcePublishedAt": "Tue, 01 Dec 2026 05:18:58 +0100",
+    "createdAt": "2026-12-01T05:16:24.975Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-01T05:16:25.777Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer",
     "title": "BSW und FDP ändern ihren Kurs zur AfD-Brandmauer",
     "excerpt": "Das BSW schließt eine Zusammenarbeit mit der AfD nicht grundsätzlich aus und will sich bei der Ministerpräsidentenwahl in Sachsen-Anhalt enthalten; die FDP erlaubt freie Abstimmung",

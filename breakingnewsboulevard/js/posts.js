@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung",
+    "title": "Keine Einigung über Guterres-Nachfolge nach zehnter Probeabstimmung",
+    "excerpt": "Im UN-Sicherheitsrat gibt es auch nach der zehnten Probeabstimmung keine Entscheidung über die Nachfolge von António Guterres.",
+    "date": "2026-12-01",
+    "category": "Welt",
+    "url": "/posts/2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung.html",
+    "image": "/posts/2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung-hero.jpg",
+    "images": [
+      "/posts/2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html"
+  },
+  {
     "slug": "2026-12-01-bsw-und-fdp-aendern-ihren-kurs-zur-afd-brandmauer",
     "title": "BSW und FDP ändern ihren Kurs zur AfD-Brandmauer",
     "excerpt": "Das BSW schließt eine Zusammenarbeit mit der AfD nicht grundsätzlich aus und will sich bei der Ministerpräsidentenwahl in Sachsen-Anhalt enthalten; die FDP erlaubt freie Abstimmung",
