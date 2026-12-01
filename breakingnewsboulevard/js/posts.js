@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr",
+    "title": "Viele Süßwaren vor Nikolaus günstiger als vor einem Jahr",
+    "excerpt": "Schokolade, Kekse und Nüsse kosteten im Oktober weniger als ein Jahr zuvor – doch einzelne Schokoladenprodukte wurden teurer.",
+    "date": "2026-12-01",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr.html",
+    "image": "/posts/2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr-hero.jpg",
+    "images": [
+      "/posts/2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html"
+  },
+  {
     "slug": "2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel",
     "title": "Agit Kabayel verteidigt in Düsseldorf seinen Schwergewichtstitel",
     "excerpt": "Der deutsche Box-Weltmeister besiegt Nelson Hysa in Düsseldorf und spricht danach über fehlende Anerkennung und seine kurdischen Wurzeln.",

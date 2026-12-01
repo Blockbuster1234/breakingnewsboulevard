@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr",
+    "title": "Viele Süßwaren vor Nikolaus günstiger als vor einem Jahr",
+    "excerpt": "Schokolade, Kekse und Nüsse kosteten im Oktober weniger als ein Jahr zuvor – doch einzelne Schokoladenprodukte wurden teurer.",
+    "date": "2026-12-01",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr.html",
+    "image": "/posts/2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr-hero.jpg",
+    "images": [
+      "/posts/2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Tue, 01 Dec 2026 10:21:26 +0100"
+    },
+    "body": "Vor dem Nikolaustag waren viele Süßwaren in Deutschland günstiger als im Vorjahresmonat, wie Zahlen des Statistischen Bundesamts zeigen.\n\nIm Oktober sanken die Preise für Kekse um 3,2 Prozent und für Erdnüsse sowie Studentenfutter um 3,3 Prozent. Schokoladentafeln verbilligten sich um 5,5 Prozent, während Riegel und andere Schokoladenerzeugnisse 3,2 Prozent mehr kosteten. Über fünf Jahre verteuerten sich Süßwaren insgesamt um 34,6 Prozent.",
+    "imagePrompt": "Illustrated still life of chocolate bars, cookies, and a bowl of peanuts arranged on a winter table in Germany before Nikolaus Day, quiet early evening mood, warm seasonal colors, editorial illustration, not photorealistic",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Viele Süßwaren vor Nikolaus günstiger als vor einem Jahr",
+    "wordCount": 66,
+    "sourcePublishedAt": "Tue, 01 Dec 2026 10:21:26 +0100",
+    "createdAt": "2026-12-01T09:41:56.235Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-01T09:41:56.908Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel",
     "title": "Agit Kabayel verteidigt in Düsseldorf seinen Schwergewichtstitel",
     "excerpt": "Der deutsche Box-Weltmeister besiegt Nelson Hysa in Düsseldorf und spricht danach über fehlende Anerkennung und seine kurdischen Wurzeln.",
