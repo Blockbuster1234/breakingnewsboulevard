@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel",
+    "title": "Agit Kabayel verteidigt in Düsseldorf seinen Schwergewichtstitel",
+    "excerpt": "Der deutsche Box-Weltmeister besiegt Nelson Hysa in Düsseldorf und spricht danach über fehlende Anerkennung und seine kurdischen Wurzeln.",
+    "date": "2026-12-01",
+    "category": "Sport",
+    "url": "/posts/2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel.html",
+    "image": "/posts/2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel-hero.jpg",
+    "images": [
+      "/posts/2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/agit-kabayel-box-weltmeister-f%C3%BCr-deutschland-und-kurdistan/a-80096797"
+  },
+  {
     "slug": "2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung",
     "title": "Keine Einigung über Guterres-Nachfolge nach zehnter Probeabstimmung",
     "excerpt": "Im UN-Sicherheitsrat gibt es auch nach der zehnten Probeabstimmung keine Entscheidung über die Nachfolge von António Guterres.",

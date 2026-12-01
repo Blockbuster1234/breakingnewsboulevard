@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel",
+    "title": "Agit Kabayel verteidigt in Düsseldorf seinen Schwergewichtstitel",
+    "excerpt": "Der deutsche Box-Weltmeister besiegt Nelson Hysa in Düsseldorf und spricht danach über fehlende Anerkennung und seine kurdischen Wurzeln.",
+    "date": "2026-12-01",
+    "category": "Sport",
+    "url": "/posts/2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel.html",
+    "image": "/posts/2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel-hero.jpg",
+    "images": [
+      "/posts/2026-12-01-agit-kabayel-verteidigt-in-duesseldorf-seinen-schwergewichtstitel-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Agit Kabayel: Box-Weltmeister für Deutschland und Kurdistan kämpft um Anerkennung von Migranten",
+      "url": "https://www.dw.com/de/agit-kabayel-box-weltmeister-f%C3%BCr-deutschland-und-kurdistan/a-80096797",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-11-30T13:27:00Z"
+    },
+    "body": "Der deutsche Schwergewichts-Weltmeister Agit Kabayel hat in Düsseldorf seinen Titel gegen den Albaner Nelson Hysa durch technischen K.o. verteidigt und danach fehlende Anerkennung aus der deutschen Politik angesprochen.\n\nDer Sieg war Kabayels erste Titelverteidigung, nachdem er zum regulären Weltmeister des WBC aufgestiegen war. Mit seinem Erfolg unterstrich er, dass er den Titel auch im Ring behauptet; zugleich sieht er seine Geschichte als Signal für Menschen mit Migrationsgeschichte.",
+    "imagePrompt": "Stylized editorial illustration of a boxing ring in a Düsseldorf arena at night, a championship belt resting on the ring ropes after a bout, energetic warm arena lights and a triumphant atmosphere; no people or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Agit Kabayel verteidigt in Düsseldorf seinen Schwergewichtstitel",
+    "wordCount": 67,
+    "sourcePublishedAt": "2026-11-30T13:27:00Z",
+    "createdAt": "2026-12-01T08:03:01.584Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-01T08:03:02.360Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-01-keine-einigung-ueber-guterres-nachfolge-nach-zehnter-probeabstimmung",
     "title": "Keine Einigung über Guterres-Nachfolge nach zehnter Probeabstimmung",
     "excerpt": "Im UN-Sicherheitsrat gibt es auch nach der zehnten Probeabstimmung keine Entscheidung über die Nachfolge von António Guterres.",
