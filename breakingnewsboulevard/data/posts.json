@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung",
+    "title": "Kriminelle nutzen Hawala für Geldwäsche und Schleusung",
+    "excerpt": "Ermittlungen zeigen, wie organisierte Gruppen Hawala-Netzwerke und Apps für Geldtransfers nutzen.",
+    "date": "2026-12-02",
+    "category": "Justiz",
+    "url": "/posts/2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung.html",
+    "image": "/posts/2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung-hero.jpg",
+    "images": [
+      "/posts/2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "So nutzen Kriminelle das Untergrund-Finanzsystem Hawala",
+      "url": "https://www.tagesschau.de/investigativ/mdr/hawala-geldwaesche-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Wed, 02 Dec 2026 06:00:15 +0100"
+    },
+    "body": "Ermittlungen in Deutschland und weiteren EU-Staaten zeigen, dass kriminelle Gruppen das Hawala-System für Geldwäsche und Finanztransfers nutzen, darunter bei Schleusungen nach Europa.\n\nEin in einem Verfahren in Traunstein sichergestelltes Mobiltelefon enthielt Chats und Hawala-Apps; ein inzwischen verurteilter Mann soll damit drei Millionen Euro für ein Schleuser-Netzwerk transferiert haben. Ermittler sehen zudem einen Wandel hin zu digitalen, international verknüpften Netzwerken. Die Bundesregierung plant, dem Zoll mehr Befugnisse zur Beschlagnahme mutmaßlich krimineller Vermögenswerte zu geben.",
+    "imagePrompt": "Editorial illustration of a discreet cash-transfer arrangement represented by sealed cash bundles and a smartphone with abstract, unmarked interface on a table in Traunstein, Germany, at dawn; subdued investigative mood, stylized, non-photorealistic, no people or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Kriminelle nutzen Hawala für Geldwäsche und Schleusung",
+    "wordCount": 73,
+    "sourcePublishedAt": "Wed, 02 Dec 2026 06:00:15 +0100",
+    "createdAt": "2026-12-02T06:17:51.857Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-02T06:17:52.525Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china",
     "title": "Xi empfängt Kim Jong Un zu dessen erstem Staatsbesuch in China",
     "excerpt": "Xi Jinping hat Kim Jong Un in Peking empfangen; die Staatschefs führten Gespräche über die Beziehungen zwischen China und Nordkorea.",

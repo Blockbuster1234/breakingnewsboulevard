@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung",
+    "title": "Kriminelle nutzen Hawala für Geldwäsche und Schleusung",
+    "excerpt": "Ermittlungen zeigen, wie organisierte Gruppen Hawala-Netzwerke und Apps für Geldtransfers nutzen.",
+    "date": "2026-12-02",
+    "category": "Justiz",
+    "url": "/posts/2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung.html",
+    "image": "/posts/2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung-hero.jpg",
+    "images": [
+      "/posts/2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/investigativ/mdr/hawala-geldwaesche-100.html"
+  },
+  {
     "slug": "2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china",
     "title": "Xi empfängt Kim Jong Un zu dessen erstem Staatsbesuch in China",
     "excerpt": "Xi Jinping hat Kim Jong Un in Peking empfangen; die Staatschefs führten Gespräche über die Beziehungen zwischen China und Nordkorea.",
