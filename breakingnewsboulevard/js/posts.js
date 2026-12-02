@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-02-starkregen-ueberschwemmt-zelte-und-beschaedigt-gebaeude-im-gazastreifen",
+    "title": "Starkregen überschwemmt Zelte und beschädigt Gebäude im Gazastreifen",
+    "excerpt": "Ein Sturmtief hat im Gazastreifen Zelte von Kriegsvertriebenen überflutet und beschädigte Gebäude gefährdet.",
+    "date": "2026-12-02",
+    "category": "Welt",
+    "url": "/posts/2026-12-02-starkregen-ueberschwemmt-zelte-und-beschaedigt-gebaeude-im-gazastreifen.html",
+    "image": "/posts/2026-12-02-starkregen-ueberschwemmt-zelte-und-beschaedigt-gebaeude-im-gazastreifen-hero.jpg",
+    "images": [
+      "/posts/2026-12-02-starkregen-ueberschwemmt-zelte-und-beschaedigt-gebaeude-im-gazastreifen-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html"
+  },
+  {
     "slug": "2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten",
     "title": "Kein Beleg für Verbot von Frauennamen in Krankenakten",
     "excerpt": "Die Taliban weisen Berichte über ein Verbot zurück; ein Faktencheck fand keine Belege für eine entsprechende Anordnung in der Provinz Balkh.",
