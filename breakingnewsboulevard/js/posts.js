@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-02-orange-county-airport-legt-den-namen-john-wayne-ab",
+    "title": "Orange County Airport legt den Namen John Wayne ab",
+    "excerpt": "Orange Countys Bezirksverantwortliche benennen den Flughafen nach einer Debatte über Äußerungen John Waynes wieder in Orange County Airport um.",
+    "date": "2026-12-02",
+    "category": "Welt",
+    "url": "/posts/2026-12-02-orange-county-airport-legt-den-namen-john-wayne-ab.html",
+    "image": "/posts/2026-12-02-orange-county-airport-legt-den-namen-john-wayne-ab-hero.jpg",
+    "images": [
+      "/posts/2026-12-02-orange-county-airport-legt-den-namen-john-wayne-ab-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
+  },
+  {
     "slug": "2026-12-02-kriminelle-nutzen-hawala-fuer-geldwaesche-und-schleusung",
     "title": "Kriminelle nutzen Hawala für Geldwäsche und Schleusung",
     "excerpt": "Ermittlungen zeigen, wie organisierte Gruppen Hawala-Netzwerke und Apps für Geldtransfers nutzen.",
