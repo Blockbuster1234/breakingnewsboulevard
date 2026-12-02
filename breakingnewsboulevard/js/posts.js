@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china",
+    "title": "Xi empfängt Kim Jong Un zu dessen erstem Staatsbesuch in China",
+    "excerpt": "Xi Jinping hat Kim Jong Un in Peking empfangen; die Staatschefs führten Gespräche über die Beziehungen zwischen China und Nordkorea.",
+    "date": "2026-12-02",
+    "category": "Welt",
+    "url": "/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china.html",
+    "image": "/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china-hero.jpg",
+    "images": [
+      "/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143"
+  },
+  {
     "slug": "2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr",
     "title": "Viele Süßwaren vor Nikolaus günstiger als vor einem Jahr",
     "excerpt": "Schokolade, Kekse und Nüsse kosteten im Oktober weniger als ein Jahr zuvor – doch einzelne Schokoladenprodukte wurden teurer.",

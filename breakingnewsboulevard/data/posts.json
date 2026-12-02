@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china",
+    "title": "Xi empfängt Kim Jong Un zu dessen erstem Staatsbesuch in China",
+    "excerpt": "Xi Jinping hat Kim Jong Un in Peking empfangen; die Staatschefs führten Gespräche über die Beziehungen zwischen China und Nordkorea.",
+    "date": "2026-12-02",
+    "category": "Welt",
+    "url": "/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china.html",
+    "image": "/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china-hero.jpg",
+    "images": [
+      "/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Nordkoreas Machthaber Kim zu Staatsbesuch in China",
+      "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-01T14:52:00Z"
+    },
+    "body": "Bei seinem ersten Staatsbesuch in China ist Nordkoreas Machthaber Kim Jong Un in Peking von Xi Jinping empfangen worden; anschließend sprachen beide Staatschefs miteinander.\n\nFür Kim ist es bereits die siebte Reise nach China, aber seine erste Visite mit dem höchsten protokollarischen Rang. Nordkorea ist wirtschaftlich stark von China abhängig: Fast sein gesamter offiziell erfasster Außenhandel entfällt auf den Nachbarn.",
+    "imagePrompt": "Illustration of an armored train arriving in Beijing, with a railway platform and muted city shapes in the background; subdued daylight and a formal, quiet atmosphere, editorial painted style.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Xi empfängt Kim Jong Un zu dessen erstem Staatsbesuch in China",
+    "wordCount": 60,
+    "sourcePublishedAt": "2026-12-01T14:52:00Z",
+    "createdAt": "2026-12-02T00:42:20.740Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-02T00:42:21.383Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr",
     "title": "Viele Süßwaren vor Nikolaus günstiger als vor einem Jahr",
     "excerpt": "Schokolade, Kekse und Nüsse kosteten im Oktober weniger als ein Jahr zuvor – doch einzelne Schokoladenprodukte wurden teurer.",

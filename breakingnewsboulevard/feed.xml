@@ -6,7 +6,16 @@
     <atom:link href="https://www.breakingnewsboulevard.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weltnachrichten, taeglich in eigenen Worten zusammengefasst.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Xi empfängt Kim Jong Un zu dessen erstem Staatsbesuch in China</title>
+      <link>https://www.breakingnewsboulevard.com/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china.html</link>
+      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Welt</category>
+      <description>Xi Jinping hat Kim Jong Un in Peking empfangen; die Staatschefs führten Gespräche über die Beziehungen zwischen China und Nordkorea.</description>
+      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-02-xi-empfaengt-kim-jong-un-zu-dessen-erstem-staatsbesuch-in-china-hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Viele Süßwaren vor Nikolaus günstiger als vor einem Jahr</title>
       <link>https://www.breakingnewsboulevard.com/posts/2026-12-01-viele-suesswaren-vor-nikolaus-guenstiger-als-vor-einem-jahr.html</link>
@@ -267,15 +276,6 @@
       <category>Wissenschaft</category>
       <description>Die NASA-Sonde DART traf den Asteroiden Dimorphos, wodurch seine Umlaufzeit um Didymos stark verkürzt wurde.</description>
       <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-11-26-nasa-sonde-dart-trifft-dimorphos-umlaufzeit-verkuerzt-hero.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>FC Bayern bestätigt Musialas Untersuchung am 22. April 2025</title>
-      <link>https://www.breakingnewsboulevard.com/posts/2026-11-26-fc-bayern-bestaetigt-musialas-untersuchung-am-22-april-2025.html</link>
-      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-11-26-fc-bayern-bestaetigt-musialas-untersuchung-am-22-april-2025.html</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <description>Der FC Bayern München hat bestätigt, dass Jamal Musiala erstmals am 22. April 2025 wegen neurologischer Symptome untersucht wurde.</description>
-      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-11-26-fc-bayern-bestaetigt-musialas-untersuchung-am-22-april-2025-hero.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
