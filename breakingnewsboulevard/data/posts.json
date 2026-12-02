@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten",
+    "title": "Kein Beleg für Verbot von Frauennamen in Krankenakten",
+    "excerpt": "Die Taliban weisen Berichte über ein Verbot zurück; ein Faktencheck fand keine Belege für eine entsprechende Anordnung in der Provinz Balkh.",
+    "date": "2026-12-02",
+    "category": "Welt",
+    "url": "/posts/2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten.html",
+    "image": "/posts/2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten-hero.jpg",
+    "images": [
+      "/posts/2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Streichen die Taliban wirklich die Namen von Frauen?",
+      "url": "https://www.tagesschau.de/ausland/asien/afghanistan-frauen-namen-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Wed, 02 Dec 2026 15:24:47 +0100"
+    },
+    "body": "Ein angebliches Verbot, Frauennamen aus Krankenakten zu entfernen, ist in der afghanischen Provinz Balkh nicht belegt; die Taliban bestreiten die Meldung.\n\nEin Faktencheck fand kein solches Verbot. In manchen privaten Kliniken ist es aufgrund einer langjährigen Praxis allerdings nicht verpflichtend, Frauennamen auf Rezepten anzugeben; zugleich erschweren Verbote männlicher Gesundheitskräfte, Frauen zu behandeln, den Zugang zur Versorgung.",
+    "imagePrompt": "Editorial illustration of blank medical records and a prescription pad on a desk in a rural clinic in Balkh, Afghanistan, in muted daylight with a subdued atmosphere; no writing, no people, no photorealism.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Kein Beleg für Verbot von Frauennamen in Krankenakten",
+    "wordCount": 56,
+    "sourcePublishedAt": "Wed, 02 Dec 2026 15:24:47 +0100",
+    "createdAt": "2026-12-02T14:49:33.511Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-02T14:49:34.328Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-02-orange-county-airport-legt-den-namen-john-wayne-ab",
     "title": "Orange County Airport legt den Namen John Wayne ab",
     "excerpt": "Orange Countys Bezirksverantwortliche benennen den Flughafen nach einer Debatte über Äußerungen John Waynes wieder in Orange County Airport um.",

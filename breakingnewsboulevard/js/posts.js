@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten",
+    "title": "Kein Beleg für Verbot von Frauennamen in Krankenakten",
+    "excerpt": "Die Taliban weisen Berichte über ein Verbot zurück; ein Faktencheck fand keine Belege für eine entsprechende Anordnung in der Provinz Balkh.",
+    "date": "2026-12-02",
+    "category": "Welt",
+    "url": "/posts/2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten.html",
+    "image": "/posts/2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten-hero.jpg",
+    "images": [
+      "/posts/2026-12-02-kein-beleg-fuer-verbot-von-frauennamen-in-krankenakten-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/asien/afghanistan-frauen-namen-100.html"
+  },
+  {
     "slug": "2026-12-02-orange-county-airport-legt-den-namen-john-wayne-ab",
     "title": "Orange County Airport legt den Namen John Wayne ab",
     "excerpt": "Orange Countys Bezirksverantwortliche benennen den Flughafen nach einer Debatte über Äußerungen John Waynes wieder in Orange County Airport um.",
