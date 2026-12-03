@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung",
+    "title": "Acht US-Techkonzerne drängen auf neue Verschlüsselung",
+    "excerpt": "Acht US-Technologiekonzerne unterstützen den Aufruf, weltweit auf Verschlüsselungsverfahren umzusteigen, die auch künftigen Quantencomputern standhalten sollen.",
+    "date": "2026-12-03",
+    "category": "Technologie",
+    "url": "/posts/2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung.html",
+    "image": "/posts/2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Tech-Konzerne warnen vor Risiken bei Verschlüsselung",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Thu, 03 Dec 2026 14:37:36 +0100"
+    },
+    "body": "Acht US-Technologiekonzerne unterstützen einen Aufruf der US-Regierung, weltweit digitale Systeme auf Post-Quanten-Verschlüsselung umzustellen.\n\nDie neuen Verfahren sollen auch künftigen Quantencomputern standhalten; die Warnung folgt auf vertrauliche Erkenntnisse zu möglichen Schwächen verbreiteter Verschlüsselungsmethoden. Anthropic hatte berichtet, ein Algorithmus könne mathematische Probleme hinter zwei NIST-Standards lösen, erklärte aber, daraus ergebe sich derzeit keine unmittelbare Gefahr. Zugleich sank Bitcoin zeitweise um fast zwölf Prozent und erreichte den tiefsten Stand seit August 2024.",
+    "imagePrompt": "Editorial illustration of a glowing encrypted data network spanning a stylized global map, with geometric quantum computing patterns challenging layered digital locks; cool blue tones and a cautious, tense atmosphere, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Acht US-Techkonzerne drängen auf neue Verschlüsselung",
+    "wordCount": 69,
+    "sourcePublishedAt": "Thu, 03 Dec 2026 14:37:36 +0100",
+    "createdAt": "2026-12-03T13:55:32.504Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-03T13:55:33.004Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk",
     "title": "Länder beraten in Hamburg über privates Silvesterfeuerwerk",
     "excerpt": "Die Innenminister der Länder diskutieren in Hamburg ein mögliches Verbot privater Böllerei; Gewerkschaften und Bündnisse vertreten unterschiedliche Positionen.",

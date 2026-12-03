@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung",
+    "title": "Acht US-Techkonzerne drängen auf neue Verschlüsselung",
+    "excerpt": "Acht US-Technologiekonzerne unterstützen den Aufruf, weltweit auf Verschlüsselungsverfahren umzusteigen, die auch künftigen Quantencomputern standhalten sollen.",
+    "date": "2026-12-03",
+    "category": "Technologie",
+    "url": "/posts/2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung.html",
+    "image": "/posts/2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"
+  },
+  {
     "slug": "2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk",
     "title": "Länder beraten in Hamburg über privates Silvesterfeuerwerk",
     "excerpt": "Die Innenminister der Länder diskutieren in Hamburg ein mögliches Verbot privater Böllerei; Gewerkschaften und Bündnisse vertreten unterschiedliche Positionen.",
