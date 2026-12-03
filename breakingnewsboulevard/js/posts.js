@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk",
+    "title": "Länder beraten in Hamburg über privates Silvesterfeuerwerk",
+    "excerpt": "Die Innenminister der Länder diskutieren in Hamburg ein mögliches Verbot privater Böllerei; Gewerkschaften und Bündnisse vertreten unterschiedliche Positionen.",
+    "date": "2026-12-03",
+    "category": "Politik",
+    "url": "/posts/2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk.html",
+    "image": "/posts/2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/boellerverbot-diskussion-100.html"
+  },
+  {
     "slug": "2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei",
     "title": "US-Gericht macht Weg für Hasans Hinrichtung frei",
     "excerpt": "Ein Berufungsgericht erlaubt die militärische Hinrichtung von Nidal Hasan; seine Anwälte wollen den Obersten Gerichtshof anrufen.",
