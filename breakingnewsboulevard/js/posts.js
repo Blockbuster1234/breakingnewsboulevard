@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel",
+    "title": "Profiklubs stimmen klar für den Erhalt der 50+1-Regel",
+    "excerpt": "30 von 35 abstimmenden Klubs votierten für 50+1; Vorschläge zur einheitlichen Anwendung sollen bis zur ersten Hälfte 2027 folgen.",
+    "date": "2026-12-03",
+    "category": "Sport",
+    "url": "/posts/2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel.html",
+    "image": "/posts/2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/bundesliga-klubs-f%C3%BCr-50-1-ausnahmen-auf-dem-pr%C3%BCfstand/a-80133480"
+  },
+  {
     "slug": "2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung",
     "title": "Acht US-Techkonzerne drängen auf neue Verschlüsselung",
     "excerpt": "Acht US-Technologiekonzerne unterstützen den Aufruf, weltweit auf Verschlüsselungsverfahren umzusteigen, die auch künftigen Quantencomputern standhalten sollen.",

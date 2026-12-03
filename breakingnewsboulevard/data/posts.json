@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel",
+    "title": "Profiklubs stimmen klar für den Erhalt der 50+1-Regel",
+    "excerpt": "30 von 35 abstimmenden Klubs votierten für 50+1; Vorschläge zur einheitlichen Anwendung sollen bis zur ersten Hälfte 2027 folgen.",
+    "date": "2026-12-03",
+    "category": "Sport",
+    "url": "/posts/2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel.html",
+    "image": "/posts/2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Deutsche Profifußballklubs klar für 50+1 und Schutz gegen Investoren - Ausnahmen bleiben auf Prüfstand",
+      "url": "https://www.dw.com/de/bundesliga-klubs-f%C3%BCr-50-1-ausnahmen-auf-dem-pr%C3%BCfstand/a-80133480",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-03T15:57:00Z"
+    },
+    "body": "Die Klubs der ersten und zweiten deutschen Fußball-Bundesliga haben sich in einer Abstimmung mit 30 von 35 Stimmen für den Erhalt der 50+1-Regel ausgesprochen.\n\nDie Regel hält mindestens 50 Prozent plus eine Stimme beim Mutterverein und soll eine Übernahme der Vereinskontrolle durch Investoren verhindern. Das Votum gibt dem Präsidium Rückhalt für Vorschläge zur einheitlichen Anwendung, die es bis zur ersten Hälfte des Jahres 2027 vorlegen soll; danach entscheiden die 36 Profiklubs.",
+    "imagePrompt": "Stylized editorial illustration of an empty German football pitch at dusk, a ballot box beside a football and voting tokens arranged in favor of club-member control, calm evening mood, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Profiklubs stimmen klar für den Erhalt der 50+1-Regel",
+    "wordCount": 72,
+    "sourcePublishedAt": "2026-12-03T15:57:00Z",
+    "createdAt": "2026-12-03T17:04:33.090Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-03T17:04:33.741Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung",
     "title": "Acht US-Techkonzerne drängen auf neue Verschlüsselung",
     "excerpt": "Acht US-Technologiekonzerne unterstützen den Aufruf, weltweit auf Verschlüsselungsverfahren umzusteigen, die auch künftigen Quantencomputern standhalten sollen.",
