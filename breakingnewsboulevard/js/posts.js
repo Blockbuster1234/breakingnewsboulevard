@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china",
+    "title": "Nvidia-Chef bestätigt illegale Chip-Lieferungen nach China",
+    "excerpt": "Jensen Huang sagte vor dem US-Senat aus, dass Computer mit Nvidia-Chips nach China geschmuggelt werden.",
+    "date": "2026-12-03",
+    "category": "Technologie",
+    "url": "/posts/2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china.html",
+    "image": "/posts/2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
+  },
+  {
     "slug": "2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend",
     "title": "Umfrage: Mehrheit hält Ukraine-Finanzhilfen für zu weitgehend",
     "excerpt": "Im ARD-Deutschlandtrend finden 51 Prozent der Befragten die finanziellen Hilfen für die Ukraine zu weitgehend.",

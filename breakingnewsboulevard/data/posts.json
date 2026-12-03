@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china",
+    "title": "Nvidia-Chef bestätigt illegale Chip-Lieferungen nach China",
+    "excerpt": "Jensen Huang sagte vor dem US-Senat aus, dass Computer mit Nvidia-Chips nach China geschmuggelt werden.",
+    "date": "2026-12-03",
+    "category": "Technologie",
+    "url": "/posts/2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china.html",
+    "image": "/posts/2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Thu, 03 Dec 2026 21:10:25 +0100"
+    },
+    "body": "Nvidia-Chef Jensen Huang räumte bei einer Anhörung in Washington ein, dass Computer mit Chips seines Unternehmens illegal nach China gelangt seien.\n\nFür die fortschrittlichsten Nvidia-Chips gelten US-Exportbeschränkungen. Huang sagte außerdem, Vizepräsident JD Vance habe ihm Unterstützung der Regierung für seine Rückkehr an die Unternehmensspitze angeboten; Präsident Donald Trump habe dabei keinen Deal geschlossen.",
+    "imagePrompt": "Editorial illustration of computer processors being discreetly transported toward China across a map-like landscape, under a tense, subdued evening atmosphere; stylized, non-photorealistic, no people, text, logos or flags.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Nvidia-Chef bestätigt illegale Chip-Lieferungen nach China",
+    "wordCount": 53,
+    "sourcePublishedAt": "Thu, 03 Dec 2026 21:10:25 +0100",
+    "createdAt": "2026-12-03T20:49:49.725Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-03T20:49:50.517Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend",
     "title": "Umfrage: Mehrheit hält Ukraine-Finanzhilfen für zu weitgehend",
     "excerpt": "Im ARD-Deutschlandtrend finden 51 Prozent der Befragten die finanziellen Hilfen für die Ukraine zu weitgehend.",
