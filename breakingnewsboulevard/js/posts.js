@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend",
+    "title": "Umfrage: Mehrheit hält Ukraine-Finanzhilfen für zu weitgehend",
+    "excerpt": "Im ARD-Deutschlandtrend finden 51 Prozent der Befragten die finanziellen Hilfen für die Ukraine zu weitgehend.",
+    "date": "2026-12-03",
+    "category": "Politik",
+    "url": "/posts/2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend.html",
+    "image": "/posts/2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/deutschlandtrend-finanzhilfen-f%C3%BCr-die-ukraine-ohne-mehrheit/a-80127896"
+  },
+  {
     "slug": "2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel",
     "title": "Profiklubs stimmen klar für den Erhalt der 50+1-Regel",
     "excerpt": "30 von 35 abstimmenden Klubs votierten für 50+1; Vorschläge zur einheitlichen Anwendung sollen bis zur ersten Hälfte 2027 folgen.",

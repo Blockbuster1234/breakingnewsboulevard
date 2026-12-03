@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend",
+    "title": "Umfrage: Mehrheit hält Ukraine-Finanzhilfen für zu weitgehend",
+    "excerpt": "Im ARD-Deutschlandtrend finden 51 Prozent der Befragten die finanziellen Hilfen für die Ukraine zu weitgehend.",
+    "date": "2026-12-03",
+    "category": "Politik",
+    "url": "/posts/2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend.html",
+    "image": "/posts/2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-umfrage-mehrheit-haelt-ukraine-finanzhilfen-fuer-zu-weitgehend-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Im ARD-Deutschlandtrend im Dezember finden die Finanz-Hilfen für die Ukraine keine Mehrheit mehr",
+      "url": "https://www.dw.com/de/deutschlandtrend-finanzhilfen-f%C3%BCr-die-ukraine-ohne-mehrheit/a-80127896",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-03T17:00:00Z"
+    },
+    "body": "Eine Umfrage von infratest dimap unter 1426 Bundesbürgern zeigt, dass 51 Prozent die finanziellen Hilfen für die Ukraine als zu weitgehend ansehen; 38 Prozent halten die Unterstützung im bisherigen Umfang für richtig.\n\nSieben Prozent finden, die Ukraine solle mehr finanzielle Hilfe erhalten. Im Osten Deutschlands bewerten 65 Prozent die Finanzhilfen als zu weitgehend. Die Befragung wurde telefonisch und im Internet durchgeführt.",
+    "imagePrompt": "Editorial illustration of a map of Ukraine beside stacks of coins on a desk, subdued evening light and reflective mood, stylized non-photorealistic art, no people, flags, labels, or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Umfrage: Mehrheit hält Ukraine-Finanzhilfen für zu weitgehend",
+    "wordCount": 61,
+    "sourcePublishedAt": "2026-12-03T17:00:00Z",
+    "createdAt": "2026-12-03T19:10:20.200Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-03T19:10:20.967Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-03-profiklubs-stimmen-klar-fuer-den-erhalt-der-50-1-regel",
     "title": "Profiklubs stimmen klar für den Erhalt der 50+1-Regel",
     "excerpt": "30 von 35 abstimmenden Klubs votierten für 50+1; Vorschläge zur einheitlichen Anwendung sollen bis zur ersten Hälfte 2027 folgen.",
