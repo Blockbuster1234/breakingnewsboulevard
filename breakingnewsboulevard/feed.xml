@@ -6,7 +6,16 @@
     <atom:link href="https://www.breakingnewsboulevard.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weltnachrichten, taeglich in eigenen Worten zusammengefasst.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>US-Gericht macht Weg für Hasans Hinrichtung frei</title>
+      <link>https://www.breakingnewsboulevard.com/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei.html</link>
+      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei.html</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Justiz</category>
+      <description>Ein Berufungsgericht erlaubt die militärische Hinrichtung von Nidal Hasan; seine Anwälte wollen den Obersten Gerichtshof anrufen.</description>
+      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei-hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Starkregen überschwemmt Zelte und beschädigt Gebäude im Gazastreifen</title>
       <link>https://www.breakingnewsboulevard.com/posts/2026-12-02-starkregen-ueberschwemmt-zelte-und-beschaedigt-gebaeude-im-gazastreifen.html</link>
@@ -267,15 +276,6 @@
       <category>Wissenschaft</category>
       <description>Die Leipziger Autoritarismus-Studie 2026 verzeichnet mehr rechtsextreme Einstellungen und eine wachsende Sehnsucht nach gesellschaftlichem Umbruch.</description>
       <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-11-27-studie-rechtsextreme-einstellungen-und-umbruchswunsch-nehmen-zu-hero.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Schneefall blockiert Autobahnen in Oberbayern</title>
-      <link>https://www.breakingnewsboulevard.com/posts/2026-11-26-schneefall-blockiert-autobahnen-in-oberbayern.html</link>
-      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-11-26-schneefall-blockiert-autobahnen-in-oberbayern.html</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Wirtschaft</category>
-      <description>Schneefälle in Oberbayern führen zu Unfällen und Sperrungen der A93, A8 und A8 Richtung Salzburg, während Lastwagen bis nach München zurückstauen.</description>
-      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-11-26-schneefall-blockiert-autobahnen-in-oberbayern-hero.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

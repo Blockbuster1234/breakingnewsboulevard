@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei",
+    "title": "US-Gericht macht Weg für Hasans Hinrichtung frei",
+    "excerpt": "Ein Berufungsgericht erlaubt die militärische Hinrichtung von Nidal Hasan; seine Anwälte wollen den Obersten Gerichtshof anrufen.",
+    "date": "2026-12-03",
+    "category": "Justiz",
+    "url": "/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei.html",
+    "image": "/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
+      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Thu, 03 Dec 2026 06:35:43 +0100"
+    },
+    "body": "Ein US-Berufungsgericht hat den Weg für die Hinrichtung des früheren Armee-Majors Nidal Hasan durch das Militär in den Vereinigten Staaten freigemacht.\n\nUS-Heeresminister Adam Telle nannte den 5. Dezember als Termin. Hasan wurde wegen eines Angriffs 2009 in Fort Hood, Texas, verurteilt, bei dem 13 Menschen starben; seine Anwälte wollen den Obersten Gerichtshof einschalten. Laut Death Penalty Information Center wäre es die erste militärische Hinrichtung der USA seit 65 Jahren.",
+    "imagePrompt": "Editorial illustration of the Fort Hood landscape in Texas at dusk, an empty military firing-squad wall beside a closed legal folder with no visible writing, somber muted colors, non-photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: US-Gericht macht Weg für Hasans Hinrichtung frei",
+    "wordCount": 69,
+    "sourcePublishedAt": "Thu, 03 Dec 2026 06:35:43 +0100",
+    "createdAt": "2026-12-03T05:42:01.422Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-03T05:42:02.213Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-02-starkregen-ueberschwemmt-zelte-und-beschaedigt-gebaeude-im-gazastreifen",
     "title": "Starkregen überschwemmt Zelte und beschädigt Gebäude im Gazastreifen",
     "excerpt": "Ein Sturmtief hat im Gazastreifen Zelte von Kriegsvertriebenen überflutet und beschädigte Gebäude gefährdet.",

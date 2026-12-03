@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei",
+    "title": "US-Gericht macht Weg für Hasans Hinrichtung frei",
+    "excerpt": "Ein Berufungsgericht erlaubt die militärische Hinrichtung von Nidal Hasan; seine Anwälte wollen den Obersten Gerichtshof anrufen.",
+    "date": "2026-12-03",
+    "category": "Justiz",
+    "url": "/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei.html",
+    "image": "/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei-hero.jpg",
+    "images": [
+      "/posts/2026-12-03-us-gericht-macht-weg-fuer-hasans-hinrichtung-frei-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
+  },
+  {
     "slug": "2026-12-02-starkregen-ueberschwemmt-zelte-und-beschaedigt-gebaeude-im-gazastreifen",
     "title": "Starkregen überschwemmt Zelte und beschädigt Gebäude im Gazastreifen",
     "excerpt": "Ein Sturmtief hat im Gazastreifen Zelte von Kriegsvertriebenen überflutet und beschädigte Gebäude gefährdet.",
