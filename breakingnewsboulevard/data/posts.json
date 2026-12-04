@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt",
+    "title": "John Bolton wegen Umgangs mit Geheimnissen zu sechs Monaten Haft verurteilt",
+    "excerpt": "Ein Bundesgericht in Maryland verhängte gegen Donald Trumps früheren Sicherheitsberater John Bolton eine sechsmonatige Haftstrafe.",
+    "date": "2026-12-04",
+    "category": "Justiz",
+    "url": "/posts/2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt.html",
+    "image": "/posts/2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt-hero.jpg",
+    "images": [
+      "/posts/2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Fri, 04 Dec 2026 20:52:44 +0100"
+    },
+    "body": "Ein Bundesgericht in Greenbelt im US-Bundesstaat Maryland hat John Bolton, den früheren Sicherheitsberater von Donald Trump, zu einer sechsmonatigen Freiheitsstrafe verurteilt, weil er geheime Regierungsunterlagen aufbewahrte und weitergab.\n\nZusätzlich muss der 78-Jährige laut US-Medien mehr als zwei Millionen Dollar zahlen. Die Staatsanwaltschaft hatte fünf Jahre Haft gefordert; Bolton bekannte sich Ende Juni schuldig und räumte schwerwiegende Fehler im Umgang mit den Verschlusssachen ein.",
+    "imagePrompt": "Editorial illustration of classified folders and handwritten diary pages being passed between private email envelopes in Greenbelt, Maryland, under a subdued late-afternoon mood; stylized, non-photorealistic, no people, no readable text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: John Bolton wegen Umgangs mit Geheimnissen zu sechs Monaten Haft verurteilt",
+    "wordCount": 63,
+    "sourcePublishedAt": "Fri, 04 Dec 2026 20:52:44 +0100",
+    "createdAt": "2026-12-04T20:00:15.882Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-04T20:00:16.347Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn",
     "title": "Breuer warnt vor gefährlichster Phase seiner Soldatenlaufbahn",
     "excerpt": "Bundeswehr-Generalinspekteur Carsten Breuer bewertet die aktuelle Lage im Krieg zwischen Russland und der Ukraine als besonders gefährlich und fordert schnellere NATO-Entscheidunge",

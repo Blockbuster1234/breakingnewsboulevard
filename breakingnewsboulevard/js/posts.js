@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt",
+    "title": "John Bolton wegen Umgangs mit Geheimnissen zu sechs Monaten Haft verurteilt",
+    "excerpt": "Ein Bundesgericht in Maryland verhängte gegen Donald Trumps früheren Sicherheitsberater John Bolton eine sechsmonatige Haftstrafe.",
+    "date": "2026-12-04",
+    "category": "Justiz",
+    "url": "/posts/2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt.html",
+    "image": "/posts/2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt-hero.jpg",
+    "images": [
+      "/posts/2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html"
+  },
+  {
     "slug": "2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn",
     "title": "Breuer warnt vor gefährlichster Phase seiner Soldatenlaufbahn",
     "excerpt": "Bundeswehr-Generalinspekteur Carsten Breuer bewertet die aktuelle Lage im Krieg zwischen Russland und der Ukraine als besonders gefährlich und fordert schnellere NATO-Entscheidunge",
