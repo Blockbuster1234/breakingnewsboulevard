@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-04-aktion-gegen-herrenlose-kuehe-in-kriva-palanka-gestartet",
+    "title": "Aktion gegen herrenlose Kühe in Kriva Palanka gestartet",
+    "excerpt": "In der nordmazedonischen Stadt Kriva Palanka hat eine mehrtägige Aktion zum Einfangen herrenloser Rinder begonnen.",
+    "date": "2026-12-04",
+    "category": "Welt",
+    "url": "/posts/2026-12-04-aktion-gegen-herrenlose-kuehe-in-kriva-palanka-gestartet.html",
+    "image": "/posts/2026-12-04-aktion-gegen-herrenlose-kuehe-in-kriva-palanka-gestartet-hero.jpg",
+    "images": [
+      "/posts/2026-12-04-aktion-gegen-herrenlose-kuehe-in-kriva-palanka-gestartet-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html"
+  },
+  {
     "slug": "2026-12-04-john-bolton-wegen-umgangs-mit-geheimnissen-zu-sechs-monaten-haft-verurteilt",
     "title": "John Bolton wegen Umgangs mit Geheimnissen zu sechs Monaten Haft verurteilt",
     "excerpt": "Ein Bundesgericht in Maryland verhängte gegen Donald Trumps früheren Sicherheitsberater John Bolton eine sechsmonatige Haftstrafe.",
