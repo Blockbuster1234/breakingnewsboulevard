@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans",
+    "title": "FIDE erprobt kürzere Bedenkzeiten für neue Schachfans",
+    "excerpt": "Der Schach-Weltverband testet kürzere Bedenkzeiten und neue Formate, um mehr Zuschauer online zu erreichen.",
+    "date": "2026-12-04",
+    "category": "Sport",
+    "url": "/posts/2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans.html",
+    "image": "/posts/2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans-hero.jpg",
+    "images": [
+      "/posts/2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Schneller Denken statt Dauergrübeln - wie sich der Schachsport verändert um neue Fans zu finden",
+      "url": "https://www.dw.com/de/zukunft-des-schachsports-schneller-denken-statt-dauergr%C3%BCbeln/a-80104612",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-04T09:31:00Z"
+    },
+    "body": "Bei der Schach-Weltmeisterschaft in der Stiftung Martin Bodmer nahe Genf spielen Titelverteidiger Gukesh Dommaraju und Herausforderer Javokhir Sindarov um den Titel.\n\nParallel prüft der Weltverband FIDE kürzere Bedenkzeiten und neue Wettkampfformate, um mehr Zuschauer online zu erreichen. Bei einem Test im November traten Spieler in Blitz-, Schnell- und Fast-Classic-Partien an; für 2027 ist eine offizielle FIDE-Weltmeisterschaft in diesem Format geplant.",
+    "imagePrompt": "Editorial illustration of a chessboard set among rows of antique books in the Stiftung Martin Bodmer library near Geneva, quiet softly lit daytime atmosphere, no people, no text, painterly style.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: FIDE erprobt kürzere Bedenkzeiten für neue Schachfans",
+    "wordCount": 60,
+    "sourcePublishedAt": "2026-12-04T09:31:00Z",
+    "createdAt": "2026-12-04T10:28:19.651Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-04T10:28:20.218Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china",
     "title": "Nvidia-Chef bestätigt illegale Chip-Lieferungen nach China",
     "excerpt": "Jensen Huang sagte vor dem US-Senat aus, dass Computer mit Nvidia-Chips nach China geschmuggelt werden.",

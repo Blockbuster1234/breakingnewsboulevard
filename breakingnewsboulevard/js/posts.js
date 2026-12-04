@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans",
+    "title": "FIDE erprobt kürzere Bedenkzeiten für neue Schachfans",
+    "excerpt": "Der Schach-Weltverband testet kürzere Bedenkzeiten und neue Formate, um mehr Zuschauer online zu erreichen.",
+    "date": "2026-12-04",
+    "category": "Sport",
+    "url": "/posts/2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans.html",
+    "image": "/posts/2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans-hero.jpg",
+    "images": [
+      "/posts/2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/zukunft-des-schachsports-schneller-denken-statt-dauergr%C3%BCbeln/a-80104612"
+  },
+  {
     "slug": "2026-12-03-nvidia-chef-bestaetigt-illegale-chip-lieferungen-nach-china",
     "title": "Nvidia-Chef bestätigt illegale Chip-Lieferungen nach China",
     "excerpt": "Jensen Huang sagte vor dem US-Senat aus, dass Computer mit Nvidia-Chips nach China geschmuggelt werden.",
