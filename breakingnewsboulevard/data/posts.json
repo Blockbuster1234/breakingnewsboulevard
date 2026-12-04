@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn",
+    "title": "Breuer warnt vor gefährlichster Phase seiner Soldatenlaufbahn",
+    "excerpt": "Bundeswehr-Generalinspekteur Carsten Breuer bewertet die aktuelle Lage im Krieg zwischen Russland und der Ukraine als besonders gefährlich und fordert schnellere NATO-Entscheidunge",
+    "date": "2026-12-04",
+    "category": "Welt",
+    "url": "/posts/2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn.html",
+    "image": "/posts/2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn-hero.jpg",
+    "images": [
+      "/posts/2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Fri, 04 Dec 2026 17:07:03 +0100"
+    },
+    "body": "Der deutsche Generalinspekteur Carsten Breuer hat in einem Interview in Brüssel die Lage im Krieg zwischen Russland und der Ukraine als gefährlichste Phase seiner 42-jährigen Soldatenlaufbahn bezeichnet.\n\nBreuer warnt vor einer Ausweitung der Auseinandersetzungen und sieht in Russlands Angriffen auf Polen ein Signal an die NATO. Das Bündnis müsse Entscheidungen und Beschaffung beschleunigen, damit es nicht von den Ereignissen überholt werde.",
+    "imagePrompt": "Editorial illustration of a dark map of the Baltic Sea and Eastern Europe with abstract military movement lines, viewed at night under a tense, stormy sky; no people, labels, flags, or text, not photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Breuer warnt vor gefährlichster Phase seiner Soldatenlaufbahn",
+    "wordCount": 61,
+    "sourcePublishedAt": "Fri, 04 Dec 2026 17:07:03 +0100",
+    "createdAt": "2026-12-04T17:37:24.026Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-04T17:37:24.531Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans",
     "title": "FIDE erprobt kürzere Bedenkzeiten für neue Schachfans",
     "excerpt": "Der Schach-Weltverband testet kürzere Bedenkzeiten und neue Formate, um mehr Zuschauer online zu erreichen.",

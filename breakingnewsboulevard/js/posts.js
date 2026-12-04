@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn",
+    "title": "Breuer warnt vor gefährlichster Phase seiner Soldatenlaufbahn",
+    "excerpt": "Bundeswehr-Generalinspekteur Carsten Breuer bewertet die aktuelle Lage im Krieg zwischen Russland und der Ukraine als besonders gefährlich und fordert schnellere NATO-Entscheidunge",
+    "date": "2026-12-04",
+    "category": "Welt",
+    "url": "/posts/2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn.html",
+    "image": "/posts/2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn-hero.jpg",
+    "images": [
+      "/posts/2026-12-04-breuer-warnt-vor-gefaehrlichster-phase-seiner-soldatenlaufbahn-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
+  },
+  {
     "slug": "2026-12-04-fide-erprobt-kuerzere-bedenkzeiten-fuer-neue-schachfans",
     "title": "FIDE erprobt kürzere Bedenkzeiten für neue Schachfans",
     "excerpt": "Der Schach-Weltverband testet kürzere Bedenkzeiten und neue Formate, um mehr Zuschauer online zu erreichen.",
