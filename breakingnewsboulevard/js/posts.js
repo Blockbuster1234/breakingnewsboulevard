@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees",
+    "title": "Streit um Besetzung des norwegischen Nobelpreiskomitees",
+    "excerpt": "Die norwegische Arbeiterpartei nominierte Jörgen Watne Frydnes nicht für eine weitere Amtszeit im Nobelkomitee.",
+    "date": "2026-12-05",
+    "category": "Welt",
+    "url": "/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees.html",
+    "image": "/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html"
+  },
+  {
     "slug": "2026-12-04-aktion-gegen-herrenlose-kuehe-in-kriva-palanka-gestartet",
     "title": "Aktion gegen herrenlose Kühe in Kriva Palanka gestartet",
     "excerpt": "In der nordmazedonischen Stadt Kriva Palanka hat eine mehrtägige Aktion zum Einfangen herrenloser Rinder begonnen.",

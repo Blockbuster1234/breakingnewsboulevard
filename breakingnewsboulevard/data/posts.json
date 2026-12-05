@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees",
+    "title": "Streit um Besetzung des norwegischen Nobelpreiskomitees",
+    "excerpt": "Die norwegische Arbeiterpartei nominierte Jörgen Watne Frydnes nicht für eine weitere Amtszeit im Nobelkomitee.",
+    "date": "2026-12-05",
+    "category": "Welt",
+    "url": "/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees.html",
+    "image": "/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
+      "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Fri, 04 Dec 2026 18:30:13 +0100"
+    },
+    "body": "In Norwegen ist Streit um die Besetzung des Nobelpreiskomitees entbrannt, nachdem die Arbeiterpartei den Vorsitzenden Jörgen Watne Frydnes nicht für eine weitere Amtszeit nominiert hat.\n\nFrydnes bleibt bis zum Jahresende im Amt und leitet das Komitee bei der Verleihung des Friedensnobelpreises an Navanethem Pillay am 10. Dezember in Oslo. Im Januar soll ein neues Mitglied gewählt werden. Die Mitglieder des norwegischen Komitees werden von den Fraktionen des Parlaments bestimmt.",
+    "imagePrompt": "Illustration of a ceremonial Nobel medal beside a ballot box and papers in Oslo, Norway, on a wintry evening; subdued, tense atmosphere, drawn editorial style, no people, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Streit um Besetzung des norwegischen Nobelpreiskomitees",
+    "wordCount": 69,
+    "sourcePublishedAt": "Fri, 04 Dec 2026 18:30:13 +0100",
+    "createdAt": "2026-12-05T00:27:56.473Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-05T00:27:57.333Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-04-aktion-gegen-herrenlose-kuehe-in-kriva-palanka-gestartet",
     "title": "Aktion gegen herrenlose Kühe in Kriva Palanka gestartet",
     "excerpt": "In der nordmazedonischen Stadt Kriva Palanka hat eine mehrtägige Aktion zum Einfangen herrenloser Rinder begonnen.",

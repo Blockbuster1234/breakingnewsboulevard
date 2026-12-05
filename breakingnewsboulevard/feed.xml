@@ -6,7 +6,16 @@
     <atom:link href="https://www.breakingnewsboulevard.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weltnachrichten, taeglich in eigenen Worten zusammengefasst.</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Streit um Besetzung des norwegischen Nobelpreiskomitees</title>
+      <link>https://www.breakingnewsboulevard.com/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees.html</link>
+      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees.html</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Welt</category>
+      <description>Die norwegische Arbeiterpartei nominierte Jörgen Watne Frydnes nicht für eine weitere Amtszeit im Nobelkomitee.</description>
+      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees-hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Aktion gegen herrenlose Kühe in Kriva Palanka gestartet</title>
       <link>https://www.breakingnewsboulevard.com/posts/2026-12-04-aktion-gegen-herrenlose-kuehe-in-kriva-palanka-gestartet.html</link>
@@ -267,15 +276,6 @@
       <category>Politik</category>
       <description>Beim Parteitag in Dresden scheitert ein Antrag auf klare Abgrenzung zur AfD; Mitglieder kündigen ihren Austritt an.</description>
       <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-11-28-bsw-parteitag-folgt-wagenknechts-kurs-zur-afd-hero.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Lebensmittelpreise könnten im neuen Jahr weiter steigen</title>
-      <link>https://www.breakingnewsboulevard.com/posts/2026-11-28-lebensmittelpreise-koennten-im-neuen-jahr-weiter-steigen.html</link>
-      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-11-28-lebensmittelpreise-koennten-im-neuen-jahr-weiter-steigen.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Wirtschaft</category>
-      <description>Unternehmen rechnen häufiger mit Preiserhöhungen, und höhere Erzeugerpreise nähren die Sorge vor teureren Einkäufen.</description>
-      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-11-28-lebensmittelpreise-koennten-im-neuen-jahr-weiter-steigen-hero.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
