@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit",
+    "title": "Hasans Hinrichtung sorgt wegen Erschießungskommando und Ort für Aufmerksamkeit",
+    "excerpt": "Nidal Hasan wurde in Fort Hood durch ein militärisches Erschießungskommando exekutiert; die Hinrichtung fand am Tatort seines Anschlags statt.",
+    "date": "2026-12-05",
+    "category": "Welt",
+    "url": "/posts/2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit.html",
+    "image": "/posts/2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html"
+  },
+  {
     "slug": "2026-12-05-brantner-erhaelt-erneut-grosse-mehrheit-fuer-gruenen-vorsitz",
     "title": "Brantner erhält erneut große Mehrheit für Grünen-Vorsitz",
     "excerpt": "Franziska Brantner bleibt Co-Vorsitzende der Grünen: Auf dem Parteitag in Berlin stimmten 80,3 Prozent der Delegierten für sie.",

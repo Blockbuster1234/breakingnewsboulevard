@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit",
+    "title": "Hasans Hinrichtung sorgt wegen Erschießungskommando und Ort für Aufmerksamkeit",
+    "excerpt": "Nidal Hasan wurde in Fort Hood durch ein militärisches Erschießungskommando exekutiert; die Hinrichtung fand am Tatort seines Anschlags statt.",
+    "date": "2026-12-05",
+    "category": "Welt",
+    "url": "/posts/2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit.html",
+    "image": "/posts/2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sat, 05 Dec 2026 22:11:37 +0100"
+    },
+    "body": "Nidal Hasan ist in Fort Hood, Texas, durch ein militärisches Erschießungskommando hingerichtet worden; der Ort war Schauplatz des Anschlags, für den er 2013 zum Tode verurteilt wurde.\n\nDie Vollstreckung war die erste Hinrichtung durch ein Erschießungskommando seit 1945 und die erste durch das US-Militär seit 65 Jahren. Bei dem Anschlag 2009 starben 13 Menschen, weitere 32 wurden verletzt; 55 Hinterbliebene und Überlebende waren bei der Hinrichtung als Zeugen anwesend.",
+    "imagePrompt": "Editorial illustration of an empty firing range at Fort Hood, Texas, with a row of rifles aimed at a distant target, subdued overcast daylight, somber atmosphere; no people, text, logos, or flags, non-photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Hasans Hinrichtung sorgt wegen Erschießungskommando und Ort für Aufmerksamkeit",
+    "wordCount": 69,
+    "sourcePublishedAt": "Sat, 05 Dec 2026 22:11:37 +0100",
+    "createdAt": "2026-12-05T22:04:03.379Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-05T22:04:04.202Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-05-brantner-erhaelt-erneut-grosse-mehrheit-fuer-gruenen-vorsitz",
     "title": "Brantner erhält erneut große Mehrheit für Grünen-Vorsitz",
     "excerpt": "Franziska Brantner bleibt Co-Vorsitzende der Grünen: Auf dem Parteitag in Berlin stimmten 80,3 Prozent der Delegierten für sie.",
