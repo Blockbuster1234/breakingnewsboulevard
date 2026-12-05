@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder",
+    "title": "PiSA: Leistungen deutscher Jugendlicher sinken wieder",
+    "excerpt": "Die jüngsten PiSA-Ergebnisse zeigen, dass rund ein Drittel der Jugendlichen in Mathematik und Lesen das Mindestniveau verfehlt.",
+    "date": "2026-12-05",
+    "category": "Wissenschaft",
+    "url": "/posts/2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder.html",
+    "image": "/posts/2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Fri, 04 Dec 2026 18:27:28 +0100"
+    },
+    "body": "Die PiSA-Ergebnisse für Deutschland zeigen bei 15-Jährigen einen starken Leistungsabfall in Mathematik und Lesen; die Untersuchung vergleicht Schulleistungen in OECD- und Partnerstaaten.\n\nBei der jüngsten Erhebung lagen die Leistungen unter dem Niveau des ersten PiSA-Schocks; rund ein Drittel erreicht in Mathematik und Lesen nicht mehr das Mindestniveau. Bund und Länder einigten sich bislang nicht auf Umsetzung und Finanzierung ihrer im März 2026 beschlossenen Roadmap.",
+    "imagePrompt": "Editorial illustration of an empty German classroom at dawn, a chalkboard beside neatly arranged desks and an open mathematics workbook, subdued reflective mood, hand-painted non-photorealistic style, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: PiSA: Leistungen deutscher Jugendlicher sinken wieder",
+    "wordCount": 64,
+    "sourcePublishedAt": "Fri, 04 Dec 2026 18:27:28 +0100",
+    "createdAt": "2026-12-05T02:54:25.776Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-05T02:54:26.302Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees",
     "title": "Streit um Besetzung des norwegischen Nobelpreiskomitees",
     "excerpt": "Die norwegische Arbeiterpartei nominierte Jörgen Watne Frydnes nicht für eine weitere Amtszeit im Nobelkomitee.",

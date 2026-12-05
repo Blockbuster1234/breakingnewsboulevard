@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder",
+    "title": "PiSA: Leistungen deutscher Jugendlicher sinken wieder",
+    "excerpt": "Die jüngsten PiSA-Ergebnisse zeigen, dass rund ein Drittel der Jugendlichen in Mathematik und Lesen das Mindestniveau verfehlt.",
+    "date": "2026-12-05",
+    "category": "Wissenschaft",
+    "url": "/posts/2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder.html",
+    "image": "/posts/2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html"
+  },
+  {
     "slug": "2026-12-05-streit-um-besetzung-des-norwegischen-nobelpreiskomitees",
     "title": "Streit um Besetzung des norwegischen Nobelpreiskomitees",
     "excerpt": "Die norwegische Arbeiterpartei nominierte Jörgen Watne Frydnes nicht für eine weitere Amtszeit im Nobelkomitee.",
