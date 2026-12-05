@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt",
+    "title": "Sepp Müller übernimmt den CDU-Landesvorsitz in Sachsen-Anhalt",
+    "excerpt": "Der Bundestagsabgeordnete Sepp Müller gewann die Wahl zum CDU-Landeschef in Sachsen-Anhalt knapp gegen Artjom Pusch.",
+    "date": "2026-12-05",
+    "category": "Politik",
+    "url": "/posts/2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt.html",
+    "image": "/posts/2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
+  },
+  {
     "slug": "2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder",
     "title": "PiSA: Leistungen deutscher Jugendlicher sinken wieder",
     "excerpt": "Die jüngsten PiSA-Ergebnisse zeigen, dass rund ein Drittel der Jugendlichen in Mathematik und Lesen das Mindestniveau verfehlt.",

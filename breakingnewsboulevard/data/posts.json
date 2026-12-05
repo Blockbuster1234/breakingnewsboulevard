@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt",
+    "title": "Sepp Müller übernimmt den CDU-Landesvorsitz in Sachsen-Anhalt",
+    "excerpt": "Der Bundestagsabgeordnete Sepp Müller gewann die Wahl zum CDU-Landeschef in Sachsen-Anhalt knapp gegen Artjom Pusch.",
+    "date": "2026-12-05",
+    "category": "Politik",
+    "url": "/posts/2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt.html",
+    "image": "/posts/2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sat, 05 Dec 2026 15:08:03 +0100"
+    },
+    "body": "Sepp Müller ist auf einem CDU-Landesparteitag in Zerbst zum neuen Vorsitzenden der Partei in Sachsen-Anhalt gewählt worden und löst Sven Schulze ab.\n\nMüller erhielt 110 Stimmen, sein Mitbewerber Artjom Pusch 97. Bei der Landtagswahl im September kam die CDU auf 17,2 Prozent und lag damit hinter der AfD mit 43,8 Prozent. Am Dienstag steht in Magdeburg die Wahl des Ministerpräsidenten an: AfD-Politiker Ulrich Siegmund will das Amt übernehmen.",
+    "imagePrompt": "Editorial illustration of a ballot box and scattered voting papers in Zerbst, Saxony-Anhalt, at a CDU state party conference; subdued indoor evening atmosphere, stylized non-photorealistic art, no people, logos, flags, or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Sepp Müller übernimmt den CDU-Landesvorsitz in Sachsen-Anhalt",
+    "wordCount": 70,
+    "sourcePublishedAt": "Sat, 05 Dec 2026 15:08:03 +0100",
+    "createdAt": "2026-12-05T14:51:19.370Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-05T14:51:20.264Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-05-pisa-leistungen-deutscher-jugendlicher-sinken-wieder",
     "title": "PiSA: Leistungen deutscher Jugendlicher sinken wieder",
     "excerpt": "Die jüngsten PiSA-Ergebnisse zeigen, dass rund ein Drittel der Jugendlichen in Mathematik und Lesen das Mindestniveau verfehlt.",
