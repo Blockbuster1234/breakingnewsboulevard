@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-05-mercedes-benz-und-ig-metall-einigen-sich-auf-erhalt-aller-deutschen-werke",
+    "title": "Mercedes-Benz und IG Metall einigen sich auf Erhalt aller deutschen Werke",
+    "excerpt": "Mercedes-Benz und Arbeitnehmerseite vereinbaren sieben Milliarden Euro Investitionen und zusätzliche unbezahlte Arbeitszeit, um alle deutschen Produktionsstandorte zu erhalten.",
+    "date": "2026-12-05",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-05-mercedes-benz-und-ig-metall-einigen-sich-auf-erhalt-aller-deutschen-werke.html",
+    "image": "/posts/2026-12-05-mercedes-benz-und-ig-metall-einigen-sich-auf-erhalt-aller-deutschen-werke-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-mercedes-benz-und-ig-metall-einigen-sich-auf-erhalt-aller-deutschen-werke-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sat, 05 Dec 2026 18:24:38 +0100"
+    },
+    "body": "Mercedes-Benz und die Arbeitnehmerseite haben sich im Streit über Arbeitskosten darauf geeinigt, alle deutschen Produktionsstandorte des Autobauers zu erhalten und sieben Milliarden Euro zu investieren.\n\nIm Gegenzug sollen Beschäftigte pro Woche 2,5 Stunden zusätzlich ohne Entgeltausgleich arbeiten; zudem entfallen einige tarifliche Leistungen. Die Vereinbarung gilt bis Ende 2031 und muss noch von den zuständigen Gremien beider Seiten gebilligt werden.",
+    "imagePrompt": "Editorial illustration of a Mercedes-Benz production line in a German factory, robotic arms assembling a car beside industrial tools, subdued evening light and a serious, restrained mood; stylized, not photorealistic, no people, logos, or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Mercedes-Benz und IG Metall einigen sich auf Erhalt aller deutschen Werke",
+    "wordCount": 60,
+    "sourcePublishedAt": "Sat, 05 Dec 2026 18:24:38 +0100",
+    "createdAt": "2026-12-05T17:33:12.497Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-05T17:33:13.482Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt",
     "title": "Sepp Müller übernimmt den CDU-Landesvorsitz in Sachsen-Anhalt",
     "excerpt": "Der Bundestagsabgeordnete Sepp Müller gewann die Wahl zum CDU-Landeschef in Sachsen-Anhalt knapp gegen Artjom Pusch.",

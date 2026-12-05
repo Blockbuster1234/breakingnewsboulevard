@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-05-mercedes-benz-und-ig-metall-einigen-sich-auf-erhalt-aller-deutschen-werke",
+    "title": "Mercedes-Benz und IG Metall einigen sich auf Erhalt aller deutschen Werke",
+    "excerpt": "Mercedes-Benz und Arbeitnehmerseite vereinbaren sieben Milliarden Euro Investitionen und zusätzliche unbezahlte Arbeitszeit, um alle deutschen Produktionsstandorte zu erhalten.",
+    "date": "2026-12-05",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-05-mercedes-benz-und-ig-metall-einigen-sich-auf-erhalt-aller-deutschen-werke.html",
+    "image": "/posts/2026-12-05-mercedes-benz-und-ig-metall-einigen-sich-auf-erhalt-aller-deutschen-werke-hero.jpg",
+    "images": [
+      "/posts/2026-12-05-mercedes-benz-und-ig-metall-einigen-sich-auf-erhalt-aller-deutschen-werke-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
+  },
+  {
     "slug": "2026-12-05-sepp-mueller-uebernimmt-den-cdu-landesvorsitz-in-sachsen-anhalt",
     "title": "Sepp Müller übernimmt den CDU-Landesvorsitz in Sachsen-Anhalt",
     "excerpt": "Der Bundestagsabgeordnete Sepp Müller gewann die Wahl zum CDU-Landeschef in Sachsen-Anhalt knapp gegen Artjom Pusch.",
