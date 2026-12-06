@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel",
+    "title": "Eisenkot meldet Koalition für neue Regierung in Israel",
+    "excerpt": "Gadi Eisenkot hat Präsident Herzog eine zusammengestellte Koalition gemeldet. Ob sie Netanjahu ablösen kann, soll ein Vertrauensvotum in der Knesset entscheiden.",
+    "date": "2026-12-06",
+    "category": "Politik",
+    "url": "/posts/2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel.html",
+    "image": "/posts/2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Eisenkot meldet Regierungsbildung in Israel",
+      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sun, 06 Dec 2026 21:10:48 +0100"
+    },
+    "body": "Der israelische Oppositionspolitiker Gadi Eisenkot hat in Israel Staatspräsident Izchak Herzog kurz vor Fristende mitgeteilt, eine Koalition zur Bildung einer neuen Regierung zusammengestellt zu haben.\n\nÜber die Ablösung Benjamin Netanjahus entscheidet ein Vertrauensvotum in der Knesset, das in wenigen Tagen erwartet wird. Eisenkots Bündnis verfügt über 47 Mandate; für eine absolute Mehrheit sind 61 Sitze nötig.",
+    "imagePrompt": "Stylized editorial illustration of an empty Knesset parliamentary chamber in Jerusalem, rows of seats and a ballot box suggesting an upcoming confidence vote, subdued evening light, no people, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Eisenkot meldet Koalition für neue Regierung in Israel",
+    "wordCount": 56,
+    "sourcePublishedAt": "Sun, 06 Dec 2026 21:10:48 +0100",
+    "createdAt": "2026-12-06T23:45:34.781Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-06T23:45:35.257Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl",
     "title": "CDU nominiert Tamara Zieschang für Ministerpräsidentenwahl",
     "excerpt": "Die CDU in Sachsen-Anhalt will Innenministerin Tamara Zieschang bei der Ministerpräsidentenwahl gegen AfD-Kandidat Ulrich Siegmund antreten lassen.",

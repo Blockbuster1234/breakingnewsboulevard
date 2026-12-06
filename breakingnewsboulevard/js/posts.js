@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel",
+    "title": "Eisenkot meldet Koalition für neue Regierung in Israel",
+    "excerpt": "Gadi Eisenkot hat Präsident Herzog eine zusammengestellte Koalition gemeldet. Ob sie Netanjahu ablösen kann, soll ein Vertrauensvotum in der Knesset entscheiden.",
+    "date": "2026-12-06",
+    "category": "Politik",
+    "url": "/posts/2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel.html",
+    "image": "/posts/2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+  },
+  {
     "slug": "2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl",
     "title": "CDU nominiert Tamara Zieschang für Ministerpräsidentenwahl",
     "excerpt": "Die CDU in Sachsen-Anhalt will Innenministerin Tamara Zieschang bei der Ministerpräsidentenwahl gegen AfD-Kandidat Ulrich Siegmund antreten lassen.",
