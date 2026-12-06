@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich",
+    "title": "Geschoss trifft Wolkenkratzer in Riad – Huthi-Miliz bekennt sich",
+    "excerpt": "Ein Geschoss traf den Al-Faisalijah-Turm in Riad; die Huthi-Miliz beansprucht den Angriff für sich.",
+    "date": "2026-12-06",
+    "category": "Welt",
+    "url": "/posts/2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich.html",
+    "image": "/posts/2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sun, 06 Dec 2026 20:08:47 +0100"
+    },
+    "body": "In Riad schlug ein Geschoss in den 267 Meter hohen Al-Faisalijah-Wolkenkratzer ein; die Huthi-Miliz erklärte, sie habe den Angriff ausgeführt.\n\nDer Turm gilt als Wahrzeichen der saudi-arabischen Hauptstadt. Die von Saudi-Arabien angeführte Militärkoalition bestätigte den Einschlag; nach einer ersten Einschätzung gab es keine Verletzten. Einen Tag vor dem Angriff hatte die Miliz den Wolkenkratzer als mögliches Ziel genannt.",
+    "imagePrompt": "Illustration of Riyadh at dusk, a distinctive 267-meter skyscraper with a small projectile impact mark, subdued tense atmosphere, stylized editorial art, no people, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Geschoss trifft Wolkenkratzer in Riad – Huthi-Miliz bekennt sich",
+    "wordCount": 58,
+    "sourcePublishedAt": "Sun, 06 Dec 2026 20:08:47 +0100",
+    "createdAt": "2026-12-06T19:33:54.462Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-06T19:33:55.075Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl",
     "title": "CDU in Sachsen-Anhalt ermöglicht eigenen Kandidaten für Ministerpräsidentenwahl",
     "excerpt": "Der CDU-Landesvorstand überlässt der Fraktion die Entscheidung, bei der Ministerpräsidentenwahl am Dienstag einen eigenen Kandidaten vorzuschlagen.",

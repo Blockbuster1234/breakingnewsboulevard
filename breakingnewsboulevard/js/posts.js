@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich",
+    "title": "Geschoss trifft Wolkenkratzer in Riad – Huthi-Miliz bekennt sich",
+    "excerpt": "Ein Geschoss traf den Al-Faisalijah-Turm in Riad; die Huthi-Miliz beansprucht den Angriff für sich.",
+    "date": "2026-12-06",
+    "category": "Welt",
+    "url": "/posts/2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich.html",
+    "image": "/posts/2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+  },
+  {
     "slug": "2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl",
     "title": "CDU in Sachsen-Anhalt ermöglicht eigenen Kandidaten für Ministerpräsidentenwahl",
     "excerpt": "Der CDU-Landesvorstand überlässt der Fraktion die Entscheidung, bei der Ministerpräsidentenwahl am Dienstag einen eigenen Kandidaten vorzuschlagen.",
