@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-06-gruenen-parteitag-in-berlin-blickt-auf-ministerpraesidentenwahl-in-sachsen-anhalt",
+    "title": "Grünen-Parteitag in Berlin blickt auf Ministerpräsidentenwahl in Sachsen-Anhalt",
+    "excerpt": "Die Grünen kamen in Berlin zu ihrem Parteitag zusammen, während in Magdeburg AfD-Kandidat Ulrich Siegmund zur Wahl des Ministerpräsidenten antritt.",
+    "date": "2026-12-06",
+    "category": "Politik",
+    "url": "/posts/2026-12-06-gruenen-parteitag-in-berlin-blickt-auf-ministerpraesidentenwahl-in-sachsen-anhalt.html",
+    "image": "/posts/2026-12-06-gruenen-parteitag-in-berlin-blickt-auf-ministerpraesidentenwahl-in-sachsen-anhalt-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-gruenen-parteitag-in-berlin-blickt-auf-ministerpraesidentenwahl-in-sachsen-anhalt-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/parteitag-der-gr%C3%BCnen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015"
+  },
+  {
     "slug": "2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian",
     "title": "26 Tote nach Sattelzugfeuer in Tunnel in Fujian",
     "excerpt": "In einem Tunnel in der chinesischen Provinz Fujian starben 26 Menschen, nachdem ein brennender Sattelzug einen Bus blockiert hatte.",
