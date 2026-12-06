@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl",
+    "title": "CDU in Sachsen-Anhalt ermöglicht eigenen Kandidaten für Ministerpräsidentenwahl",
+    "excerpt": "Der CDU-Landesvorstand überlässt der Fraktion die Entscheidung, bei der Ministerpräsidentenwahl am Dienstag einen eigenen Kandidaten vorzuschlagen.",
+    "date": "2026-12-06",
+    "category": "Politik",
+    "url": "/posts/2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl.html",
+    "image": "/posts/2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt",
+      "url": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sun, 06 Dec 2026 16:57:47 +0100"
+    },
+    "body": "Der neue Landesvorstand der CDU Sachsen-Anhalt hat seiner Landtagsfraktion freigestellt, für die Ministerpräsidentenwahl am Dienstag einen eigenen Kandidaten vorzuschlagen.\n\nDrei Monate nach der Landtagswahl hat das Land weiterhin keine neue Regierung; in den ersten beiden Wahlgängen sind 42 Stimmen für die Wahl nötig. Die AfD will Ulrich Siegmund ins Amt bringen, verfügt im Landtag aber über 39 von 83 Sitzen.",
+    "imagePrompt": "Editorial illustration of ballot papers and an unmarked ballot box in a quiet parliamentary voting chamber in Saxony-Anhalt, subdued daylight and a tense atmosphere; no people, text, logos, or flags, non-photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: CDU in Sachsen-Anhalt ermöglicht eigenen Kandidaten für Ministerpräsidentenwahl",
+    "wordCount": 60,
+    "sourcePublishedAt": "Sun, 06 Dec 2026 16:57:47 +0100",
+    "createdAt": "2026-12-06T17:39:50.311Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-06T17:39:50.828Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-06-gruenen-parteitag-in-berlin-blickt-auf-ministerpraesidentenwahl-in-sachsen-anhalt",
     "title": "Grünen-Parteitag in Berlin blickt auf Ministerpräsidentenwahl in Sachsen-Anhalt",
     "excerpt": "Die Grünen kamen in Berlin zu ihrem Parteitag zusammen, während in Magdeburg AfD-Kandidat Ulrich Siegmund zur Wahl des Ministerpräsidenten antritt.",

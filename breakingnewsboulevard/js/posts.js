@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl",
+    "title": "CDU in Sachsen-Anhalt ermöglicht eigenen Kandidaten für Ministerpräsidentenwahl",
+    "excerpt": "Der CDU-Landesvorstand überlässt der Fraktion die Entscheidung, bei der Ministerpräsidentenwahl am Dienstag einen eigenen Kandidaten vorzuschlagen.",
+    "date": "2026-12-06",
+    "category": "Politik",
+    "url": "/posts/2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl.html",
+    "image": "/posts/2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-cdu-in-sachsen-anhalt-ermoeglicht-eigenen-kandidaten-fuer-ministerpraesidentenwahl-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html"
+  },
+  {
     "slug": "2026-12-06-gruenen-parteitag-in-berlin-blickt-auf-ministerpraesidentenwahl-in-sachsen-anhalt",
     "title": "Grünen-Parteitag in Berlin blickt auf Ministerpräsidentenwahl in Sachsen-Anhalt",
     "excerpt": "Die Grünen kamen in Berlin zu ihrem Parteitag zusammen, während in Magdeburg AfD-Kandidat Ulrich Siegmund zur Wahl des Ministerpräsidenten antritt.",
