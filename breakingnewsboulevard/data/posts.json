@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl",
+    "title": "CDU nominiert Tamara Zieschang für Ministerpräsidentenwahl",
+    "excerpt": "Die CDU in Sachsen-Anhalt will Innenministerin Tamara Zieschang bei der Ministerpräsidentenwahl gegen AfD-Kandidat Ulrich Siegmund antreten lassen.",
+    "date": "2026-12-06",
+    "category": "Politik",
+    "url": "/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl.html",
+    "image": "/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
+      "url": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sun, 06 Dec 2026 22:43:43 +0100"
+    },
+    "body": "Die CDU in Sachsen-Anhalt will nach ARD-Informationen Innenministerin Tamara Zieschang bei der Ministerpräsidentenwahl am Dienstag gegen AfD-Politiker Ulrich Siegmund antreten lassen.\n\nDie Wahl findet drei Monate nach der Landtagswahl statt, ohne dass das Land eine neue Regierung hat. Siegmund fehlen laut Quelle drei Stimmen für die erforderliche absolute Mehrheit; in den ersten beiden Wahlgängen sind 42 Stimmen nötig. Auch Eva von Angern von der Linken und Petra Grimm-Benne von der SPD wollen kandidieren.",
+    "imagePrompt": "Stylized editorial illustration of a ballot box and voting papers on a desk in the Saxony-Anhalt state parliament, quiet tense atmosphere before a daytime leadership vote, no people, no lettering.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: CDU nominiert Tamara Zieschang für Ministerpräsidentenwahl",
+    "wordCount": 73,
+    "sourcePublishedAt": "Sun, 06 Dec 2026 22:43:43 +0100",
+    "createdAt": "2026-12-06T22:06:52.756Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-06T22:06:53.407Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich",
     "title": "Geschoss trifft Wolkenkratzer in Riad – Huthi-Miliz bekennt sich",
     "excerpt": "Ein Geschoss traf den Al-Faisalijah-Turm in Riad; die Huthi-Miliz beansprucht den Angriff für sich.",

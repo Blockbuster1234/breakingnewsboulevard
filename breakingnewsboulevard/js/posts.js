@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl",
+    "title": "CDU nominiert Tamara Zieschang für Ministerpräsidentenwahl",
+    "excerpt": "Die CDU in Sachsen-Anhalt will Innenministerin Tamara Zieschang bei der Ministerpräsidentenwahl gegen AfD-Kandidat Ulrich Siegmund antreten lassen.",
+    "date": "2026-12-06",
+    "category": "Politik",
+    "url": "/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl.html",
+    "image": "/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html"
+  },
+  {
     "slug": "2026-12-06-geschoss-trifft-wolkenkratzer-in-riad-huthi-miliz-bekennt-sich",
     "title": "Geschoss trifft Wolkenkratzer in Riad – Huthi-Miliz bekennt sich",
     "excerpt": "Ein Geschoss traf den Al-Faisalijah-Turm in Riad; die Huthi-Miliz beansprucht den Angriff für sich.",
