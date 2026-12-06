@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian",
+    "title": "26 Tote nach Sattelzugfeuer in Tunnel in Fujian",
+    "excerpt": "In einem Tunnel in der chinesischen Provinz Fujian starben 26 Menschen, nachdem ein brennender Sattelzug einen Bus blockiert hatte.",
+    "date": "2026-12-06",
+    "category": "Welt",
+    "url": "/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian.html",
+    "image": "/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+      "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sat, 05 Dec 2026 17:01:48 +0100"
+    },
+    "body": "In der südchinesischen Provinz Fujian starben 26 Menschen, nachdem ein Sattelzug im Jikeng-Tunnel Feuer gefangen und einen dahinter fahrenden Bus blockiert hatte.\n\nDie meisten Todesopfer befanden sich in dem Bus; zehn Menschen wurden verletzt und waren in stabilem Zustand. Insgesamt waren zeitweise 58 Fahrzeuge samt Insassen im Tunnel eingeschlossen. Die Polizei nahm fünf Personen in Gewahrsam, darunter die Fahrer des Sattelzugs und des Busses.",
+    "imagePrompt": "Editorial illustration of a smoke-filled highway tunnel in Fujian, China, with a burning truck trailer blocking a bus, tense nighttime atmosphere, stylized and non-photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: 26 Tote nach Sattelzugfeuer in Tunnel in Fujian",
+    "wordCount": 64,
+    "sourcePublishedAt": "Sat, 05 Dec 2026 17:01:48 +0100",
+    "createdAt": "2026-12-06T02:02:33.642Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-06T02:02:34.315Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit",
     "title": "Hasans Hinrichtung sorgt wegen Erschießungskommando und Ort für Aufmerksamkeit",
     "excerpt": "Nidal Hasan wurde in Fort Hood durch ein militärisches Erschießungskommando exekutiert; die Hinrichtung fand am Tatort seines Anschlags statt.",

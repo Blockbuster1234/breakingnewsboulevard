@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian",
+    "title": "26 Tote nach Sattelzugfeuer in Tunnel in Fujian",
+    "excerpt": "In einem Tunnel in der chinesischen Provinz Fujian starben 26 Menschen, nachdem ein brennender Sattelzug einen Bus blockiert hatte.",
+    "date": "2026-12-06",
+    "category": "Welt",
+    "url": "/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian.html",
+    "image": "/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian-hero.jpg",
+    "images": [
+      "/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
+  },
+  {
     "slug": "2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit",
     "title": "Hasans Hinrichtung sorgt wegen Erschießungskommando und Ort für Aufmerksamkeit",
     "excerpt": "Nidal Hasan wurde in Fort Hood durch ein militärisches Erschießungskommando exekutiert; die Hinrichtung fand am Tatort seines Anschlags statt.",

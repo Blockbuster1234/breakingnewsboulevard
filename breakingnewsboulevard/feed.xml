@@ -6,7 +6,16 @@
     <atom:link href="https://www.breakingnewsboulevard.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weltnachrichten, taeglich in eigenen Worten zusammengefasst.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>26 Tote nach Sattelzugfeuer in Tunnel in Fujian</title>
+      <link>https://www.breakingnewsboulevard.com/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian.html</link>
+      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian.html</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Welt</category>
+      <description>In einem Tunnel in der chinesischen Provinz Fujian starben 26 Menschen, nachdem ein brennender Sattelzug einen Bus blockiert hatte.</description>
+      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-06-26-tote-nach-sattelzugfeuer-in-tunnel-in-fujian-hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Hasans Hinrichtung sorgt wegen Erschießungskommando und Ort für Aufmerksamkeit</title>
       <link>https://www.breakingnewsboulevard.com/posts/2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit.html</link>
@@ -267,15 +276,6 @@
       <category>Justiz</category>
       <description>Otto Noack wurde in Guatemala-Stadt wegen seiner mutmaßlichen Beteiligung an Verbrechen gegen Maya-Ixil-Indigene festgenommen.</description>
       <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-11-29-guatemala-nimmt-ex-oberst-wegen-mutmasslicher-verbrechen-fest-hero.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Netanjahu bietet Eisenkot gemeinsame Regierung mit Führungswechsel an</title>
-      <link>https://www.breakingnewsboulevard.com/posts/2026-11-29-netanjahu-bietet-eisenkot-gemeinsame-regierung-mit-fuehrungswechsel-an.html</link>
-      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-11-29-netanjahu-bietet-eisenkot-gemeinsame-regierung-mit-fuehrungswechsel-an.html</guid>
-      <pubDate>Sun, 29 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Politik</category>
-      <description>Netanjahu schlägt seinem Rivalen Eisenkot eine gemeinsame Regierung mit wechselnder Führung vor; zugleich stuft Raam-Chef Abbas die Hamas als Terrororganisation ein.</description>
-      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-11-29-netanjahu-bietet-eisenkot-gemeinsame-regierung-mit-fuehrungswechsel-an-hero.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
