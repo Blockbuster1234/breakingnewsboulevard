@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-07-lateinamerikas-suche-nach-vermissten-bleibt-eine-gewaltige-aufgabe",
+    "title": "Lateinamerikas Suche nach Vermissten bleibt eine gewaltige Aufgabe",
+    "excerpt": "Argentinien, Kolumbien und Mexiko haben Institutionen zur Suche nach Vermissten aufgebaut; hohe Fallzahlen und politische Risiken erschweren ihre Arbeit.",
+    "date": "2026-12-07",
+    "category": "Welt",
+    "url": "/posts/2026-12-07-lateinamerikas-suche-nach-vermissten-bleibt-eine-gewaltige-aufgabe.html",
+    "image": "/posts/2026-12-07-lateinamerikas-suche-nach-vermissten-bleibt-eine-gewaltige-aufgabe-hero.jpg",
+    "images": [
+      "/posts/2026-12-07-lateinamerikas-suche-nach-vermissten-bleibt-eine-gewaltige-aufgabe-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816"
+  },
+  {
     "slug": "2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel",
     "title": "Eisenkot meldet Koalition für neue Regierung in Israel",
     "excerpt": "Gadi Eisenkot hat Präsident Herzog eine zusammengestellte Koalition gemeldet. Ob sie Netanjahu ablösen kann, soll ein Vertrauensvotum in der Knesset entscheiden.",
