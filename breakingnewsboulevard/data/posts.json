@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen",
+    "title": "Bericht: BND soll mögliche Ziele in Russland für Ukraine erfassen",
+    "excerpt": "Der BND soll laut WDR eine Einheit planen, die militärische Ziele in Russland ermittelt und Koordinaten an die Ukraine weitergibt.",
+    "date": "2026-12-07",
+    "category": "Welt",
+    "url": "/posts/2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen.html",
+    "image": "/posts/2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen-hero.jpg",
+    "images": [
+      "/posts/2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "BND: Unterstützt der deutsche Auslandsgeheimdienst die Ukraine gegen Russland und wird Kriegspartei?",
+      "url": "https://www.dw.com/de/beteiligt-sich-der-bnd-schon-bald-st%C3%A4rker-am-ukraine-krieg/a-80160055",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-07T17:17:00Z"
+    },
+    "body": "Der Bundesnachrichtendienst soll laut Recherchen des Westdeutschen Rundfunks ein Team einrichten, das militärische Ziele in Russland ermittelt und deren Koordinaten an die Ukraine übermitteln kann.\n\nBisher habe der BND nach Darstellung des Senders nur Angaben zu russischen Zielen innerhalb der Ukraine weitergegeben. Die Pläne sind nicht offiziell bestätigt; die Bundesregierung kommentierte den Medienbericht nicht. Die Linke warnt, eine solche Beteiligung könne Deutschland zur Kriegspartei machen.",
+    "imagePrompt": "Illustrated map of Russia and Ukraine at dusk, with abstract target coordinates extending across the border toward Ukraine, subdued tense atmosphere, editorial illustration, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Bericht: BND soll mögliche Ziele in Russland für Ukraine erfassen",
+    "wordCount": 65,
+    "sourcePublishedAt": "2026-12-07T17:17:00Z",
+    "createdAt": "2026-12-07T17:39:09.711Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-07T17:39:10.352Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-07-lateinamerikas-suche-nach-vermissten-bleibt-eine-gewaltige-aufgabe",
     "title": "Lateinamerikas Suche nach Vermissten bleibt eine gewaltige Aufgabe",
     "excerpt": "Argentinien, Kolumbien und Mexiko haben Institutionen zur Suche nach Vermissten aufgebaut; hohe Fallzahlen und politische Risiken erschweren ihre Arbeit.",

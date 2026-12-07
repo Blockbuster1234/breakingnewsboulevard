@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen",
+    "title": "Bericht: BND soll mögliche Ziele in Russland für Ukraine erfassen",
+    "excerpt": "Der BND soll laut WDR eine Einheit planen, die militärische Ziele in Russland ermittelt und Koordinaten an die Ukraine weitergibt.",
+    "date": "2026-12-07",
+    "category": "Welt",
+    "url": "/posts/2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen.html",
+    "image": "/posts/2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen-hero.jpg",
+    "images": [
+      "/posts/2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/beteiligt-sich-der-bnd-schon-bald-st%C3%A4rker-am-ukraine-krieg/a-80160055"
+  },
+  {
     "slug": "2026-12-07-lateinamerikas-suche-nach-vermissten-bleibt-eine-gewaltige-aufgabe",
     "title": "Lateinamerikas Suche nach Vermissten bleibt eine gewaltige Aufgabe",
     "excerpt": "Argentinien, Kolumbien und Mexiko haben Institutionen zur Suche nach Vermissten aufgebaut; hohe Fallzahlen und politische Risiken erschweren ihre Arbeit.",
