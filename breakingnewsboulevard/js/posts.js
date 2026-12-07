@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland",
+    "title": "Wadephul drängt China zu Einflussnahme auf Russland",
+    "excerpt": "In China sprach Bundesaußenminister Johann Wadephul mit Wang Yi über den Ukrainekrieg und forderte ausgewogeneren Handel.",
+    "date": "2026-12-07",
+    "category": "Politik",
+    "url": "/posts/2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland.html",
+    "image": "/posts/2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland-hero.jpg",
+    "images": [
+      "/posts/2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052"
+  },
+  {
     "slug": "2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen",
     "title": "Bericht: BND soll mögliche Ziele in Russland für Ukraine erfassen",
     "excerpt": "Der BND soll laut WDR eine Einheit planen, die militärische Ziele in Russland ermittelt und Koordinaten an die Ukraine weitergibt.",

@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland",
+    "title": "Wadephul drängt China zu Einflussnahme auf Russland",
+    "excerpt": "In China sprach Bundesaußenminister Johann Wadephul mit Wang Yi über den Ukrainekrieg und forderte ausgewogeneren Handel.",
+    "date": "2026-12-07",
+    "category": "Politik",
+    "url": "/posts/2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland.html",
+    "image": "/posts/2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland-hero.jpg",
+    "images": [
+      "/posts/2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Wadephul auf diplomatischer Mission in China",
+      "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-07T18:36:00Z"
+    },
+    "body": "Bundesaußenminister Johann Wadephul hat in China mit seinem Amtskollegen Wang Yi über den Ukrainekrieg und die Beziehungen zwischen beiden Ländern gesprochen.\n\nWadephul forderte China auf, seinen Einfluss auf Russland für ein Ende des Angriffskriegs zu nutzen; beide Seiten sehen Europa bei der Friedenssuche am Verhandlungstisch. Zudem verlangte er im Gespräch mit Handelsminister Wang Wentao ausgewogeneren Handel: Der deutsche Importüberschuss aus China lag im ersten Halbjahr bei 52,7 Milliarden Euro, während die Exporte nach China deutlich zurückgingen.",
+    "imagePrompt": "Editorial illustration of an empty diplomatic meeting table in China, two microphones and a globe suggesting talks on Ukraine and trade, subdued daylight and a serious atmosphere; stylized, not photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Wadephul drängt China zu Einflussnahme auf Russland",
+    "wordCount": 77,
+    "sourcePublishedAt": "2026-12-07T18:36:00Z",
+    "createdAt": "2026-12-07T22:12:55.677Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-07T22:12:56.463Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-07-bericht-bnd-soll-moegliche-ziele-in-russland-fuer-ukraine-erfassen",
     "title": "Bericht: BND soll mögliche Ziele in Russland für Ukraine erfassen",
     "excerpt": "Der BND soll laut WDR eine Einheit planen, die militärische Ziele in Russland ermittelt und Koordinaten an die Ukraine weitergibt.",
