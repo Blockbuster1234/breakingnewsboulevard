@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-08-auslaendische-medien-sehen-historischen-bruch-nach-afd-wahl-in-sachsen-anhalt",
+    "title": "Ausländische Medien sehen historischen Bruch nach AfD-Wahl in Sachsen-Anhalt",
+    "excerpt": "Internationale Zeitungen bewerten die Wahl eines AfD-Politikers zum Ministerpräsidenten Sachsen-Anhalts als historischen Bruch und sehen die Brandmauer unter Druck.",
+    "date": "2026-12-08",
+    "category": "Welt",
+    "url": "/posts/2026-12-08-auslaendische-medien-sehen-historischen-bruch-nach-afd-wahl-in-sachsen-anhalt.html",
+    "image": "/posts/2026-12-08-auslaendische-medien-sehen-historischen-bruch-nach-afd-wahl-in-sachsen-anhalt-hero.jpg",
+    "images": [
+      "/posts/2026-12-08-auslaendische-medien-sehen-historischen-bruch-nach-afd-wahl-in-sachsen-anhalt-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html"
+  },
+  {
     "slug": "2026-12-08-tesla-und-spacex-beenden-fusionsgespraeche",
     "title": "Tesla und SpaceX beenden Fusionsgespräche",
     "excerpt": "Die Gremien von Tesla und SpaceX fanden keine Einigung über die Bedingungen eines Zusammenschlusses; ein Streitpunkt war die Bewertung der Firmen.",
