@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-08-tesla-und-spacex-beenden-fusionsgespraeche",
+    "title": "Tesla und SpaceX beenden Fusionsgespräche",
+    "excerpt": "Die Gremien von Tesla und SpaceX fanden keine Einigung über die Bedingungen eines Zusammenschlusses; ein Streitpunkt war die Bewertung der Firmen.",
+    "date": "2026-12-08",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-08-tesla-und-spacex-beenden-fusionsgespraeche.html",
+    "image": "/posts/2026-12-08-tesla-und-spacex-beenden-fusionsgespraeche-hero.jpg",
+    "images": [
+      "/posts/2026-12-08-tesla-und-spacex-beenden-fusionsgespraeche-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/fusion-von-elon-musks-firmen-tesla-und-spacex-gescheitert/a-80159234"
+  },
+  {
     "slug": "2026-12-08-rentenreform-soll-erst-im-kommenden-jahr-ins-kabinett",
     "title": "Rentenreform soll erst im kommenden Jahr ins Kabinett",
     "excerpt": "Die Bundesregierung verschiebt den Kabinettsbeschluss zum Rentenpaket; der Start der Kapitalrente zum 1. Januar 2028 soll dennoch gesichert werden.",
