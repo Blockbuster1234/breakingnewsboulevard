@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit",
+    "title": "Siegmund setzt auf Kurswechsel bei Migration und innerer Sicherheit",
+    "excerpt": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund nennt Migration und innere Sicherheit als Schwerpunkte seiner Regierung.",
+    "date": "2026-12-08",
+    "category": "Politik",
+    "url": "/posts/2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit.html",
+    "image": "/posts/2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit-hero.jpg",
+    "images": [
+      "/posts/2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"
+  },
+  {
     "slug": "2026-12-08-krieg-veraendert-alltag-in-kaliningrad-sirenen-und-eingeschraenkte-grenzreisen",
     "title": "Krieg verändert Alltag in Kaliningrad: Sirenen und eingeschränkte Grenzreisen",
     "excerpt": "In Kaliningrad schreckten Luftalarmsirenen die Bewohner auf; zugleich erschweren Grenzbeschränkungen Reisen in benachbarte EU-Länder.",

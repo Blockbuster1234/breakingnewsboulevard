@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit",
+    "title": "Siegmund setzt auf Kurswechsel bei Migration und innerer Sicherheit",
+    "excerpt": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund nennt Migration und innere Sicherheit als Schwerpunkte seiner Regierung.",
+    "date": "2026-12-08",
+    "category": "Politik",
+    "url": "/posts/2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit.html",
+    "image": "/posts/2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit-hero.jpg",
+    "images": [
+      "/posts/2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Tue, 08 Dec 2026 23:09:37 +0100"
+    },
+    "body": "Ulrich Siegmund, der neue AfD-Ministerpräsident von Sachsen-Anhalt, nannte im ARD-Brennpunkt Migration und innere Sicherheit als vorrangige Themen seiner Regierung.\n\nSiegmund kündigte dort außerdem an, die Vergabe von Sozialleistungen neu zu ordnen und auf Menschen mit Rechtsanspruch auszurichten. Er sagte, seine Regierung werde Zahlungen an Menschen beenden, die straffällig seien oder das Rechtssystem ausnutzten.",
+    "imagePrompt": "Editorial illustration of a map of Saxony-Anhalt beside carefully arranged social-benefit forms, conveying a serious, subdued political mood at dusk; no people, text, or symbols.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Siegmund setzt auf Kurswechsel bei Migration und innerer Sicherheit",
+    "wordCount": 53,
+    "sourcePublishedAt": "Tue, 08 Dec 2026 23:09:37 +0100",
+    "createdAt": "2026-12-08T22:42:49.792Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-08T22:42:50.285Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-08-krieg-veraendert-alltag-in-kaliningrad-sirenen-und-eingeschraenkte-grenzreisen",
     "title": "Krieg verändert Alltag in Kaliningrad: Sirenen und eingeschränkte Grenzreisen",
     "excerpt": "In Kaliningrad schreckten Luftalarmsirenen die Bewohner auf; zugleich erschweren Grenzbeschränkungen Reisen in benachbarte EU-Länder.",
