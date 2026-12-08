@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-08-umfrage-wahlberechtigte-sehen-sich-im-schnitt-in-der-politischen-mitte",
+    "title": "Umfrage: Wahlberechtigte sehen sich im Schnitt in der politischen Mitte",
+    "excerpt": "Eine ARD-Umfrage zeigt eine leichte Verschiebung der Selbsteinstufung nach rechts und eine stärkere Polarisierung bei den jüngeren Befragten.",
+    "date": "2026-12-08",
+    "category": "Politik",
+    "url": "/posts/2026-12-08-umfrage-wahlberechtigte-sehen-sich-im-schnitt-in-der-politischen-mitte.html",
+    "image": "/posts/2026-12-08-umfrage-wahlberechtigte-sehen-sich-im-schnitt-in-der-politischen-mitte-hero.jpg",
+    "images": [
+      "/posts/2026-12-08-umfrage-wahlberechtigte-sehen-sich-im-schnitt-in-der-politischen-mitte-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html"
+  },
+  {
     "slug": "2026-12-07-wadephul-draengt-china-zu-einflussnahme-auf-russland",
     "title": "Wadephul drängt China zu Einflussnahme auf Russland",
     "excerpt": "In China sprach Bundesaußenminister Johann Wadephul mit Wang Yi über den Ukrainekrieg und forderte ausgewogeneren Handel.",
