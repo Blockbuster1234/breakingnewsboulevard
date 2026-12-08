@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-08-krieg-veraendert-alltag-in-kaliningrad-sirenen-und-eingeschraenkte-grenzreisen",
+    "title": "Krieg verändert Alltag in Kaliningrad: Sirenen und eingeschränkte Grenzreisen",
+    "excerpt": "In Kaliningrad schreckten Luftalarmsirenen die Bewohner auf; zugleich erschweren Grenzbeschränkungen Reisen in benachbarte EU-Länder.",
+    "date": "2026-12-08",
+    "category": "Welt",
+    "url": "/posts/2026-12-08-krieg-veraendert-alltag-in-kaliningrad-sirenen-und-eingeschraenkte-grenzreisen.html",
+    "image": "/posts/2026-12-08-krieg-veraendert-alltag-in-kaliningrad-sirenen-und-eingeschraenkte-grenzreisen-hero.jpg",
+    "images": [
+      "/posts/2026-12-08-krieg-veraendert-alltag-in-kaliningrad-sirenen-und-eingeschraenkte-grenzreisen-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/wie-russlands-ukraine-krieg-das-leben-in-kaliningrad-ver%C3%A4ndert/a-80169026"
+  },
+  {
     "slug": "2026-12-08-auslaendische-medien-sehen-historischen-bruch-nach-afd-wahl-in-sachsen-anhalt",
     "title": "Ausländische Medien sehen historischen Bruch nach AfD-Wahl in Sachsen-Anhalt",
     "excerpt": "Internationale Zeitungen bewerten die Wahl eines AfD-Politikers zum Ministerpräsidenten Sachsen-Anhalts als historischen Bruch und sehen die Brandmauer unter Druck.",
