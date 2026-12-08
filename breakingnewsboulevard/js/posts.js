@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-08-rentenreform-soll-erst-im-kommenden-jahr-ins-kabinett",
+    "title": "Rentenreform soll erst im kommenden Jahr ins Kabinett",
+    "excerpt": "Die Bundesregierung verschiebt den Kabinettsbeschluss zum Rentenpaket; der Start der Kapitalrente zum 1. Januar 2028 soll dennoch gesichert werden.",
+    "date": "2026-12-08",
+    "category": "Politik",
+    "url": "/posts/2026-12-08-rentenreform-soll-erst-im-kommenden-jahr-ins-kabinett.html",
+    "image": "/posts/2026-12-08-rentenreform-soll-erst-im-kommenden-jahr-ins-kabinett-hero.jpg",
+    "images": [
+      "/posts/2026-12-08-rentenreform-soll-erst-im-kommenden-jahr-ins-kabinett-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
+  },
+  {
     "slug": "2026-12-08-umfrage-wahlberechtigte-sehen-sich-im-schnitt-in-der-politischen-mitte",
     "title": "Umfrage: Wahlberechtigte sehen sich im Schnitt in der politischen Mitte",
     "excerpt": "Eine ARD-Umfrage zeigt eine leichte Verschiebung der Selbsteinstufung nach rechts und eine stärkere Polarisierung bei den jüngeren Befragten.",
