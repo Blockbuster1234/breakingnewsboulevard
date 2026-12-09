@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt",
+    "title": "AfD übernimmt erstmals eine Landesregierung in Sachsen-Anhalt",
+    "excerpt": "Oliver Lembcke sieht in der AfD-Regierung in Sachsen-Anhalt eine grundlegende Veränderung der politischen Kultur, aber keine Staatskrise.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt.html",
+    "image": "/posts/2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-102.html"
+  },
+  {
     "slug": "2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit",
     "title": "Siegmund setzt auf Kurswechsel bei Migration und innerer Sicherheit",
     "excerpt": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund nennt Migration und innere Sicherheit als Schwerpunkte seiner Regierung.",

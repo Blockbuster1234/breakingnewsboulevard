@@ -6,7 +6,16 @@
     <atom:link href="https://www.breakingnewsboulevard.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weltnachrichten, taeglich in eigenen Worten zusammengefasst.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AfD übernimmt erstmals eine Landesregierung in Sachsen-Anhalt</title>
+      <link>https://www.breakingnewsboulevard.com/posts/2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt.html</link>
+      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt.html</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Politik</category>
+      <description>Oliver Lembcke sieht in der AfD-Regierung in Sachsen-Anhalt eine grundlegende Veränderung der politischen Kultur, aber keine Staatskrise.</description>
+      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt-hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Siegmund setzt auf Kurswechsel bei Migration und innerer Sicherheit</title>
       <link>https://www.breakingnewsboulevard.com/posts/2026-12-08-siegmund-setzt-auf-kurswechsel-bei-migration-und-innerer-sicherheit.html</link>
@@ -267,15 +276,6 @@
       <category>Technologie</category>
       <description>Acht US-Technologiekonzerne unterstützen den Aufruf, weltweit auf Verschlüsselungsverfahren umzusteigen, die auch künftigen Quantencomputern standhalten sollen.</description>
       <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-03-acht-us-techkonzerne-draengen-auf-neue-verschluesselung-hero.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Länder beraten in Hamburg über privates Silvesterfeuerwerk</title>
-      <link>https://www.breakingnewsboulevard.com/posts/2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk.html</link>
-      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk.html</guid>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Politik</category>
-      <description>Die Innenminister der Länder diskutieren in Hamburg ein mögliches Verbot privater Böllerei; Gewerkschaften und Bündnisse vertreten unterschiedliche Positionen.</description>
-      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-03-laender-beraten-in-hamburg-ueber-privates-silvesterfeuerwerk-hero.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
