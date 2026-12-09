@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an",
+    "title": "Schwesig kündigt Kandidatur für SPD-Parteivorsitz an",
+    "excerpt": "Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig will als Teil einer Doppelspitze SPD-Chefin werden.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an.html",
+    "image": "/posts/2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
+  },
+  {
     "slug": "2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel",
     "title": "Eisenkot sucht Unterstützung für Minderheitsregierung in Israel",
     "excerpt": "Gadi Eisenkot verhandelt in Israel über zusätzliche Unterstützung für eine Regierung ohne eigene Mehrheit; eine Abstimmung könnte am Donnerstag stattfinden.",

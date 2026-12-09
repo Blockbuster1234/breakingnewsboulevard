@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an",
+    "title": "Schwesig kündigt Kandidatur für SPD-Parteivorsitz an",
+    "excerpt": "Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig will als Teil einer Doppelspitze SPD-Chefin werden.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an.html",
+    "image": "/posts/2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Schwesig will für SPD-Parteivorsitz kandidieren",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Wed, 09 Dec 2026 20:11:47 +0100"
+    },
+    "body": "Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig hat angekündigt, als Teil einer Doppelspitze für den SPD-Parteivorsitz zu kandidieren; bekannt machte sie den Schritt auf Instagram.\n\nDie SPD will im Januar auf einem Parteitag in Bremen über eine neue Führung entscheiden, nachdem die frühere Co-Parteichefin Bärbel Bas zurückgetreten ist. Auch Ex-Arbeitsminister Hubertus Heil hat bereits im November seine Kandidatur angekündigt.",
+    "imagePrompt": "Editorial illustration of an empty conference hall in Bremen with a lectern and rows of chairs, subdued winter light and a serious atmosphere; no people, signs, logos, or text, non-photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Schwesig kündigt Kandidatur für SPD-Parteivorsitz an",
+    "wordCount": 56,
+    "sourcePublishedAt": "Wed, 09 Dec 2026 20:11:47 +0100",
+    "createdAt": "2026-12-09T19:32:06.121Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-09T19:32:07.156Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel",
     "title": "Eisenkot sucht Unterstützung für Minderheitsregierung in Israel",
     "excerpt": "Gadi Eisenkot verhandelt in Israel über zusätzliche Unterstützung für eine Regierung ohne eigene Mehrheit; eine Abstimmung könnte am Donnerstag stattfinden.",
