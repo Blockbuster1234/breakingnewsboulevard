@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden",
+    "title": "Bundestag beschließt Widerspruchslösung für Organspenden",
+    "excerpt": "Geschäftsfähige Erwachsene gelten in Deutschland künftig nach ihrem Tod als Organspender, sofern sie nicht widersprochen haben.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden.html",
+    "image": "/posts/2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/bundestag-jeder-wird-zum-organspender/a-80181463"
+  },
+  {
     "slug": "2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an",
     "title": "Schwesig kündigt Kandidatur für SPD-Parteivorsitz an",
     "excerpt": "Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig will als Teil einer Doppelspitze SPD-Chefin werden.",

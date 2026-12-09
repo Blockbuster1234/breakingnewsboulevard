@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden",
+    "title": "Bundestag beschließt Widerspruchslösung für Organspenden",
+    "excerpt": "Geschäftsfähige Erwachsene gelten in Deutschland künftig nach ihrem Tod als Organspender, sofern sie nicht widersprochen haben.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden.html",
+    "image": "/posts/2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Bundestag: Jeder wird zum Organspender",
+      "url": "https://www.dw.com/de/bundestag-jeder-wird-zum-organspender/a-80181463",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-09T19:24:00Z"
+    },
+    "body": "Der Bundestag hat mit deutlicher Mehrheit beschlossen, dass geschäftsfähige Erwachsene in Deutschland nach ihrem Tod grundsätzlich Organe spenden, sofern sie nicht widersprochen haben.\n\nBislang war eine ausdrückliche Zustimmung nötig; andernfalls mussten Angehörige entscheiden. Nach Angaben im Text warteten Ende 2025 insgesamt 8200 Menschen auf ein Spenderorgan, während im vergangenen Jahr 985 Menschen nach ihrem Tod Organe freigaben.",
+    "imagePrompt": "Editorial illustration of a symbolic organ donor card beside a simple checkbox and a medical heart icon on a desk in Germany, calm serious daytime mood, muted colors, hand-drawn style, no text or people.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Bundestag beschließt Widerspruchslösung für Organspenden",
+    "wordCount": 57,
+    "sourcePublishedAt": "2026-12-09T19:24:00Z",
+    "createdAt": "2026-12-09T23:47:46.065Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-09T23:47:46.847Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-09-schwesig-kuendigt-kandidatur-fuer-spd-parteivorsitz-an",
     "title": "Schwesig kündigt Kandidatur für SPD-Parteivorsitz an",
     "excerpt": "Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig will als Teil einer Doppelspitze SPD-Chefin werden.",
