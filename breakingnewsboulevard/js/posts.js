@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel",
+    "title": "Eisenkot sucht Unterstützung für Minderheitsregierung in Israel",
+    "excerpt": "Gadi Eisenkot verhandelt in Israel über zusätzliche Unterstützung für eine Regierung ohne eigene Mehrheit; eine Abstimmung könnte am Donnerstag stattfinden.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel.html",
+    "image": "/posts/2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html"
+  },
+  {
     "slug": "2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt",
     "title": "AfD-Politiker Siegmund wird Ministerpräsident in Sachsen-Anhalt",
     "excerpt": "Der Landtag wählte Ulrich Siegmund in Magdeburg mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt.",

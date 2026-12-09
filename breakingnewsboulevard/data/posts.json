@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel",
+    "title": "Eisenkot sucht Unterstützung für Minderheitsregierung in Israel",
+    "excerpt": "Gadi Eisenkot verhandelt in Israel über zusätzliche Unterstützung für eine Regierung ohne eigene Mehrheit; eine Abstimmung könnte am Donnerstag stattfinden.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel.html",
+    "image": "/posts/2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-eisenkot-sucht-unterstuetzung-fuer-minderheitsregierung-in-israel-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Israel im Umbruch: Netanjahu droht Machtverlust",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Wed, 09 Dec 2026 05:02:54 +0100"
+    },
+    "body": "In Israel bemüht sich Oppositionspolitiker Gadi Eisenkot um eine Minderheitsregierung, während Premier Benjamin Netanjahu den geplanten Machtwechsel verhindern will.\n\nEisenkots Bündnis verfügt über 47 der 120 Parlamentssitze und spricht mit einer ultraorthodoxen Partei über Unterstützung. Selbst sieben zusätzliche Stimmen würden für eine Mehrheit nicht ausreichen. Eine Vertrauensabstimmung könnte am Donnerstag stattfinden; für eine Regierungsbildung braucht Eisenkot weitere Stimmen.",
+    "imagePrompt": "Editorial illustration of a parliamentary voting chamber in Israel at dusk, empty seats and ballot papers suggesting a close confidence vote, tense muted atmosphere, stylized non-photorealistic art, no text or symbols",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Eisenkot sucht Unterstützung für Minderheitsregierung in Israel",
+    "wordCount": 58,
+    "sourcePublishedAt": "Wed, 09 Dec 2026 05:02:54 +0100",
+    "createdAt": "2026-12-09T05:17:15.123Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-09T05:17:15.916Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt",
     "title": "AfD-Politiker Siegmund wird Ministerpräsident in Sachsen-Anhalt",
     "excerpt": "Der Landtag wählte Ulrich Siegmund in Magdeburg mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt.",
