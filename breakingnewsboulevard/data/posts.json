@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt",
+    "title": "AfD-Politiker Siegmund wird Ministerpräsident in Sachsen-Anhalt",
+    "excerpt": "Der Landtag wählte Ulrich Siegmund in Magdeburg mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt.html",
+    "image": "/posts/2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Ulrich Siegmund wird in Sachsen-Anhalt Deutschlands erster AfD-Ministerpräsident",
+      "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpr%C3%A4sident-in-deutschland/a-80164266",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-08T11:37:00Z"
+    },
+    "body": "Der Landtag in Magdeburg wählte Ulrich Siegmund von der AfD zum Ministerpräsidenten Sachsen-Anhalts; der 36-Jährige setzte sich im zweiten Wahlgang mit 44 von 83 Stimmen durch.\n\nDamit übernimmt erstmals ein AfD-Politiker das Amt eines Ministerpräsidenten in der Bundesrepublik. Die AfD hat 39 Sitze im Landtag; da die Abstimmung geheim war, blieb offen, aus welchen anderen Fraktionen mindestens fünf zusätzliche Stimmen für Siegmund kamen.",
+    "imagePrompt": "Non-photorealistic editorial illustration of a ballot box and ballot papers on a desk inside a parliamentary chamber in Magdeburg, quiet morning light, subdued atmosphere; no people, signs, logos, flags, or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: AfD-Politiker Siegmund wird Ministerpräsident in Sachsen-Anhalt",
+    "wordCount": 63,
+    "sourcePublishedAt": "2026-12-08T11:37:00Z",
+    "createdAt": "2026-12-09T03:10:25.287Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-09T03:10:25.882Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt",
     "title": "AfD übernimmt erstmals eine Landesregierung in Sachsen-Anhalt",
     "excerpt": "Oliver Lembcke sieht in der AfD-Regierung in Sachsen-Anhalt eine grundlegende Veränderung der politischen Kultur, aber keine Staatskrise.",

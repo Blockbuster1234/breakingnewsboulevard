@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt",
+    "title": "AfD-Politiker Siegmund wird Ministerpräsident in Sachsen-Anhalt",
+    "excerpt": "Der Landtag wählte Ulrich Siegmund in Magdeburg mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt.",
+    "date": "2026-12-09",
+    "category": "Politik",
+    "url": "/posts/2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt.html",
+    "image": "/posts/2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt-hero.jpg",
+    "images": [
+      "/posts/2026-12-09-afd-politiker-siegmund-wird-ministerpraesident-in-sachsen-anhalt-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpr%C3%A4sident-in-deutschland/a-80164266"
+  },
+  {
     "slug": "2026-12-09-afd-uebernimmt-erstmals-eine-landesregierung-in-sachsen-anhalt",
     "title": "AfD übernimmt erstmals eine Landesregierung in Sachsen-Anhalt",
     "excerpt": "Oliver Lembcke sieht in der AfD-Regierung in Sachsen-Anhalt eine grundlegende Veränderung der politischen Kultur, aber keine Staatskrise.",
