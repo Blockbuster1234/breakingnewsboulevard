@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an",
+    "title": "Fed hebt den US-Leitzins trotz Trumps Forderungen weiter an",
+    "excerpt": "Die US-Notenbank erhöht den Leitzins auf 4,0 bis 4,25 Prozent; Präsident Trump verlangt dagegen eine deutliche Senkung.",
+    "date": "2026-12-10",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an.html",
+    "image": "/posts/2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an-hero.jpg",
+    "images": [
+      "/posts/2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserh%C3%B6hung-gegen-forderungen-trumps/a-80186963"
+  },
+  {
     "slug": "2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf",
     "title": "Fed erhöht Leitzins – Trump kritisiert Notenbank scharf",
     "excerpt": "Die US-Notenbank erhöht den Leitzins wegen der Inflation; Präsident Donald Trump reagiert mit scharfer Kritik.",

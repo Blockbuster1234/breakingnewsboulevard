@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an",
+    "title": "Fed hebt den US-Leitzins trotz Trumps Forderungen weiter an",
+    "excerpt": "Die US-Notenbank erhöht den Leitzins auf 4,0 bis 4,25 Prozent; Präsident Trump verlangt dagegen eine deutliche Senkung.",
+    "date": "2026-12-10",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an.html",
+    "image": "/posts/2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an-hero.jpg",
+    "images": [
+      "/posts/2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Fed stemmt sich mit Zinserhöhung gegen Forderungen Trumps",
+      "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserh%C3%B6hung-gegen-forderungen-trumps/a-80186963",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-10T08:46:00Z"
+    },
+    "body": "Die US-Notenbank Federal Reserve hat den Leitzins in den USA um 0,25 Prozentpunkte angehoben und damit Präsident Donald Trumps Forderung nach einer deutlichen Senkung zurückgewiesen.\n\nDer Zinssatz liegt nun bei 4,0 bis 4,25 Prozent. Die Fed begründete den einstimmigen Beschluss mit der weiterhin zu hohen Inflation von zuletzt 3,8 Prozent; ihr Zielwert beträgt 2,0 Prozent. Für das kommende Jahr deuteten die zwölf zuständigen Fed-Mitglieder zwei weitere Erhöhungen an.",
+    "imagePrompt": "Illustrated view of a Federal Reserve interest-rate dial rising against a subdued Washington, D.C. skyline at dusk, restrained editorial style, muted colors, no people or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Fed hebt den US-Leitzins trotz Trumps Forderungen weiter an",
+    "wordCount": 73,
+    "sourcePublishedAt": "2026-12-10T08:46:00Z",
+    "createdAt": "2026-12-10T09:06:46.930Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-10T09:06:47.594Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf",
     "title": "Fed erhöht Leitzins – Trump kritisiert Notenbank scharf",
     "excerpt": "Die US-Notenbank erhöht den Leitzins wegen der Inflation; Präsident Donald Trump reagiert mit scharfer Kritik.",
