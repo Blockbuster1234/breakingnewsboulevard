@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-10-eisenkot-fuehrt-koalition-ohne-eigene-mehrheit-in-israel",
+    "title": "Eisenkot führt Koalition ohne eigene Mehrheit in Israel",
+    "excerpt": "Fünf Parteien bilden Gadi Eisenkots Regierung, die im israelischen Parlament auf Stimmen von außerhalb des Bündnisses angewiesen ist.",
+    "date": "2026-12-10",
+    "category": "Politik",
+    "url": "/posts/2026-12-10-eisenkot-fuehrt-koalition-ohne-eigene-mehrheit-in-israel.html",
+    "image": "/posts/2026-12-10-eisenkot-fuehrt-koalition-ohne-eigene-mehrheit-in-israel-hero.jpg",
+    "images": [
+      "/posts/2026-12-10-eisenkot-fuehrt-koalition-ohne-eigene-mehrheit-in-israel-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/israels-neue-regierung-f%C3%BCnf-parteien-f%C3%BCnf-politische-welten/a-80193019"
+  },
+  {
     "slug": "2026-12-10-fed-hebt-den-us-leitzins-trotz-trumps-forderungen-weiter-an",
     "title": "Fed hebt den US-Leitzins trotz Trumps Forderungen weiter an",
     "excerpt": "Die US-Notenbank erhöht den Leitzins auf 4,0 bis 4,25 Prozent; Präsident Trump verlangt dagegen eine deutliche Senkung.",
