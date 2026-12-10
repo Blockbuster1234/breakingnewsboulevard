@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf",
+    "title": "Fed erhöht Leitzins – Trump kritisiert Notenbank scharf",
+    "excerpt": "Die US-Notenbank erhöht den Leitzins wegen der Inflation; Präsident Donald Trump reagiert mit scharfer Kritik.",
+    "date": "2026-12-10",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf.html",
+    "image": "/posts/2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf-hero.jpg",
+    "images": [
+      "/posts/2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/leitzinserhoehung-trump-us-notenbank-100.html"
+  },
+  {
     "slug": "2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil",
     "title": "Siegmund nimmt erstmals an Ministerpräsidentenkonferenz teil",
     "excerpt": "Der neue Ministerpräsident von Sachsen-Anhalt trifft bei der Konferenz in Berlin erstmals auf die Regierungschefs der Länder und Bundeskanzler Merz.",

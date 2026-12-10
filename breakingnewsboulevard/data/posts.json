@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf",
+    "title": "Fed erhöht Leitzins – Trump kritisiert Notenbank scharf",
+    "excerpt": "Die US-Notenbank erhöht den Leitzins wegen der Inflation; Präsident Donald Trump reagiert mit scharfer Kritik.",
+    "date": "2026-12-10",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf.html",
+    "image": "/posts/2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf-hero.jpg",
+    "images": [
+      "/posts/2026-12-10-fed-erhoeht-leitzins-trump-kritisiert-notenbank-scharf-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
+      "url": "https://www.tagesschau.de/ausland/amerika/leitzinserhoehung-trump-us-notenbank-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Thu, 10 Dec 2026 07:36:19 +0100"
+    },
+    "body": "Die US-Notenbank Federal Reserve hat unter ihrem Vorsitzenden Kevin Warsh den Leitzins erhöht; Präsident Donald Trump reagierte in den USA mit scharfer Kritik auf Truth Social.\n\nWarsh begründete den einstimmigen Beschluss mit einer Inflationsrate von zuletzt 3,8 Prozent. Die Währungshüter halten für 2027 einen weiteren Anstieg um mindestens einen halben Prozentpunkt für möglich. Finanzexperten erwarten den nächsten Zinsschritt bereits im ersten Quartal.",
+    "imagePrompt": "A non-photorealistic editorial illustration of a rising interest-rate gauge beside abstract financial charts in the United States, subdued tense mood at dusk; no people, text, logos, flags, or screens.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Fed erhöht Leitzins – Trump kritisiert Notenbank scharf",
+    "wordCount": 63,
+    "sourcePublishedAt": "Thu, 10 Dec 2026 07:36:19 +0100",
+    "createdAt": "2026-12-10T07:11:56.376Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-10T07:11:57.027Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil",
     "title": "Siegmund nimmt erstmals an Ministerpräsidentenkonferenz teil",
     "excerpt": "Der neue Ministerpräsident von Sachsen-Anhalt trifft bei der Konferenz in Berlin erstmals auf die Regierungschefs der Länder und Bundeskanzler Merz.",
