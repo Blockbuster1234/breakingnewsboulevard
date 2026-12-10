@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil",
+    "title": "Siegmund nimmt erstmals an Ministerpräsidentenkonferenz teil",
+    "excerpt": "Der neue Ministerpräsident von Sachsen-Anhalt trifft bei der Konferenz in Berlin erstmals auf die Regierungschefs der Länder und Bundeskanzler Merz.",
+    "date": "2026-12-10",
+    "category": "Politik",
+    "url": "/posts/2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil.html",
+    "image": "/posts/2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil-hero.jpg",
+    "images": [
+      "/posts/2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Thu, 10 Dec 2026 04:05:10 +0100"
+    },
+    "body": "Ulrich Siegmund von der AfD nimmt nach seiner Wahl zum Ministerpräsidenten von Sachsen-Anhalt erstmals an der Ministerpräsidentenkonferenz in Berlin teil und trifft dort auch Bundeskanzler Friedrich Merz.\n\nDie Konferenz dient den Ländern zur Abstimmung und kann keine verbindlichen Entscheidungen treffen. Auf der Tagesordnung stehen unter anderem Verwaltungsmodernisierung, die Finanzen von Bund und Ländern, die Unterstützung der Ukraine und Energiepolitik.",
+    "imagePrompt": "Editorial illustration of an empty conference table in Berlin with neatly arranged chairs and folders, suggesting a state leaders' meeting on a winter day, restrained and formal mood, stylized non-photorealistic art.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Siegmund nimmt erstmals an Ministerpräsidentenkonferenz teil",
+    "wordCount": 59,
+    "sourcePublishedAt": "Thu, 10 Dec 2026 04:05:10 +0100",
+    "createdAt": "2026-12-10T05:29:08.794Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-10T05:29:09.603Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden",
     "title": "Bundestag beschließt Widerspruchslösung für Organspenden",
     "excerpt": "Geschäftsfähige Erwachsene gelten in Deutschland künftig nach ihrem Tod als Organspender, sofern sie nicht widersprochen haben.",

@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil",
+    "title": "Siegmund nimmt erstmals an Ministerpräsidentenkonferenz teil",
+    "excerpt": "Der neue Ministerpräsident von Sachsen-Anhalt trifft bei der Konferenz in Berlin erstmals auf die Regierungschefs der Länder und Bundeskanzler Merz.",
+    "date": "2026-12-10",
+    "category": "Politik",
+    "url": "/posts/2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil.html",
+    "image": "/posts/2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil-hero.jpg",
+    "images": [
+      "/posts/2026-12-10-siegmund-nimmt-erstmals-an-ministerpraesidentenkonferenz-teil-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+  },
+  {
     "slug": "2026-12-09-bundestag-beschliesst-widerspruchsloesung-fuer-organspenden",
     "title": "Bundestag beschließt Widerspruchslösung für Organspenden",
     "excerpt": "Geschäftsfähige Erwachsene gelten in Deutschland künftig nach ihrem Tod als Organspender, sofern sie nicht widersprochen haben.",
