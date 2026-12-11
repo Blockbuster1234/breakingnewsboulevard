@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab",
+    "title": "Bundestag stimmt über Änderungen bei Pflegebeiträgen ab",
+    "excerpt": "Das Pflegeneuordnungsgesetz soll die Pflegeversicherung stabilisieren; Kinderlose und Gutverdiener sollen mehr zahlen.",
+    "date": "2026-12-11",
+    "category": "Politik",
+    "url": "/posts/2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab.html",
+    "image": "/posts/2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab-hero.jpg",
+    "images": [
+      "/posts/2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html"
+  },
+  {
     "slug": "2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht",
     "title": "Menschenrechtsinstitut kritisiert Bundesregierung in Jahresbericht",
     "excerpt": "Das Deutsche Institut für Menschenrechte legt dem Bundestag einen Bericht mit Kritik und Empfehlungen zu digitaler Gewalt, KI, Asylpolitik und Menschenrechtsschutz vor.",

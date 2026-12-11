@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab",
+    "title": "Bundestag stimmt über Änderungen bei Pflegebeiträgen ab",
+    "excerpt": "Das Pflegeneuordnungsgesetz soll die Pflegeversicherung stabilisieren; Kinderlose und Gutverdiener sollen mehr zahlen.",
+    "date": "2026-12-11",
+    "category": "Politik",
+    "url": "/posts/2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab.html",
+    "image": "/posts/2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab-hero.jpg",
+    "images": [
+      "/posts/2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Fri, 11 Dec 2026 05:15:21 +0100"
+    },
+    "body": "Der Bundestag stimmt über das Pflegeneuordnungsgesetz ab, das ab 2027 die Finanzen der Pflegeversicherung stabilisieren soll.\n\nKinderlose sollen zusätzlich 0,3 Prozentpunkte zahlen; ihr Gesamtbeitrag steigt damit auf 4,5 Prozent des Bruttoeinkommens. Auch die Beitragsbemessungsgrenze soll um 300 Euro steigen, und Arbeitgeber von Minijobbern sollen erstmals Beiträge entrichten. Im kommenden Jahr wird ein Defizit von mindestens 7,6 Milliarden Euro erwartet; das Gesetz soll weitere Beitragserhöhungen vermeiden.",
+    "imagePrompt": "Editorial illustration of an empty parliamentary voting chamber in Berlin, voting buttons in the foreground, calm daytime light, muted colors, hand-painted style, no text or people.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Bundestag stimmt über Änderungen bei Pflegebeiträgen ab",
+    "wordCount": 68,
+    "sourcePublishedAt": "Fri, 11 Dec 2026 05:15:21 +0100",
+    "createdAt": "2026-12-11T04:55:03.457Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-11T04:55:04.123Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht",
     "title": "Menschenrechtsinstitut kritisiert Bundesregierung in Jahresbericht",
     "excerpt": "Das Deutsche Institut für Menschenrechte legt dem Bundestag einen Bericht mit Kritik und Empfehlungen zu digitaler Gewalt, KI, Asylpolitik und Menschenrechtsschutz vor.",
