@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme",
+    "title": "Cyberangriffe treffen US-Militär und weitere zentrale IT-Systeme",
+    "excerpt": "Hacker nahmen interne Netzwerke des US Cyber Command und mehrere Entwicklungsplattformen ins Visier; die US-Luftwaffe beschränkte den Zugang zu Platform One.",
+    "date": "2026-12-11",
+    "category": "Welt",
+    "url": "/posts/2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme.html",
+    "image": "/posts/2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme-hero.jpg",
+    "images": [
+      "/posts/2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-milit%C3%A4r-und-geheimdienste/a-80197917"
+  },
+  {
     "slug": "2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab",
     "title": "Bundestag stimmt über Änderungen bei Pflegebeiträgen ab",
     "excerpt": "Das Pflegeneuordnungsgesetz soll die Pflegeversicherung stabilisieren; Kinderlose und Gutverdiener sollen mehr zahlen.",

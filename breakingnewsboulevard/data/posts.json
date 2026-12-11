@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme",
+    "title": "Cyberangriffe treffen US-Militär und weitere zentrale IT-Systeme",
+    "excerpt": "Hacker nahmen interne Netzwerke des US Cyber Command und mehrere Entwicklungsplattformen ins Visier; die US-Luftwaffe beschränkte den Zugang zu Platform One.",
+    "date": "2026-12-11",
+    "category": "Welt",
+    "url": "/posts/2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme.html",
+    "image": "/posts/2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme-hero.jpg",
+    "images": [
+      "/posts/2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Selbst die Cyberabwehr ist betroffen: Hackerangriffe auf US-Militär und Geheimdienste sorgen für Unruhe",
+      "url": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-milit%C3%A4r-und-geheimdienste/a-80197917",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-11T10:21:00Z"
+    },
+    "body": "Hacker nahmen in den USA zwei interne Netzwerke des US Cyber Command sowie Plattformen zur Softwareentwicklung des Verteidigungsministeriums ins Visier, während die Luftwaffe den Zugang zu Platform One einschränkte.\n\nIn 22 Software-Paketen der Militärsammlung Iron Bank wurden Programmteile chinesischer Technologiekonzerne entdeckt, in einem weiteren Paket Code des russischen Unternehmens Yandex. Fachleute sehen dadurch Sicherheitsrisiken; Hinweise auf eingeschleuste Schadprogramme liegen laut den Berichten nicht vor.",
+    "imagePrompt": "Editorial illustration of abstract military software packages and a secured computer network in the United States, with a restricted access barrier around code modules, quiet tense evening mood; stylized, non-photorealistic, no people, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Cyberangriffe treffen US-Militär und weitere zentrale IT-Systeme",
+    "wordCount": 64,
+    "sourcePublishedAt": "2026-12-11T10:21:00Z",
+    "createdAt": "2026-12-11T10:44:22.146Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-11T10:44:22.782Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-11-bundestag-stimmt-ueber-anderungen-bei-pflegebeitraegen-ab",
     "title": "Bundestag stimmt über Änderungen bei Pflegebeiträgen ab",
     "excerpt": "Das Pflegeneuordnungsgesetz soll die Pflegeversicherung stabilisieren; Kinderlose und Gutverdiener sollen mehr zahlen.",
