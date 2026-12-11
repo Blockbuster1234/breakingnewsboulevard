@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit",
+    "title": "El Niño verschärft Dürren und gefährdet die Ernährungssicherheit",
+    "excerpt": "El Niño bringt in mehreren Regionen Dürren und Starkregen; Ernteausfälle könnten Lebensmittel verteuern und Millionen Menschen zusätzlich in akuten Hunger stürzen.",
+    "date": "2026-12-11",
+    "category": "Klima",
+    "url": "/posts/2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit.html",
+    "image": "/posts/2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit-hero.jpg",
+    "images": [
+      "/posts/2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html"
+  },
+  {
     "slug": "2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme",
     "title": "Cyberangriffe treffen US-Militär und weitere zentrale IT-Systeme",
     "excerpt": "Hacker nahmen interne Netzwerke des US Cyber Command und mehrere Entwicklungsplattformen ins Visier; die US-Luftwaffe beschränkte den Zugang zu Platform One.",

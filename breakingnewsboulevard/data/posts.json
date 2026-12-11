@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit",
+    "title": "El Niño verschärft Dürren und gefährdet die Ernährungssicherheit",
+    "excerpt": "El Niño bringt in mehreren Regionen Dürren und Starkregen; Ernteausfälle könnten Lebensmittel verteuern und Millionen Menschen zusätzlich in akuten Hunger stürzen.",
+    "date": "2026-12-11",
+    "category": "Klima",
+    "url": "/posts/2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit.html",
+    "image": "/posts/2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit-hero.jpg",
+    "images": [
+      "/posts/2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
+      "url": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Fri, 11 Dec 2026 20:02:27 +0100"
+    },
+    "body": "El Niño verschärft derzeit Dürren und Starkregen in mehreren Weltregionen; auf Fidschi und in Papua-Neuguinea bleiben Regenfälle aus, während Forscher vor weiteren Folgen warnen.\n\nDie Weltwetterorganisation erwartet, dass El Niño bis mindestens März anhält; sein Höhepunkt wird im Januar erwartet. Ernteausfälle können Lebensmittel verteuern und laut Schätzungen der Vereinten Nationen 49 Millionen Menschen zusätzlich akutem Hunger aussetzen.",
+    "imagePrompt": "Editorial illustration of the Nadi River on Fiji, reduced to a thin stream winding through a dry riverbed after weeks without rain, subdued late-afternoon light and a serious, parched atmosphere; stylized, non-photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: El Niño verschärft Dürren und gefährdet die Ernährungssicherheit",
+    "wordCount": 57,
+    "sourcePublishedAt": "Fri, 11 Dec 2026 20:02:27 +0100",
+    "createdAt": "2026-12-11T22:29:35.404Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-11T22:29:36.339Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-11-cyberangriffe-treffen-us-militaer-und-weitere-zentrale-it-systeme",
     "title": "Cyberangriffe treffen US-Militär und weitere zentrale IT-Systeme",
     "excerpt": "Hacker nahmen interne Netzwerke des US Cyber Command und mehrere Entwicklungsplattformen ins Visier; die US-Luftwaffe beschränkte den Zugang zu Platform One.",
