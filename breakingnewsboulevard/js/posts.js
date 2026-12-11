@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht",
+    "title": "Menschenrechtsinstitut kritisiert Bundesregierung in Jahresbericht",
+    "excerpt": "Das Deutsche Institut für Menschenrechte legt dem Bundestag einen Bericht mit Kritik und Empfehlungen zu digitaler Gewalt, KI, Asylpolitik und Menschenrechtsschutz vor.",
+    "date": "2026-12-11",
+    "category": "Politik",
+    "url": "/posts/2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht.html",
+    "image": "/posts/2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht-hero.jpg",
+    "images": [
+      "/posts/2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/menschenrechte-in-deutschland-es-steht-viel-auf-dem-spiel/a-80193264"
+  },
+  {
     "slug": "2026-12-10-eisenkot-fuehrt-koalition-ohne-eigene-mehrheit-in-israel",
     "title": "Eisenkot führt Koalition ohne eigene Mehrheit in Israel",
     "excerpt": "Fünf Parteien bilden Gadi Eisenkots Regierung, die im israelischen Parlament auf Stimmen von außerhalb des Bündnisses angewiesen ist.",

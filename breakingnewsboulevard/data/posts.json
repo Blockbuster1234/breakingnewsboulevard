@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht",
+    "title": "Menschenrechtsinstitut kritisiert Bundesregierung in Jahresbericht",
+    "excerpt": "Das Deutsche Institut für Menschenrechte legt dem Bundestag einen Bericht mit Kritik und Empfehlungen zu digitaler Gewalt, KI, Asylpolitik und Menschenrechtsschutz vor.",
+    "date": "2026-12-11",
+    "category": "Politik",
+    "url": "/posts/2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht.html",
+    "image": "/posts/2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht-hero.jpg",
+    "images": [
+      "/posts/2026-12-11-menschenrechtsinstitut-kritisiert-bundesregierung-in-jahresbericht-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Das Deutsche Institut für Menschrechte kritisiert in seinem Jahresbericht die Bundesregierung",
+      "url": "https://www.dw.com/de/menschenrechte-in-deutschland-es-steht-viel-auf-dem-spiel/a-80193264",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-10T17:10:00Z"
+    },
+    "body": "Das Deutsche Institut für Menschenrechte hat dem Bundestag in Berlin seinen Jahresbericht vorgelegt und darin die Bundesregierung wegen Defiziten beim Menschenrechtsschutz kritisiert.\n\nDer rund 100 Seiten umfassende Bericht behandelt unter anderem digitale Gewalt, den Einsatz künstlicher Intelligenz bei der Polizei und den Umgang mit Flüchtlingen. Das Institut empfiehlt gesetzliche Änderungen zum Schutz junger Menschen im digitalen Raum und schlägt eine Enquête-Kommission zu KI bei Sicherheitsbehörden vor.",
+    "imagePrompt": "Editorial illustration of a report document beside a parliamentary desk in Berlin, with abstract digital data patterns and a calm, serious daytime atmosphere; non-photorealistic, no people, lettering, logos, or flags.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Menschenrechtsinstitut kritisiert Bundesregierung in Jahresbericht",
+    "wordCount": 66,
+    "sourcePublishedAt": "2026-12-10T17:10:00Z",
+    "createdAt": "2026-12-11T02:13:54.283Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-11T02:13:55.074Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-10-eisenkot-fuehrt-koalition-ohne-eigene-mehrheit-in-israel",
     "title": "Eisenkot führt Koalition ohne eigene Mehrheit in Israel",
     "excerpt": "Fünf Parteien bilden Gadi Eisenkots Regierung, die im israelischen Parlament auf Stimmen von außerhalb des Bündnisses angewiesen ist.",
