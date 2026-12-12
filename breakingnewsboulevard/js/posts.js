@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-12-niederlande-waehlen-terneuzen-fuer-zwei-geplante-atomkraftwerke",
+    "title": "Niederlande wählen Terneuzen für zwei geplante Atomkraftwerke",
+    "excerpt": "Die niederländische Regierung plant zwei neue Atomkraftwerke in Terneuzen nahe der belgischen Grenze; Eemshaven ist vorerst nicht mehr als Standort vorgesehen.",
+    "date": "2026-12-12",
+    "category": "Welt",
+    "url": "/posts/2026-12-12-niederlande-waehlen-terneuzen-fuer-zwei-geplante-atomkraftwerke.html",
+    "image": "/posts/2026-12-12-niederlande-waehlen-terneuzen-fuer-zwei-geplante-atomkraftwerke-hero.jpg",
+    "images": [
+      "/posts/2026-12-12-niederlande-waehlen-terneuzen-fuer-zwei-geplante-atomkraftwerke-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/europa/niederlande-akw-deutschland-100.html"
+  },
+  {
     "slug": "2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit",
     "title": "El Niño verschärft Dürren und gefährdet die Ernährungssicherheit",
     "excerpt": "El Niño bringt in mehreren Regionen Dürren und Starkregen; Ernteausfälle könnten Lebensmittel verteuern und Millionen Menschen zusätzlich in akuten Hunger stürzen.",

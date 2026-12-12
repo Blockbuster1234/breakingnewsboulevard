@@ -6,7 +6,16 @@
     <atom:link href="https://www.breakingnewsboulevard.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weltnachrichten, taeglich in eigenen Worten zusammengefasst.</description>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Niederlande wählen Terneuzen für zwei geplante Atomkraftwerke</title>
+      <link>https://www.breakingnewsboulevard.com/posts/2026-12-12-niederlande-waehlen-terneuzen-fuer-zwei-geplante-atomkraftwerke.html</link>
+      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-12-niederlande-waehlen-terneuzen-fuer-zwei-geplante-atomkraftwerke.html</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Welt</category>
+      <description>Die niederländische Regierung plant zwei neue Atomkraftwerke in Terneuzen nahe der belgischen Grenze; Eemshaven ist vorerst nicht mehr als Standort vorgesehen.</description>
+      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-12-niederlande-waehlen-terneuzen-fuer-zwei-geplante-atomkraftwerke-hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>El Niño verschärft Dürren und gefährdet die Ernährungssicherheit</title>
       <link>https://www.breakingnewsboulevard.com/posts/2026-12-11-el-nino-verschaerft-duerren-und-gefaehrdet-die-ernaehrungssicherheit.html</link>
@@ -267,15 +276,6 @@
       <category>Welt</category>
       <description>Nidal Hasan wurde in Fort Hood durch ein militärisches Erschießungskommando exekutiert; die Hinrichtung fand am Tatort seines Anschlags statt.</description>
       <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-05-hasans-hinrichtung-sorgt-wegen-erschiessungskommando-und-ort-fuer-aufmerksamkeit-hero.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Brantner erhält erneut große Mehrheit für Grünen-Vorsitz</title>
-      <link>https://www.breakingnewsboulevard.com/posts/2026-12-05-brantner-erhaelt-erneut-grosse-mehrheit-fuer-gruenen-vorsitz.html</link>
-      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-05-brantner-erhaelt-erneut-grosse-mehrheit-fuer-gruenen-vorsitz.html</guid>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Politik</category>
-      <description>Franziska Brantner bleibt Co-Vorsitzende der Grünen: Auf dem Parteitag in Berlin stimmten 80,3 Prozent der Delegierten für sie.</description>
-      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-05-brantner-erhaelt-erneut-grosse-mehrheit-fuer-gruenen-vorsitz-hero.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
