@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-12-russische-raketen-und-drohnenangriffe-toeten-mehr-als-30-menschen",
+    "title": "Russische Raketen- und Drohnenangriffe töten mehr als 30 Menschen",
+    "excerpt": "Russische Angriffe trafen mehrere ukrainische Regionen und beschädigten Energieanlagen; Behörden melden mehr als 30 Tote.",
+    "date": "2026-12-12",
+    "category": "Welt",
+    "url": "/posts/2026-12-12-russische-raketen-und-drohnenangriffe-toeten-mehr-als-30-menschen.html",
+    "image": "/posts/2026-12-12-russische-raketen-und-drohnenangriffe-toeten-mehr-als-30-menschen-hero.jpg",
+    "images": [
+      "/posts/2026-12-12-russische-raketen-und-drohnenangriffe-toeten-mehr-als-30-menschen-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622"
+  },
+  {
     "slug": "2026-12-12-niederlande-waehlen-terneuzen-fuer-zwei-geplante-atomkraftwerke",
     "title": "Niederlande wählen Terneuzen für zwei geplante Atomkraftwerke",
     "excerpt": "Die niederländische Regierung plant zwei neue Atomkraftwerke in Terneuzen nahe der belgischen Grenze; Eemshaven ist vorerst nicht mehr als Standort vorgesehen.",
