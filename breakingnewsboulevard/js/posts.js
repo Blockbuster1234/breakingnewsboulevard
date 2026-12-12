@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-12-trump-laedt-eisenkot-ins-weisse-haus-ein",
+    "title": "Trump lädt Eisenkot ins Weiße Haus ein",
+    "excerpt": "Nach der Abstimmung über Israels neue Regierung gratulierte Trump Gadi Eisenkot telefonisch und lud ihn ins Weiße Haus ein.",
+    "date": "2026-12-12",
+    "category": "Welt",
+    "url": "/posts/2026-12-12-trump-laedt-eisenkot-ins-weisse-haus-ein.html",
+    "image": "/posts/2026-12-12-trump-laedt-eisenkot-ins-weisse-haus-ein-hero.jpg",
+    "images": [
+      "/posts/2026-12-12-trump-laedt-eisenkot-ins-weisse-haus-ein-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
+  },
+  {
     "slug": "2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst",
     "title": "Retouren-Geschäft mit Mystery Boxes wächst",
     "excerpt": "In Deutschland verkaufen Händler Retouren als Überraschungspakete; für Käufer ist der Inhalt ungewiss und die Chance auf einen großen Gewinn gering.",
