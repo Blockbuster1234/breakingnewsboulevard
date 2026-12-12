@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte",
+    "title": "Explosionen in serbischer Munitionsfabrik: Elf Tote und 1770 Verletzte",
+    "excerpt": "Explosionen in einer Fabrik nahe Belgrad forderten elf Todesopfer und mindestens 1770 Verletzte; rund 340 Menschen verloren ihr Zuhause.",
+    "date": "2026-12-12",
+    "category": "Welt",
+    "url": "/posts/2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte.html",
+    "image": "/posts/2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte-hero.jpg",
+    "images": [
+      "/posts/2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586"
+  },
+  {
     "slug": "2026-12-12-puigdemont-kehrt-nach-barcelona-zurueck",
     "title": "Puigdemont kehrt nach Barcelona zurück",
     "excerpt": "Der katalanische Separatistenführer Carles Puigdemont ist nach seiner Rückkehr aus Belgien in Barcelona angekommen.",

@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte",
+    "title": "Explosionen in serbischer Munitionsfabrik: Elf Tote und 1770 Verletzte",
+    "excerpt": "Explosionen in einer Fabrik nahe Belgrad forderten elf Todesopfer und mindestens 1770 Verletzte; rund 340 Menschen verloren ihr Zuhause.",
+    "date": "2026-12-12",
+    "category": "Welt",
+    "url": "/posts/2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte.html",
+    "image": "/posts/2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte-hero.jpg",
+    "images": [
+      "/posts/2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+      "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-12T15:30:00Z"
+    },
+    "body": "Bei Explosionen in einer Sprengstoffanlage der Rüstungsfirma Prva iskra im Belgrader Vorort Barič sind elf Menschen gestorben und mindestens 1770 verletzt worden, wie serbische Behörden mitteilten.\n\nDie Detonation beschädigte Fabrik und Wohnhäuser; rund 340 Menschen verloren ihr Zuhause. Die Gemeinde Obrenovac rief den Notstand aus und ordnete die Evakuierung von Barič an. Die Ursache der Explosion ist bislang unklar.",
+    "imagePrompt": "Illustrated scene in Baric, Serbia: a damaged munitions factory beside the Sava River, smoke rising above the industrial site at dawn, somber muted colors, editorial illustration, no people or text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Explosionen in serbischer Munitionsfabrik: Elf Tote und 1770 Verletzte",
+    "wordCount": 59,
+    "sourcePublishedAt": "2026-12-12T15:30:00Z",
+    "createdAt": "2026-12-12T21:15:19.985Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-12T21:15:20.465Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-12-puigdemont-kehrt-nach-barcelona-zurueck",
     "title": "Puigdemont kehrt nach Barcelona zurück",
     "excerpt": "Der katalanische Separatistenführer Carles Puigdemont ist nach seiner Rückkehr aus Belgien in Barcelona angekommen.",
