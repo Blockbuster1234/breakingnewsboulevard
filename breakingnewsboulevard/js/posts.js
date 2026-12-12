@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst",
+    "title": "Retouren-Geschäft mit Mystery Boxes wächst",
+    "excerpt": "In Deutschland verkaufen Händler Retouren als Überraschungspakete; für Käufer ist der Inhalt ungewiss und die Chance auf einen großen Gewinn gering.",
+    "date": "2026-12-12",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst.html",
+    "image": "/posts/2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst-hero.jpg",
+    "images": [
+      "/posts/2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html"
+  },
+  {
     "slug": "2026-12-12-russische-raketen-und-drohnenangriffe-toeten-mehr-als-30-menschen",
     "title": "Russische Raketen- und Drohnenangriffe töten mehr als 30 Menschen",
     "excerpt": "Russische Angriffe trafen mehrere ukrainische Regionen und beschädigten Energieanlagen; Behörden melden mehr als 30 Tote.",

@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst",
+    "title": "Retouren-Geschäft mit Mystery Boxes wächst",
+    "excerpt": "In Deutschland verkaufen Händler Retouren als Überraschungspakete; für Käufer ist der Inhalt ungewiss und die Chance auf einen großen Gewinn gering.",
+    "date": "2026-12-12",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst.html",
+    "image": "/posts/2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst-hero.jpg",
+    "images": [
+      "/posts/2026-12-12-retouren-geschaeft-mit-mystery-boxes-waechst-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Retouren werden zu \"Mystery Boxes\"",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sat, 12 Dec 2026 08:06:26 +0100"
+    },
+    "body": "In Deutschland verkaufen Betreiber wie Luca Rust Retouren und unzustellbare Sendungen als Überraschungspakete über Automaten und im Internet.\n\nJährlich werden in Deutschland mehr als 500 Millionen Pakete zurückgeschickt; die Prüfung und Wiedervermarktung günstiger Artikel lohnt sich für Händler oft nicht. Käuferinnen und Käufer kennen den Inhalt erst beim Öffnen, doch laut Handelsexperte Markus Szajna ist die Chance auf einen großen Gewinn gering.",
+    "imagePrompt": "Stylized editorial illustration of a parcel vending machine dispensing sealed mystery packages inside a German shopping centre, quiet evening atmosphere, muted colors, no people, no lettering, no logos, not photorealistic.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Retouren-Geschäft mit Mystery Boxes wächst",
+    "wordCount": 62,
+    "sourcePublishedAt": "Sat, 12 Dec 2026 08:06:26 +0100",
+    "createdAt": "2026-12-12T07:19:26.499Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-12T07:19:27.295Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-12-russische-raketen-und-drohnenangriffe-toeten-mehr-als-30-menschen",
     "title": "Russische Raketen- und Drohnenangriffe töten mehr als 30 Menschen",
     "excerpt": "Russische Angriffe trafen mehrere ukrainische Regionen und beschädigten Energieanlagen; Behörden melden mehr als 30 Tote.",
