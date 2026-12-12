@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-12-puigdemont-kehrt-nach-barcelona-zurueck",
+    "title": "Puigdemont kehrt nach Barcelona zurück",
+    "excerpt": "Der katalanische Separatistenführer Carles Puigdemont ist nach seiner Rückkehr aus Belgien in Barcelona angekommen.",
+    "date": "2026-12-12",
+    "category": "Welt",
+    "url": "/posts/2026-12-12-puigdemont-kehrt-nach-barcelona-zurueck.html",
+    "image": "/posts/2026-12-12-puigdemont-kehrt-nach-barcelona-zurueck-hero.jpg",
+    "images": [
+      "/posts/2026-12-12-puigdemont-kehrt-nach-barcelona-zurueck-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
+  },
+  {
     "slug": "2026-12-12-trump-laedt-eisenkot-ins-weisse-haus-ein",
     "title": "Trump lädt Eisenkot ins Weiße Haus ein",
     "excerpt": "Nach der Abstimmung über Israels neue Regierung gratulierte Trump Gadi Eisenkot telefonisch und lud ihn ins Weiße Haus ein.",
