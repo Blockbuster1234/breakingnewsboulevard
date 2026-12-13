@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck",
+    "title": "Belgiens Regierung scheitert an Haushaltsstreit und tritt zurück",
+    "excerpt": "Nach gescheiterten Verhandlungen über den Haushalt 2027 endet die Regierung von Premierminister Bart De Wever; König Philippe akzeptiert den Rücktritt.",
+    "date": "2026-12-13",
+    "category": "Politik",
+    "url": "/posts/2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck.html",
+    "image": "/posts/2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck-hero.jpg",
+    "images": [
+      "/posts/2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+  },
+  {
     "slug": "2026-12-13-linke-plant-staerkere-gegenstrategie-zur-afd-nach-siegmund-wahl",
     "title": "Linke plant stärkere Gegenstrategie zur AfD nach Siegmund-Wahl",
     "excerpt": "Die Linke will mit einem Fünf-Punkte-Plan auf Siegmunds Wahl zum Ministerpräsidenten von Sachsen-Anhalt reagieren.",

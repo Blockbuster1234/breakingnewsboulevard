@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck",
+    "title": "Belgiens Regierung scheitert an Haushaltsstreit und tritt zurück",
+    "excerpt": "Nach gescheiterten Verhandlungen über den Haushalt 2027 endet die Regierung von Premierminister Bart De Wever; König Philippe akzeptiert den Rücktritt.",
+    "date": "2026-12-13",
+    "category": "Politik",
+    "url": "/posts/2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck.html",
+    "image": "/posts/2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck-hero.jpg",
+    "images": [
+      "/posts/2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+      "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sat, 12 Dec 2026 16:33:55 +0100"
+    },
+    "body": "In Belgien ist die Fünf-Parteien-Regierung von Premierminister Bart De Wever nach erfolglosen Haushaltsgesprächen zurückgetreten; König Philippe akzeptierte den Schritt, das Kabinett bleibt geschäftsführend im Amt.\n\nDie Koalition fand keine gemeinsame Linie für den Haushalt 2027 und ein Sparpaket. Bis 2029 wollte sie rund zehn Milliarden Euro einsparen; zuletzt hielt De Wever wegen höherer Zinsen und Inflation 13 Milliarden Euro für nötig. Ob das Parlament aufgelöst wird und Neuwahlen folgen, ist offen.",
+    "imagePrompt": "Stylized editorial illustration of Belgian budget papers and a closed briefcase on a negotiation table in Brussels, subdued evening mood, no text or people.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Belgiens Regierung scheitert an Haushaltsstreit und tritt zurück",
+    "wordCount": 71,
+    "sourcePublishedAt": "Sat, 12 Dec 2026 16:33:55 +0100",
+    "createdAt": "2026-12-13T07:20:50.871Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-13T07:20:51.568Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-13-linke-plant-staerkere-gegenstrategie-zur-afd-nach-siegmund-wahl",
     "title": "Linke plant stärkere Gegenstrategie zur AfD nach Siegmund-Wahl",
     "excerpt": "Die Linke will mit einem Fünf-Punkte-Plan auf Siegmunds Wahl zum Ministerpräsidenten von Sachsen-Anhalt reagieren.",
