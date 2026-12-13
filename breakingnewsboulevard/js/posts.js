@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-13-israels-machtwechsel-fuehrt-zu-gewaltsamen-protesten-in-tel-aviv",
+    "title": "Israels Machtwechsel führt zu gewaltsamen Protesten in Tel Aviv",
+    "excerpt": "Nach dem Amtsantritt von Gadi Eisenkot demonstrierten in Tel Aviv Anhänger und Gegner des neuen Premiers; 16 Menschen wurden festgenommen.",
+    "date": "2026-12-13",
+    "category": "Welt",
+    "url": "/posts/2026-12-13-israels-machtwechsel-fuehrt-zu-gewaltsamen-protesten-in-tel-aviv.html",
+    "image": "/posts/2026-12-13-israels-machtwechsel-fuehrt-zu-gewaltsamen-protesten-in-tel-aviv-hero.jpg",
+    "images": [
+      "/posts/2026-12-13-israels-machtwechsel-fuehrt-zu-gewaltsamen-protesten-in-tel-aviv-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html"
+  },
+  {
     "slug": "2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig",
     "title": "SPD sucht zweiten Parteichef neben Schwesig",
     "excerpt": "Neben Manuela Schwesig werden Burkhard Jung, Hubertus Heil und Karl Lauterbach als mögliche SPD-Co-Vorsitzende diskutiert.",
