@@ -6,7 +6,16 @@
     <atom:link href="https://www.breakingnewsboulevard.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weltnachrichten, taeglich in eigenen Worten zusammengefasst.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>SPD sucht zweiten Parteichef neben Schwesig</title>
+      <link>https://www.breakingnewsboulevard.com/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig.html</link>
+      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig.html</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Politik</category>
+      <description>Neben Manuela Schwesig werden Burkhard Jung, Hubertus Heil und Karl Lauterbach als mögliche SPD-Co-Vorsitzende diskutiert.</description>
+      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig-hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Explosionen in serbischer Munitionsfabrik: Elf Tote und 1770 Verletzte</title>
       <link>https://www.breakingnewsboulevard.com/posts/2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte.html</link>
@@ -267,15 +276,6 @@
       <category>Politik</category>
       <description>Gadi Eisenkot hat Präsident Herzog eine zusammengestellte Koalition gemeldet. Ob sie Netanjahu ablösen kann, soll ein Vertrauensvotum in der Knesset entscheiden.</description>
       <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-06-eisenkot-meldet-koalition-fuer-neue-regierung-in-israel-hero.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>CDU nominiert Tamara Zieschang für Ministerpräsidentenwahl</title>
-      <link>https://www.breakingnewsboulevard.com/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl.html</link>
-      <guid isPermaLink="true">https://www.breakingnewsboulevard.com/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl.html</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Politik</category>
-      <description>Die CDU in Sachsen-Anhalt will Innenministerin Tamara Zieschang bei der Ministerpräsidentenwahl gegen AfD-Kandidat Ulrich Siegmund antreten lassen.</description>
-      <enclosure url="https://www.breakingnewsboulevard.com/posts/2026-12-06-cdu-nominiert-tamara-zieschang-fuer-ministerpraesidentenwahl-hero.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

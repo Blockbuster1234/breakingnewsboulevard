@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig",
+    "title": "SPD sucht zweiten Parteichef neben Schwesig",
+    "excerpt": "Neben Manuela Schwesig werden Burkhard Jung, Hubertus Heil und Karl Lauterbach als mögliche SPD-Co-Vorsitzende diskutiert.",
+    "date": "2026-12-13",
+    "category": "Politik",
+    "url": "/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig.html",
+    "image": "/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig-hero.jpg",
+    "images": [
+      "/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html"
+  },
+  {
     "slug": "2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte",
     "title": "Explosionen in serbischer Munitionsfabrik: Elf Tote und 1770 Verletzte",
     "excerpt": "Explosionen in einer Fabrik nahe Belgrad forderten elf Todesopfer und mindestens 1770 Verletzte; rund 340 Menschen verloren ihr Zuhause.",

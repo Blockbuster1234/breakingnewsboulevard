@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig",
+    "title": "SPD sucht zweiten Parteichef neben Schwesig",
+    "excerpt": "Neben Manuela Schwesig werden Burkhard Jung, Hubertus Heil und Karl Lauterbach als mögliche SPD-Co-Vorsitzende diskutiert.",
+    "date": "2026-12-13",
+    "category": "Politik",
+    "url": "/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig.html",
+    "image": "/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig-hero.jpg",
+    "images": [
+      "/posts/2026-12-13-spd-sucht-zweiten-parteichef-neben-schwesig-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Debatte über neue SPD-Führung: Heil, Jung oder Lauterbach als Co von Schwesig?",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sat, 12 Dec 2026 23:44:44 +0100"
+    },
+    "body": "Die SPD diskutiert neben der nominierten Manuela Schwesig über Burkhard Jung, Hubertus Heil und Karl Lauterbach als mögliche Kandidaten für den zweiten Parteivorsitz in Deutschland.\n\nBis Mittwoch soll der Parteivorstand das Personaltableau vorlegen; im Januar steht die Wahl der neuen Parteispitze auf einem Parteitag in Bremen an. Jung erhält Unterstützung aus mehreren Städten, während es bei Heil Widerstand aus Nordrhein-Westfalen gibt. Lauterbachs Rückhalt in dem Landesverband ist noch unklar.",
+    "imagePrompt": "Editorial illustration of three empty chairs around a meeting table in Bremen, with an unmarked ballot box nearby, quiet winter evening atmosphere, hand-painted collage style, no people, no text.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: SPD sucht zweiten Parteichef neben Schwesig",
+    "wordCount": 69,
+    "sourcePublishedAt": "Sat, 12 Dec 2026 23:44:44 +0100",
+    "createdAt": "2026-12-13T00:39:11.550Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-13T00:39:12.339Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-12-explosionen-in-serbischer-munitionsfabrik-elf-tote-und-1770-verletzte",
     "title": "Explosionen in serbischer Munitionsfabrik: Elf Tote und 1770 Verletzte",
     "excerpt": "Explosionen in einer Fabrik nahe Belgrad forderten elf Todesopfer und mindestens 1770 Verletzte; rund 340 Menschen verloren ihr Zuhause.",
