@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-13-linke-plant-staerkere-gegenstrategie-zur-afd-nach-siegmund-wahl",
+    "title": "Linke plant stärkere Gegenstrategie zur AfD nach Siegmund-Wahl",
+    "excerpt": "Die Linke will mit einem Fünf-Punkte-Plan auf Siegmunds Wahl zum Ministerpräsidenten von Sachsen-Anhalt reagieren.",
+    "date": "2026-12-13",
+    "category": "Politik",
+    "url": "/posts/2026-12-13-linke-plant-staerkere-gegenstrategie-zur-afd-nach-siegmund-wahl.html",
+    "image": "/posts/2026-12-13-linke-plant-staerkere-gegenstrategie-zur-afd-nach-siegmund-wahl-hero.jpg",
+    "images": [
+      "/posts/2026-12-13-linke-plant-staerkere-gegenstrategie-zur-afd-nach-siegmund-wahl-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html"
+  },
+  {
     "slug": "2026-12-13-israels-machtwechsel-fuehrt-zu-gewaltsamen-protesten-in-tel-aviv",
     "title": "Israels Machtwechsel führt zu gewaltsamen Protesten in Tel Aviv",
     "excerpt": "Nach dem Amtsantritt von Gadi Eisenkot demonstrierten in Tel Aviv Anhänger und Gegner des neuen Premiers; 16 Menschen wurden festgenommen.",
