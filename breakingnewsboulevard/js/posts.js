@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-13-chinas-wto-beitritt-verschob-die-gewichte-im-welthandel",
+    "title": "Chinas WTO-Beitritt verschob die Gewichte im Welthandel",
+    "excerpt": "Seit Chinas WTO-Beitritt vor 25 Jahren wuchs das Land zur führenden Industriemacht auf; die weltweiten Warenexporte vervierfachten sich mehr als.",
+    "date": "2026-12-13",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-13-chinas-wto-beitritt-verschob-die-gewichte-im-welthandel.html",
+    "image": "/posts/2026-12-13-chinas-wto-beitritt-verschob-die-gewichte-im-welthandel-hero.jpg",
+    "images": [
+      "/posts/2026-12-13-chinas-wto-beitritt-verschob-die-gewichte-im-welthandel-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-ver%C3%A4ndert-hat/a-80212953"
+  },
+  {
     "slug": "2026-12-13-belgiens-regierung-scheitert-an-haushaltsstreit-und-tritt-zurueck",
     "title": "Belgiens Regierung scheitert an Haushaltsstreit und tritt zurück",
     "excerpt": "Nach gescheiterten Verhandlungen über den Haushalt 2027 endet die Regierung von Premierminister Bart De Wever; König Philippe akzeptiert den Rücktritt.",
