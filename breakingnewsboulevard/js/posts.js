@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-14-eu-neuzulassungen-von-e-autos-steigen-deutsche-hersteller-stehen-unter-kostendruck",
+    "title": "EU-Neuzulassungen von E-Autos steigen, deutsche Hersteller stehen unter Kostendruck",
+    "excerpt": "Die Zahl neu zugelassener E-Autos in der EU stieg im Oktober im Jahresvergleich um 61,4 Prozent; Experten sehen deutsche Hersteller bei Kosten und Skalierung im Nachteil.",
+    "date": "2026-12-14",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-14-eu-neuzulassungen-von-e-autos-steigen-deutsche-hersteller-stehen-unter-kostendruck.html",
+    "image": "/posts/2026-12-14-eu-neuzulassungen-von-e-autos-steigen-deutsche-hersteller-stehen-unter-kostendruck-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-eu-neuzulassungen-von-e-autos-steigen-deutsche-hersteller-stehen-unter-kostendruck-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/e-mobilit%C3%A4t-wo-bleiben-deutschlands-autobauer/a-80197551"
+  },
+  {
     "slug": "2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege",
     "title": "Störungen bei Meta-Diensten, Azure-Probleme treffen IndiGo-Flüge",
     "excerpt": "Nutzer meldeten seit dem frühen Morgen Probleme bei Meta-Diensten; eine Azure-Störung beeinträchtigte IndiGo-Systeme in Indien.",

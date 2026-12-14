@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-14-eu-neuzulassungen-von-e-autos-steigen-deutsche-hersteller-stehen-unter-kostendruck",
+    "title": "EU-Neuzulassungen von E-Autos steigen, deutsche Hersteller stehen unter Kostendruck",
+    "excerpt": "Die Zahl neu zugelassener E-Autos in der EU stieg im Oktober im Jahresvergleich um 61,4 Prozent; Experten sehen deutsche Hersteller bei Kosten und Skalierung im Nachteil.",
+    "date": "2026-12-14",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-14-eu-neuzulassungen-von-e-autos-steigen-deutsche-hersteller-stehen-unter-kostendruck.html",
+    "image": "/posts/2026-12-14-eu-neuzulassungen-von-e-autos-steigen-deutsche-hersteller-stehen-unter-kostendruck-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-eu-neuzulassungen-von-e-autos-steigen-deutsche-hersteller-stehen-unter-kostendruck-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "DW",
+      "title": "E-Autos boomen - Deutschlands Autobauer aber nicht",
+      "url": "https://www.dw.com/de/e-mobilit%C3%A4t-wo-bleiben-deutschlands-autobauer/a-80197551",
+      "termsUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "license": "DW-Nutzungsbestimmungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://corporate.dw.com/de/freie-nutzung-von-dw-inhalten/a-76961025",
+      "credit": "Quelle: DW; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "2026-12-14T14:48:00Z"
+    },
+    "body": "In der Europäischen Union stiegen die Neuzulassungen von Elektroautos im Oktober gegenüber dem Vorjahresmonat um 61,4 Prozent, während Fachleute deutsche Autobauer bei Kosten und Produktionsumfang im Nachteil sehen.\n\nFerdinand Dudenhöffer vom CAR Institute Bochum nennt zu hohe Kosten als Hauptproblem der deutschen Elektroautoproduktion. Stefan Bratzel vom Center of Automotive Management verweist ebenfalls auf Kosten und Skalierung; nach seiner Einschätzung hängt es davon ab, wie viel künftige Wertschöpfung in Deutschland bleibt.",
+    "imagePrompt": "Editorial illustration of electric cars moving along a European highway at dusk, with a compact battery component in the foreground and a subdued, analytical mood; stylized, non-photorealistic, no people, text, logos or flags.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: EU-Neuzulassungen von E-Autos steigen, deutsche Hersteller stehen unter Kostendruck",
+    "wordCount": 71,
+    "sourcePublishedAt": "2026-12-14T14:48:00Z",
+    "createdAt": "2026-12-14T23:48:56.320Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-14T23:48:57.158Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege",
     "title": "Störungen bei Meta-Diensten, Azure-Probleme treffen IndiGo-Flüge",
     "excerpt": "Nutzer meldeten seit dem frühen Morgen Probleme bei Meta-Diensten; eine Azure-Störung beeinträchtigte IndiGo-Systeme in Indien.",
