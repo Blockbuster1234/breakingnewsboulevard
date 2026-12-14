@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar",
+    "title": "Zwei Drittel der AfD-Migrationspläne in Sachsen-Anhalt rechtlich nicht umsetzbar",
+    "excerpt": "Ein großer Teil der mehr als 50 migrationspolitischen Maßnahmen im AfD-Regierungsprogramm fällt nicht in die Zuständigkeit des Landes oder verstößt gegen geltendes Recht.",
+    "date": "2026-12-14",
+    "category": "Politik",
+    "url": "/posts/2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar.html",
+    "image": "/posts/2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
+  },
+  {
     "slug": "2026-12-13-chinas-wto-beitritt-verschob-die-gewichte-im-welthandel",
     "title": "Chinas WTO-Beitritt verschob die Gewichte im Welthandel",
     "excerpt": "Seit Chinas WTO-Beitritt vor 25 Jahren wuchs das Land zur führenden Industriemacht auf; die weltweiten Warenexporte vervierfachten sich mehr als.",

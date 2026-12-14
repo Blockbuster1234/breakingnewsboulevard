@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar",
+    "title": "Zwei Drittel der AfD-Migrationspläne in Sachsen-Anhalt rechtlich nicht umsetzbar",
+    "excerpt": "Ein großer Teil der mehr als 50 migrationspolitischen Maßnahmen im AfD-Regierungsprogramm fällt nicht in die Zuständigkeit des Landes oder verstößt gegen geltendes Recht.",
+    "date": "2026-12-14",
+    "category": "Politik",
+    "url": "/posts/2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar.html",
+    "image": "/posts/2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Sun, 13 Dec 2026 17:29:04 +0100"
+    },
+    "body": "Die AfD in Sachsen-Anhalt kündigt in ihrem Regierungsprogramm mehr als 50 migrationspolitische Maßnahmen an, von denen rund zwei Drittel rechtlich nicht umsetzbar wären.\n\nEin Drittel fällt nicht in die Zuständigkeit des Landes, ein weiteres Drittel verstößt gegen deutsches, europäisches oder Völkerrecht. Dazu zählen ein pauschaler Aufnahmestopp für Schutzsuchende, gekürzte Hilfen für Geflüchtete und eigene Rückführungsabkommen, für die das Land nicht zuständig ist.",
+    "imagePrompt": "Non-photorealistic editorial illustration of a map outline of Saxony-Anhalt beside a balanced legal scale and neatly stacked blank documents, in calm daylight with a serious, restrained mood; no people, text, or symbols.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Zwei Drittel der AfD-Migrationspläne in Sachsen-Anhalt rechtlich nicht umsetzbar",
+    "wordCount": 62,
+    "sourcePublishedAt": "Sun, 13 Dec 2026 17:29:04 +0100",
+    "createdAt": "2026-12-14T00:15:51.286Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-14T00:15:51.934Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-13-chinas-wto-beitritt-verschob-die-gewichte-im-welthandel",
     "title": "Chinas WTO-Beitritt verschob die Gewichte im Welthandel",
     "excerpt": "Seit Chinas WTO-Beitritt vor 25 Jahren wuchs das Land zur führenden Industriemacht auf; die weltweiten Warenexporte vervierfachten sich mehr als.",
