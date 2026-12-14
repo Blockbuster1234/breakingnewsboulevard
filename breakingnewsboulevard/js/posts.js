@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-14-kolev-fordert-deutschland-auf-von-suedosteuropas-krisenfestigkeit-zu-lernen",
+    "title": "Kolev fordert Deutschland auf, von Südosteuropas Krisenfestigkeit zu lernen",
+    "excerpt": "Der Ökonom Stefan Kolev sieht in der Anpassungsfähigkeit Bulgariens, Polens und Rumäniens eine Lehre für Deutschland.",
+    "date": "2026-12-14",
+    "category": "Wirtschaft",
+    "url": "/posts/2026-12-14-kolev-fordert-deutschland-auf-von-suedosteuropas-krisenfestigkeit-zu-lernen.html",
+    "image": "/posts/2026-12-14-kolev-fordert-deutschland-auf-von-suedosteuropas-krisenfestigkeit-zu-lernen-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-kolev-fordert-deutschland-auf-von-suedosteuropas-krisenfestigkeit-zu-lernen-hero.jpg"
+    ],
+    "source": "DW",
+    "sourceUrl": "https://www.dw.com/de/was-deutsche-von-polen-bulgaren-und-rum%C3%A4nen-lernen-k%C3%B6nnen/a-80196770"
+  },
+  {
     "slug": "2026-12-14-zwei-drittel-der-afd-migrationsplaene-in-sachsen-anhalt-rechtlich-nicht-umsetzbar",
     "title": "Zwei Drittel der AfD-Migrationspläne in Sachsen-Anhalt rechtlich nicht umsetzbar",
     "excerpt": "Ein großer Teil der mehr als 50 migrationspolitischen Maßnahmen im AfD-Regierungsprogramm fällt nicht in die Zuständigkeit des Landes oder verstößt gegen geltendes Recht.",
