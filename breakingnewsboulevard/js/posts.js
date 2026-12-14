@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-14-australien-erinnert-an-die-getoeteten-von-bondi-beach",
+    "title": "Australien erinnert an die Getöteten von Bondi Beach",
+    "excerpt": "Am Bondi Beach in Sydney gedachten Menschen ein Jahr nach dem tödlichen Angriff auf eine Chanukka-Feier der 15 Opfer.",
+    "date": "2026-12-14",
+    "category": "Welt",
+    "url": "/posts/2026-12-14-australien-erinnert-an-die-getoeteten-von-bondi-beach.html",
+    "image": "/posts/2026-12-14-australien-erinnert-an-die-getoeteten-von-bondi-beach-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-australien-erinnert-an-die-getoeteten-von-bondi-beach-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html"
+  },
+  {
     "slug": "2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus",
     "title": "Trump richtet G20-Gipfel nahe Miami mit eigenen Schwerpunkten aus",
     "excerpt": "Beim G20-Gipfel nahe Miami setzt die US-Regierung auf Wirtschaftsthemen; internationale Organisationen sind nicht eingeladen.",
