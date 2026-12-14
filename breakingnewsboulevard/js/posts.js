@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus",
+    "title": "Trump richtet G20-Gipfel nahe Miami mit eigenen Schwerpunkten aus",
+    "excerpt": "Beim G20-Gipfel nahe Miami setzt die US-Regierung auf Wirtschaftsthemen; internationale Organisationen sind nicht eingeladen.",
+    "date": "2026-12-14",
+    "category": "Welt",
+    "url": "/posts/2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus.html",
+    "image": "/posts/2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html"
+  },
+  {
     "slug": "2026-12-14-kolev-fordert-deutschland-auf-von-suedosteuropas-krisenfestigkeit-zu-lernen",
     "title": "Kolev fordert Deutschland auf, von Südosteuropas Krisenfestigkeit zu lernen",
     "excerpt": "Der Ökonom Stefan Kolev sieht in der Anpassungsfähigkeit Bulgariens, Polens und Rumäniens eine Lehre für Deutschland.",

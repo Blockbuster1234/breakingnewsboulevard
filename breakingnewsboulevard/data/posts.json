@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus",
+    "title": "Trump richtet G20-Gipfel nahe Miami mit eigenen Schwerpunkten aus",
+    "excerpt": "Beim G20-Gipfel nahe Miami setzt die US-Regierung auf Wirtschaftsthemen; internationale Organisationen sind nicht eingeladen.",
+    "date": "2026-12-14",
+    "category": "Welt",
+    "url": "/posts/2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus.html",
+    "image": "/posts/2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-trump-richtet-g20-gipfel-nahe-miami-mit-eigenen-schwerpunkten-aus-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "G20 in Miami - Trumps etwas anderer Gipfel",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Mon, 14 Dec 2026 05:28:04 +0100"
+    },
+    "body": "Nahe Miami beginnt der G20-Gipfel, zu dem US-Präsident Donald Trump die Staats- und Regierungschefs in sein Golfressort Doral eingeladen hat.\n\nDie USA setzen dabei andere Akzente als die Gastgeber der Vorjahre: Im Mittelpunkt sollen Wirtschaftswachstum, Deregulierung, Energieversorgungssicherheit und die Förderung amerikanischer künstlicher Intelligenz stehen. Internationale Organisationen sind nicht eingeladen; auch Südafrika, ein Gründungsmitglied der G20, ist bei diesem Gipfel nicht erwünscht.",
+    "imagePrompt": "Editorial illustration of a sand sculpture of the White House ballroom on a Miami beach, with Doral's golf landscape suggested in the distance; bright daylight and a satirical, restrained mood, hand-painted style.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Trump richtet G20-Gipfel nahe Miami mit eigenen Schwerpunkten aus",
+    "wordCount": 61,
+    "sourcePublishedAt": "Mon, 14 Dec 2026 05:28:04 +0100",
+    "createdAt": "2026-12-14T05:21:45.197Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-14T05:21:45.689Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-14-kolev-fordert-deutschland-auf-von-suedosteuropas-krisenfestigkeit-zu-lernen",
     "title": "Kolev fordert Deutschland auf, von Südosteuropas Krisenfestigkeit zu lernen",
     "excerpt": "Der Ökonom Stefan Kolev sieht in der Anpassungsfähigkeit Bulgariens, Polens und Rumäniens eine Lehre für Deutschland.",
