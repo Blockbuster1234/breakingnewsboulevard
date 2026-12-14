@@ -1,5 +1,19 @@
 const posts = [
   {
+    "slug": "2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege",
+    "title": "Störungen bei Meta-Diensten, Azure-Probleme treffen IndiGo-Flüge",
+    "excerpt": "Nutzer meldeten seit dem frühen Morgen Probleme bei Meta-Diensten; eine Azure-Störung beeinträchtigte IndiGo-Systeme in Indien.",
+    "date": "2026-12-14",
+    "category": "Technologie",
+    "url": "/posts/2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege.html",
+    "image": "/posts/2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege-hero.jpg"
+    ],
+    "source": "Tagesschau",
+    "sourceUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html"
+  },
+  {
     "slug": "2026-12-14-australien-erinnert-an-die-getoeteten-von-bondi-beach",
     "title": "Australien erinnert an die Getöteten von Bondi Beach",
     "excerpt": "Am Bondi Beach in Sydney gedachten Menschen ein Jahr nach dem tödlichen Angriff auf eine Chanukka-Feier der 15 Opfer.",

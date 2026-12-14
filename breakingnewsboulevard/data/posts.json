@@ -1,5 +1,59 @@
 [
   {
+    "slug": "2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege",
+    "title": "Störungen bei Meta-Diensten, Azure-Probleme treffen IndiGo-Flüge",
+    "excerpt": "Nutzer meldeten seit dem frühen Morgen Probleme bei Meta-Diensten; eine Azure-Störung beeinträchtigte IndiGo-Systeme in Indien.",
+    "date": "2026-12-14",
+    "category": "Technologie",
+    "url": "/posts/2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege.html",
+    "image": "/posts/2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege-hero.jpg",
+    "images": [
+      "/posts/2026-12-14-stoerungen-bei-meta-diensten-azure-probleme-treffen-indigo-fluege-hero.jpg"
+    ],
+    "format": "short",
+    "source": {
+      "name": "Tagesschau",
+      "title": "Weltweit Störungen bei Meta-Diensten wie Facebook und WhatsApp",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
+      "termsUrl": "https://www.tagesschau.de/impressum/",
+      "license": "ARD/tagesschau.de-Nutzungsbedingungen; Volltext nur als Recherchegrundlage, keine Übernahme; eigene Zusammenfassung",
+      "licenseUrl": "https://www.tagesschau.de/impressum/",
+      "credit": "Quelle: Tagesschau; Volltext als Recherchegrundlage; eigene Zusammenfassung.",
+      "reuseNote": "Den verlinkten Volltext nur zur Recherche und Faktenprüfung lesen. Keine Sätze, Formulierungen oder Fotos übernehmen; Quelle und Artikel-Link sind im Beitrag sichtbar auszuweisen.",
+      "language": "de",
+      "mode": "full",
+      "publishedAt": "Mon, 14 Dec 2026 08:49:52 +0100"
+    },
+    "body": "Seit dem frühen Morgen melden Nutzer in Deutschland und mehreren anderen Ländern Störungen bei WhatsApp, Facebook und Instagram; Meta bestätigte Schwierigkeiten beim Zugriff auf seine Plattformen.\n\nAuch Microsofts Cloud-Dienst Azure ist weltweit gestört und beeinträchtigte Systeme der indischen Fluggesellschaft IndiGo. Nach Angaben der indischen Regierung fielen dadurch fast 300 Flüge auf Inlandsstrecken aus; IndiGo meldete, seine Systeme seien wieder online und der Betrieb stabilisiere sich allmählich.",
+    "imagePrompt": "Stylized editorial illustration of grounded passenger aircraft on an airport apron in India during a hazy morning, with abstract cloud-service disruption symbols subtly affecting flight operations; subdued, tense atmosphere, no people, text, logos, or flags.",
+    "imageCredit": "Breaking News Boulevard",
+    "imageLicense": "Redaktionelle Illustration",
+    "imageLicenseUrl": "",
+    "imageSourceUrl": "",
+    "imageType": "illustration",
+    "imageProvider": "Breaking News Boulevard",
+    "imageAlt": "Symbolbild: Störungen bei Meta-Diensten, Azure-Probleme treffen IndiGo-Flüge",
+    "wordCount": 66,
+    "sourcePublishedAt": "Mon, 14 Dec 2026 08:49:52 +0100",
+    "createdAt": "2026-12-14T09:14:14.712Z",
+    "review": {
+      "status": "approved",
+      "reviewer": "Auto-Redaktion",
+      "reviewedAt": "2026-12-14T09:14:15.518Z",
+      "checks": [
+        "names",
+        "roles",
+        "numbers",
+        "facts",
+        "timeliness",
+        "source",
+        "quote",
+        "grounding",
+        "structure"
+      ]
+    }
+  },
+  {
     "slug": "2026-12-14-australien-erinnert-an-die-getoeteten-von-bondi-beach",
     "title": "Australien erinnert an die Getöteten von Bondi Beach",
     "excerpt": "Am Bondi Beach in Sydney gedachten Menschen ein Jahr nach dem tödlichen Angriff auf eine Chanukka-Feier der 15 Opfer.",
